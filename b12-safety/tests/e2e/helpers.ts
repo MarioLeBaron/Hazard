@@ -1,0 +1,74 @@
+import crypto from "node:crypto";
+import bcrypt from "bcryptjs";
+import { serviceClient } from "../../scripts/env";
+import { phoneToAuthEmail } from "@/lib/auth/phone";
+import type { Browser, BrowserContext, Page } from "playwright";
+
+export const BASE = process.env.E2E_BASE_URL ?? "http://localhost:3124";
+export const admin = () => serviceClient();
+
+export { chromium } from "playwright";
+
+export const CREW_A = "20000000-0000-4000-8000-00000000000a";
+
+/** Fresh employee per test run (records are append-only, so we never reuse people). */
+export async function makeEmployee(opts: { crew?: string | null; role?: "employee" | "foreman" | "admin"; lang?: "en" | "es" } = {}) {
+  const sb = admin();
+  const digits = `555${crypto.randomInt(1_000_000, 9_999_999)}`; // +1 555 xxx xxxx: fictional
+  const phone = `+1${digits}`;
+  const pin = String(crypto.randomInt(1000, 9999));
+  const { data, error } = await sb.auth.admin.createUser({ email: phoneToAuthEmail(phone), email_confirm: true, password: crypto.randomBytes(24).toString("base64url") });
+  if (error || !data.user) throw error ?? new Error("createUser");
+  const id = data.user.id;
+  const name = `E2E ${digits.slice(-4)}`;
+  const p = await sb.from("profiles").insert({ id, full_name: name, phone, role: opts.role ?? "employee", crew_id: opts.crew === undefined ? CREW_A : opts.crew, preferred_language: opts.lang ?? "en", active: true });
+  if (p.error) throw p.error;
+  const a = await sb.from("auth_pins").insert({ profile_id: id, pin_hash: bcrypt.hashSync(pin, 4), failed_attempts: 0 });
+  if (a.error) throw a.error;
+  return { id, phone, digits, pin, name };
+}
+
+/** Minimal cookie-jar fetch for API tests. */
+export function apiSession() {
+  const jar = new Map<string, string>();
+  const call = async (path: string, init: RequestInit = {}) => {
+    const res = await fetch(BASE + path, {
+      ...init,
+      redirect: "manual",
+      headers: { "content-type": "application/json", cookie: [...jar].map(([k, v]) => `${k}=${v}`).join("; "), ...(init.headers ?? {}) },
+    });
+    for (const c of res.headers.getSetCookie()) {
+      const [kv] = c.split(";");
+      const i = kv.indexOf("=");
+      jar.set(kv.slice(0, i), kv.slice(i + 1));
+    }
+    return res;
+  };
+  return {
+    call,
+    login: (phone: string, pin: string) => call("/api/auth/pin-login", { method: "POST", body: JSON.stringify({ phone, pin }) }),
+  };
+}
+
+export async function newPhone(browser: Browser): Promise<{ ctx: BrowserContext; page: Page; errors: string[] }> {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, timezoneId: "America/Los_Angeles", locale: "en-US" });
+  const page = await ctx.newPage();
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  return { ctx, page, errors };
+}
+
+export async function uiLogin(page: Page, digits: string, pin: string) {
+  await page.goto(BASE + "/login", { waitUntil: "networkidle" });
+  for (const d of digits) await page.getByRole("button", { name: d, exact: true }).click();
+  await page.getByRole("button", { name: /^(Next|Siguiente)$/ }).click();
+  for (const d of pin) await page.getByRole("button", { name: d, exact: true }).click();
+}
+
+export async function drawSignature(page: Page) {
+  const box = (await page.getByTestId("signature-pad").boundingBox())!;
+  await page.mouse.move(box.x + 30, box.y + 110);
+  await page.mouse.down();
+  for (let i = 0; i < 20; i++) await page.mouse.move(box.x + 30 + i * 14, box.y + 110 + Math.sin(i / 2) * 40, { steps: 2 });
+  await page.mouse.up();
+}

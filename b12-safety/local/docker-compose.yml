@@ -1,0 +1,76 @@
+# LOCAL DEV / E2E ONLY — a minimal Supabase stack (db, auth, rest, storage, gateway).
+# Production uses a hosted Supabase project (see README). Keys in local.env are local-only.
+# Start: npm run local:up   ·   Stop + wipe: npm run local:down
+name: b12-local
+services:
+  db:
+    image: supabase/postgres:15.8.1.060
+    env_file: local.env
+    environment:
+      JWT_EXP: 3600
+    ports: ["54322:5432"]
+    volumes:
+      - ./roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-roles.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-h", "localhost"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+  auth:
+    image: supabase/gotrue:v2.170.0
+    depends_on: { db: { condition: service_healthy } }
+    env_file: local.env
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: 9999
+      API_EXTERNAL_URL: http://localhost:54321
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:postgres@db:5432/postgres
+      GOTRUE_SITE_URL: http://localhost:3000
+      GOTRUE_JWT_SECRET: b12-local-dev-only-jwt-secret-not-for-production-0001
+      GOTRUE_JWT_EXP: 3600
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_DISABLE_SIGNUP: "false"
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_MAILER_AUTOCONFIRM: "true"
+      GOTRUE_EXTERNAL_PHONE_ENABLED: "false"
+    restart: on-failure
+  rest:
+    image: postgrest/postgrest:v12.2.8
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      PGRST_DB_URI: postgres://authenticator:postgres@db:5432/postgres
+      PGRST_DB_SCHEMAS: public,storage
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: b12-local-dev-only-jwt-secret-not-for-production-0001
+      PGRST_DB_USE_LEGACY_GUCS: "false"
+    restart: on-failure
+  storage:
+    image: supabase/storage-api:v1.19.3
+    depends_on: { db: { condition: service_healthy }, rest: { condition: service_started } }
+    env_file: local.env
+    environment:
+      POSTGREST_URL: http://rest:3000
+      PGRST_JWT_SECRET: b12-local-dev-only-jwt-secret-not-for-production-0001
+      DATABASE_URL: postgres://supabase_storage_admin:postgres@db:5432/postgres
+      FILE_SIZE_LIMIT: 52428800
+      STORAGE_BACKEND: file
+      FILE_STORAGE_BACKEND_PATH: /var/lib/storage
+      TENANT_ID: stub
+      REGION: stub
+      GLOBAL_S3_BUCKET: stub
+      ENABLE_IMAGE_TRANSFORMATION: "false"
+    restart: on-failure
+  kong:
+    image: kong:2.8.1
+    depends_on: [auth, rest, storage]
+    ports: ["54321:8000"]
+    environment:
+      KONG_DATABASE: "off"
+      KONG_DECLARATIVE_CONFIG: /home/kong/kong.yml
+      KONG_DNS_ORDER: LAST,A,CNAME
+      KONG_PLUGINS: request-transformer,cors
+    volumes:
+      - ./kong.yml:/home/kong/kong.yml:ro

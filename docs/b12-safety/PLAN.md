@@ -1,6 +1,6 @@
 # B12 Safety — Plan + Data Model (v0.1, for approval)
 
-> Status: **APPROVED v0.2 (2026-12-07)** — D4 changed (no crew quiz), D6 changed (per-week video download + safety manager sends weekly). Phase 1 in progress.
+> Status: **APPROVED v0.2 (2026-12-07)** — D4 changed (no crew quiz), D6 changed (per-week video download + safety manager sends weekly). Phase 1 ✅ · Phase 2 ✅ ([demo](PHASE-2-DEMO.md))
 > Purpose: phone-first toolbox-talk sign-off app that **supplements** foreman-led meetings under Cal/OSHA T8 CCR 1509(e). It does not replace them.
 
 ---

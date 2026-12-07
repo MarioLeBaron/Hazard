@@ -60,7 +60,7 @@ You need: a GitHub login (you already have one) and an email address. Both servi
 
 ### Demo logins (test data only, from Step 3.4)
 
-Login screen arrives in Phase 2. Phones use the fake 555-01XX range.
+Open your link → **Log in** → type the phone → **Next** → type the PIN. Phones use the fake 555-01XX range.
 
 | Role | Name | Phone | PIN |
 |---|---|---|---|
@@ -82,13 +82,36 @@ Demo history: **Crew A = green** (met yesterday). **Crew B = red** (no meeting f
 
 ---
 
+## Using the app (workers)
+
+1. Open the link on the phone → **Log in** (phone + PIN).
+2. **Add to Home Screen** (iPhone: Share → Add to Home Screen · Android: ⋮ → Install app). Then it opens without signal.
+3. Each week: **Start talk** → read or watch → key points → 3 questions (must get 3/3) → sign with finger.
+4. No signal? It still works. The yellow bar says "1 waiting to upload" and it uploads by itself later.
+5. 5 wrong PINs = locked for 15 minutes.
+
+---
+
 ## For developers
+
+### Local Supabase (Docker, no account needed)
 
 ```bash
 cd b12-safety
-cp .env.example .env.local     # fill in values
 npm install
+npm run local:up               # Postgres + Auth + REST + Storage on localhost:54321, loads setup.sql, writes .env.local
+npm run content:load && npm run seed:demo
+npm run dev                    # http://localhost:3000
+npm run local:down             # stop + wipe
+```
+
+### Everyday commands
+
+```bash
+cp .env.example .env.local     # (hosted Supabase) fill in values
 npm test                       # unit + database tests (PGlite: real Postgres in WASM, no Docker)
+npm run build && npm start -- -p 3124 &
+npm run test:e2e               # API + real-browser tests (needs local stack + app on :3124)
 npm run content:check          # validates all talks + rewrites content/REVIEW.md
 npm run db:setup-sql           # rebuilds supabase/setup.sql from supabase/migrations/
 npm run content:load           # loads talks via service role (same as /setup step 1)
@@ -104,7 +127,13 @@ npm run dev
 | `lib/` | `workdays.ts` (1509(e) working-day math), `brand.ts` (logo/colors/legal name), `pdf/` (branded sign-in sheet), content schema, seed, auth helpers |
 | `public/brand/` | B12 logo + app icons |
 | `tests/db/` | Immutability, quiz gating, RLS: run against the real migrations |
-| `tests/unit/` | Working days, content, phone/PIN |
+| `tests/unit/` | Working days, content, phone/PIN, lockout, quiz, sync rules, offline outbox |
+| `tests/e2e/` | Login/lockout, sync security, full phone flow + offline (Playwright) |
+| `local/` | Docker Compose for a local Supabase (dev/E2E only) |
+| `app/home/` | Employee app (offline): home, talk flow, video |
+| `lib/client/` | Browser-side: IndexedDB, outbox sync, device/GPS, language |
+| `lib/sync/` | Sync item schema (shared) + server processing |
+| `public/sw.js` | Service worker (offline app shell) |
 
 **Records are append-only.** Database triggers block UPDATE/DELETE/TRUNCATE on signatures, meetings, talk versions, assignments and releases, even for the service role. To fix a record, insert a new row with `corrects_signature_id` and a `correction_note`.
 

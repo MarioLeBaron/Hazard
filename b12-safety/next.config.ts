@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // don't auto-write AGENTS.md during `next dev`
+  experimental: { agentUpgrade: false },
   // talk JSON files are read from disk at runtime by these routes
   outputFileTracingIncludes: {
     "/api/setup": ["./content/talks/**/*.json"],
