@@ -75,7 +75,9 @@ Single company (no multi-tenant). All IDs = UUID. Timestamps = `timestamptz`.
 | column | type | notes |
 |---|---|---|
 | id | int PK = 1 | singleton |
-| company_name | text | printed on PDFs |
+| company_name | text | short name ("B12 Drywall") |
+| legal_name | text | printed on PDFs ("B12 Drywall, Inc."), migration 0005 |
+| address_line | text | printed in PDF footer, migration 0005 |
 | timezone | text | default `America/Los_Angeles` |
 | logo_path | text | storage path |
 | rotation_start_week | date | Monday that maps to talk #1 |
@@ -386,7 +388,7 @@ Each phase = its own commit(s) on branch `claude/b12-safety-plan-model-0wpdqj`, 
 ## 11. What I need from you
 
 1. ✅ / ✏️ on decisions **D1–D10** (table at top).
-2. Company legal name + logo for PDFs (placeholder "B12" until then).
+2. ✅ Company legal name + logo: **B12 Drywall, Inc.**, from the official letterhead. See [`BRAND.md`](BRAND.md).
 3. Holiday list you actually observe.
 4. Before Phase 2 demo: Supabase + Vercel accounts (free tier OK). For Drive (Phase 5): a Google service account or OK to set one up.
 5. Who reviews the Spanish + citations before rollout (name/role only).

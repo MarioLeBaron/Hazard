@@ -4,6 +4,7 @@ Phone-first toolbox-talk app for California construction crews. Workers review t
 
 - Plan + data model: [`../docs/b12-safety/PLAN.md`](../docs/b12-safety/PLAN.md)
 - Talk content: `content/talks/` (52 talks, EN + ES) · Video scripts: `content/video-scripts/`
+- Brand (logo, colors, legal name **B12 Drywall, Inc.**): [`../docs/b12-safety/BRAND.md`](../docs/b12-safety/BRAND.md) · values in `lib/brand.ts`
 - **Before rollout:** a qualified safety person must clear every item in [`content/REVIEW.md`](content/REVIEW.md)
 
 ---
@@ -92,6 +93,7 @@ npm run content:check          # validates all talks + rewrites content/REVIEW.m
 npm run db:setup-sql           # rebuilds supabase/setup.sql from supabase/migrations/
 npm run content:load           # loads talks via service role (same as /setup step 1)
 npm run seed:demo              # demo data (same as /setup step 2)
+npm run pdf:sample             # rebuilds docs/b12-safety/samples/sign-in-sheet-SAMPLE.pdf (no DB needed)
 npm run dev
 ```
 
@@ -99,7 +101,8 @@ npm run dev
 |---|---|
 | `supabase/migrations/` | Schema, triggers (append-only, quiz gate), RLS, storage policies |
 | `content/` | Talks JSON, video scripts, style guide, REVIEW list |
-| `lib/` | `workdays.ts` (1509(e) working-day math), content schema, seed, auth helpers |
+| `lib/` | `workdays.ts` (1509(e) working-day math), `brand.ts` (logo/colors/legal name), `pdf/` (branded sign-in sheet), content schema, seed, auth helpers |
+| `public/brand/` | B12 logo + app icons |
 | `tests/db/` | Immutability, quiz gating, RLS: run against the real migrations |
 | `tests/unit/` | Working days, content, phone/PIN |
 
