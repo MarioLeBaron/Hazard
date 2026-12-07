@@ -8,5 +8,5 @@ const __dirname = import.meta.dirname;
  */
 export default defineConfig({
   resolve: { alias: { "@": path.resolve(__dirname), "server-only": path.resolve(__dirname, "tests/stubs/empty.ts") } },
-  test: { include: ["tests/e2e/**/*.e2e.ts"], testTimeout: 90_000, hookTimeout: 90_000, fileParallelism: false },
+  test: { include: ["tests/e2e/**/*.e2e.ts"], testTimeout: 90_000, hookTimeout: 90_000, fileParallelism: false, globalSetup: ["tests/e2e/global-teardown.ts"] },
 });

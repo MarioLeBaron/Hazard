@@ -98,6 +98,23 @@ Demo history: **Crew A = green** (met yesterday). **Crew B = red** (no meeting f
 4. **Next: sign-in** → hand the tablet around: each worker taps their name and signs. Visitors: **+ Add person not listed**.
 5. **Finish meeting**. Works with no signal; it uploads by itself later.
 
+## Safety Manager (admin)
+
+Log in with your phone + PIN → **Dashboard**.
+
+| Every week (Monday) | Where |
+|---|---|
+| Check red/amber crews and the overdue list | Dashboard |
+| Use the suggested talk (or change it, with a reason); different talk per crew if needed | Weekly talk |
+| **Send this week's talk** → **Copy** the WhatsApp message → paste in the crew group | Weekly talk |
+
+| When needed | Where |
+|---|---|
+| New hire: add them, give them the 4-digit PIN in person | People → + Add person |
+| Forgot PIN / locked out | People → Reset PIN |
+| Someone quit | People → Deactivate (their records stay) |
+| Holidays, worked Saturdays, rain-outs | Calendar |
+
 ---
 
 ## For developers
@@ -140,6 +157,8 @@ npm run dev
 | `local/` | Docker Compose for a local Supabase (dev/E2E only) |
 | `app/home/` | Employee app (offline): home, talk flow, video |
 | `app/crew/` | Crew Sign Mode (foreman tablet, offline) |
+| `app/admin/` | Safety Manager: dashboard, weekly talk, people, crews, calendar, settings |
+| `lib/admin/` | Dashboard math, week plan, WhatsApp text, PINs |
 | `lib/client/` | Browser-side: IndexedDB, outbox sync, device/GPS, language |
 | `lib/sync/` | Sync item schema (shared) + server processing |
 | `public/sw.js` | Service worker (offline app shell) |

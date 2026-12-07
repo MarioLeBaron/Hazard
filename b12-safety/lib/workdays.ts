@@ -21,24 +21,50 @@ function parse(d: ISODate): Date {
 function fmt(d: Date): ISODate {
   return d.toISOString().slice(0, 10);
 }
-function addDays(d: ISODate, n: number): ISODate {
+export function addDays(d: ISODate, n: number): ISODate {
   const x = parse(d);
   x.setUTCDate(x.getUTCDate() + n);
   return fmt(x);
 }
 
-export function isWorkingDay(d: ISODate, holidays: ReadonlySet<ISODate>): boolean {
+/**
+ * Per-crew exceptions to the company calendar (REVIEW item in PLAN: "working days" may mean
+ * days the crew actually worked). worked = e.g. a Saturday the crew worked; off = e.g. a rain-out.
+ */
+export interface CrewDays {
+  worked?: Iterable<ISODate>;
+  off?: Iterable<ISODate>;
+}
+type DaySets = { worked: ReadonlySet<ISODate>; off: ReadonlySet<ISODate> };
+const toSets = (c?: CrewDays): DaySets => ({ worked: new Set(c?.worked ?? []), off: new Set(c?.off ?? []) });
+
+export function isWorkingDay(d: ISODate, holidays: ReadonlySet<ISODate>, crew?: DaySets): boolean {
+  if (crew?.off.has(d)) return false;
+  if (crew?.worked.has(d)) return true;
   const dow = parse(d).getUTCDay(); // 0 Sun .. 6 Sat
   return dow >= 1 && dow <= 5 && !holidays.has(d);
 }
 
 /** Working days d with from < d <= to. Returns 0 if to <= from. */
-export function workingDaysBetween(from: ISODate, to: ISODate, holidays: Iterable<ISODate> = []): number {
+export function workingDaysBetween(from: ISODate, to: ISODate, holidays: Iterable<ISODate> = [], crewDays?: CrewDays): number {
   const h = new Set(holidays);
+  const c = toSets(crewDays);
   if (parse(to) <= parse(from)) return 0;
   let n = 0;
-  for (let d = addDays(from, 1); parse(d) <= parse(to); d = addDays(d, 1)) if (isWorkingDay(d, h)) n++;
+  for (let d = addDays(from, 1); parse(d) <= parse(to); d = addDays(d, 1)) if (isWorkingDay(d, h, c)) n++;
   return n;
+}
+
+/** The date the next meeting is due: the `redDays`-th working day after `from`. */
+export function dueDate(from: ISODate, redDays: number, holidays: Iterable<ISODate> = [], crewDays?: CrewDays): ISODate {
+  const h = new Set(holidays);
+  const c = toSets(crewDays);
+  let d = from;
+  for (let n = 0; n < redDays; ) {
+    d = addDays(d, 1);
+    if (isWorkingDay(d, h, c)) n++;
+  }
+  return d;
 }
 
 export interface CrewCompliance {
@@ -51,11 +77,11 @@ export function crewCompliance(
   lastMeetingAt: Date | string | null,
   now: Date | string,
   holidays: Iterable<ISODate>,
-  opts: { timeZone?: string; amberDays?: number; redDays?: number } = {},
+  opts: { timeZone?: string; amberDays?: number; redDays?: number; crewDays?: CrewDays } = {},
 ): CrewCompliance {
-  const { timeZone = "America/Los_Angeles", amberDays = 8, redDays = 10 } = opts;
+  const { timeZone = "America/Los_Angeles", amberDays = 8, redDays = 10, crewDays } = opts;
   if (!lastMeetingAt) return { workingDaysSince: null, status: "red" };
-  const n = workingDaysBetween(localDate(lastMeetingAt, timeZone), localDate(now, timeZone), holidays);
+  const n = workingDaysBetween(localDate(lastMeetingAt, timeZone), localDate(now, timeZone), holidays, crewDays);
   return { workingDaysSince: n, status: n > redDays ? "red" : n >= amberDays ? "amber" : "green" };
 }
 
