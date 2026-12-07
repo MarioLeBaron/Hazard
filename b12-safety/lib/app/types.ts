@@ -34,3 +34,23 @@ export type Bootstrap = {
   history: HistoryItem[];
   server_time: string;
 };
+
+/** Foreman tablet bundle (Crew Sign Mode). */
+export type CrewBundle = {
+  me: { id: string; full_name: string; role: "employee" | "foreman" | "admin" };
+  week: { week_start: string; released: boolean };
+  crews: {
+    id: string;
+    name: string;
+    default_jobsite_id: string | null;
+    roster: { id: string; full_name: string; preferred_language: Lang }[];
+    /** This week's talk for this crew (override wins), or null if none assigned yet. */
+    week_talk_id: string | null;
+  }[];
+  jobsites: { id: string; name: string }[];
+  /** Full content for each crew's week talk, so meetings work offline. */
+  talks: WeekTalk[];
+  /** All active talks (titles only) for "pick a different talk" when online. */
+  library: { talk_id: string; number: number; title: { en: string; es: string }; category: string }[];
+  server_time: string;
+};

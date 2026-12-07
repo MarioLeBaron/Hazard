@@ -90,6 +90,14 @@ Demo history: **Crew A = green** (met yesterday). **Crew B = red** (no meeting f
 4. No signal? It still works. The yellow bar says "1 waiting to upload" and it uploads by itself later.
 5. 5 wrong PINs = locked for 15 minutes.
 
+## Running a crew meeting (foremen, on a tablet)
+
+1. Log in with your phone + PIN → **Start crew meeting**.
+2. Pick crew, jobsite, talk (★ = this week's) and language → **Begin meeting**.
+3. Play the video or read the talk out loud, go over the 5 key points, ask "What's one hazard on our site today?" and type what the crew says.
+4. **Next: sign-in** → hand the tablet around: each worker taps their name and signs. Visitors: **+ Add person not listed**.
+5. **Finish meeting**. Works with no signal; it uploads by itself later.
+
 ---
 
 ## For developers
@@ -131,6 +139,7 @@ npm run dev
 | `tests/e2e/` | Login/lockout, sync security, full phone flow + offline (Playwright) |
 | `local/` | Docker Compose for a local Supabase (dev/E2E only) |
 | `app/home/` | Employee app (offline): home, talk flow, video |
+| `app/crew/` | Crew Sign Mode (foreman tablet, offline) |
 | `lib/client/` | Browser-side: IndexedDB, outbox sync, device/GPS, language |
 | `lib/sync/` | Sync item schema (shared) + server processing |
 | `public/sw.js` | Service worker (offline app shell) |

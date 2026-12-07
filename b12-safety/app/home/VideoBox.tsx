@@ -5,8 +5,9 @@ import { useLang } from "@/lib/client/lang";
 import { downloadVideo, fmtMB, getSavedVideo, isWifi, remoteVideoSize } from "@/lib/client/video";
 
 /** Shows the saved video (works offline) or a download button with the size. Auto-downloads on Wi-Fi. */
-export function VideoBox({ talk, mode }: { talk: WeekTalk; mode: "manage" | "play" }) {
-  const { t, lang } = useLang();
+export function VideoBox({ talk, mode, lang: forced }: { talk: WeekTalk; mode: "manage" | "play"; lang?: "en" | "es" }) {
+  const { t, lang: uiLang } = useLang();
+  const lang = forced ?? uiLang;
   const [blobUrl, setBlobUrl] = useState<string | null>(null);
   const [size, setSize] = useState<number | null | undefined>(undefined); // undefined = checking
   const [pct, setPct] = useState<number | null>(null);

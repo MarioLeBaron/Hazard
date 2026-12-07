@@ -9,6 +9,21 @@ export function publicVideoUrl(number: number, slug: string, lang: "en" | "es"):
   return `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/videos/${videoPath({ number, slug }, lang)}`;
 }
 
+/** Current version of one talk, in the shape the phone/tablet caches. */
+export async function loadTalk(sb: SupabaseClient, talkId: string): Promise<WeekTalk | null> {
+  const { data: t } = await sb.from("talks")
+    .select("id, number, slug, category, current_version_id, talk_versions!talk_versions_talk_id_fkey(id, version, cal_osha_refs, content, quiz_key)")
+    .eq("id", talkId).maybeSingle();
+  const v = (t?.talk_versions as { id: string; version: number; cal_osha_refs: string[]; content: WeekTalk["content"]; quiz_key: number[] }[] | undefined)
+    ?.find((x) => x.id === t?.current_version_id);
+  if (!t || !v) return null;
+  return {
+    version_id: v.id, talk_id: t.id, number: t.number, slug: t.slug, category: t.category, version: v.version,
+    refs: v.cal_osha_refs, content: v.content, quiz_key: v.quiz_key,
+    video: { en: publicVideoUrl(t.number, t.slug, "en"), es: publicVideoUrl(t.number, t.slug, "es") },
+  };
+}
+
 /** Builds the employee's offline bundle. Runs as the user (RLS hides unreleased weeks). */
 export async function buildBootstrap(sb: SupabaseClient, me: Me, now = new Date()): Promise<Bootstrap> {
   const week = weekStart(localDate(now));
@@ -18,21 +33,7 @@ export async function buildBootstrap(sb: SupabaseClient, me: Me, now = new Date(
     sb.rpc("effective_talk", { p_week: week, p_crew: me.crew_id }),
   ]);
 
-  let talk: WeekTalk | null = null;
-  if (release && talkId) {
-    const { data: t } = await sb.from("talks")
-      .select("id, number, slug, category, current_version_id, talk_versions!talk_versions_talk_id_fkey(id, version, cal_osha_refs, content, quiz_key)")
-      .eq("id", talkId).maybeSingle();
-    const v = (t?.talk_versions as { id: string; version: number; cal_osha_refs: string[]; content: WeekTalk["content"]; quiz_key: number[] }[] | undefined)
-      ?.find((x) => x.id === t?.current_version_id);
-    if (t && v) {
-      talk = {
-        version_id: v.id, talk_id: t.id, number: t.number, slug: t.slug, category: t.category, version: v.version,
-        refs: v.cal_osha_refs, content: v.content, quiz_key: v.quiz_key,
-        video: { en: publicVideoUrl(t.number, t.slug, "en"), es: publicVideoUrl(t.number, t.slug, "es") },
-      };
-    }
-  }
+  const talk = release && talkId ? await loadTalk(sb, talkId as string) : null;
 
   const { data: sigs } = await sb.from("signatures")
     .select("id, signed_at, mode, talk_versions(talk_id, content, talks!talk_versions_talk_id_fkey(number))")

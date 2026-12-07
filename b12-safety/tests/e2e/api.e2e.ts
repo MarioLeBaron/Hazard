@@ -50,8 +50,12 @@ describe("bootstrap + sync (individual sign-off)", () => {
   let boot: Bootstrap;
   let me: Awaited<ReturnType<typeof makeEmployee>>;
 
+  let crewId: string;
   beforeAll(async () => {
-    me = await makeEmployee();
+    const { makeCrew } = await import("./helpers");
+    const c = await makeCrew(1);
+    me = c.people[0];
+    crewId = c.crewId;
     s = apiSession();
     const r = await s.login(me.phone, me.pin);
     expect(r.status).toBe(200);
@@ -78,7 +82,7 @@ describe("bootstrap + sync (individual sign-off)", () => {
     const r2 = await (await s.call("/api/sync", { method: "POST", body: JSON.stringify({ items: [item] }) })).json();
     expect(r2.results[0].status).toBe("duplicate");
     const { data } = await admin().from("signatures").select("employee_id, quiz_score, identity_method, crew_id, signature_path, gps_lat").eq("id", item.id).single();
-    expect(data).toMatchObject({ employee_id: me.id, quiz_score: 3, identity_method: "pin_session", crew_id: "20000000-0000-4000-8000-00000000000a", gps_lat: 36.7378 });
+    expect(data).toMatchObject({ employee_id: me.id, quiz_score: 3, identity_method: "pin_session", crew_id: crewId, gps_lat: 36.7378 });
     const file = await admin().storage.from("signatures").download(data!.signature_path);
     expect(file.error).toBeNull();
     const after = await (await s.call("/api/me/bootstrap")).json();
@@ -120,5 +124,42 @@ describe("bootstrap + sync (individual sign-off)", () => {
       gps: null, device_info: { device_id: "e2e" }, discussion_notes: null,
     }] }) })).json();
     expect(r.results[0]).toMatchObject({ status: "rejected", reason: "not_allowed" });
+  });
+});
+
+describe("crew sync security", () => {
+  it("foreman can't record a meeting for a crew they don't lead", async () => {
+    const { makeCrew } = await import("./helpers");
+    const mine = await makeCrew(1);
+    const other = await makeCrew(1);
+    const s = apiSession();
+    await s.login(mine.foreman.phone, mine.foreman.pin);
+    const bundle = await (await s.call("/api/crew/bundle")).json();
+    expect(bundle.crews.map((c: { id: string }) => c.id)).toEqual([mine.crewId]); // only own crew visible
+    const tv = bundle.talks[0]?.version_id ?? (await (await s.call(`/api/talks/${bundle.library[0].talk_id}`)).json()).version_id;
+    const meeting = {
+      type: "meeting", id: crypto.randomUUID(), talk_version_id: tv, crew_id: other.crewId,
+      jobsite_id: "10000000-0000-4000-8000-000000000001", language: "en", started_at: new Date().toISOString(), ended_at: new Date().toISOString(),
+      gps: null, device_info: { device_id: "e2e" }, discussion_notes: null,
+    };
+    const r = await (await s.call("/api/sync", { method: "POST", body: JSON.stringify({ items: [meeting] }) })).json();
+    expect(r.results[0]).toMatchObject({ status: "rejected", reason: "not_allowed" });
+  });
+
+  it("crew signature arriving before its meeting is retried, not rejected", async () => {
+    const { makeCrew } = await import("./helpers");
+    const c = await makeCrew(1);
+    const s = apiSession();
+    await s.login(c.foreman.phone, c.foreman.pin);
+    const bundle = await (await s.call("/api/crew/bundle")).json();
+    const tv = (await (await s.call(`/api/talks/${bundle.library[0].talk_id}`)).json()).version_id;
+    const png = fakeSignaturePng(7);
+    const sig = {
+      type: "signature", mode: "crew", id: crypto.randomUUID(), meeting_id: crypto.randomUUID(), talk_version_id: tv, language: "en",
+      signed_at: new Date().toISOString(), gps: null, device_info: { device_id: "e2e" }, png_b64: png.toString("base64"),
+      sha256: crypto.createHash("sha256").update(png).digest("hex"), employee_id: c.people[0].id, guest_name: null,
+    };
+    const r = await (await s.call("/api/sync", { method: "POST", body: JSON.stringify({ items: [sig] }) })).json();
+    expect(r.results[0]).toMatchObject({ status: "retry", reason: "meeting_not_found" });
   });
 });

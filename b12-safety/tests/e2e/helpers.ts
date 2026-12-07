@@ -9,9 +9,8 @@ export const admin = () => serviceClient();
 
 export { chromium } from "playwright";
 
-export const CREW_A = "20000000-0000-4000-8000-00000000000a";
 
-/** Fresh employee per test run (records are append-only, so we never reuse people). */
+/** Fresh employee per test run (records are append-only, so we never reuse people). Never joins demo crews. */
 export async function makeEmployee(opts: { crew?: string | null; role?: "employee" | "foreman" | "admin"; lang?: "en" | "es" } = {}) {
   const sb = admin();
   const digits = `555${crypto.randomInt(1_000_000, 9_999_999)}`; // +1 555 xxx xxxx: fictional
@@ -21,7 +20,7 @@ export async function makeEmployee(opts: { crew?: string | null; role?: "employe
   if (error || !data.user) throw error ?? new Error("createUser");
   const id = data.user.id;
   const name = `E2E ${digits.slice(-4)}`;
-  const p = await sb.from("profiles").insert({ id, full_name: name, phone, role: opts.role ?? "employee", crew_id: opts.crew === undefined ? CREW_A : opts.crew, preferred_language: opts.lang ?? "en", active: true });
+  const p = await sb.from("profiles").insert({ id, full_name: name, phone, role: opts.role ?? "employee", crew_id: opts.crew ?? null, preferred_language: opts.lang ?? "en", active: true });
   if (p.error) throw p.error;
   const a = await sb.from("auth_pins").insert({ profile_id: id, pin_hash: bcrypt.hashSync(pin, 4), failed_attempts: 0 });
   if (a.error) throw a.error;
@@ -71,4 +70,18 @@ export async function drawSignature(page: Page) {
   await page.mouse.down();
   for (let i = 0; i < 20; i++) await page.mouse.move(box.x + 30 + i * 14, box.y + 110 + Math.sin(i / 2) * 40, { steps: 2 });
   await page.mouse.up();
+}
+
+export const JOBSITE_1 = "10000000-0000-4000-8000-000000000001";
+
+/** Fresh foreman + crew + workers (isolated from demo data). */
+export async function makeCrew(workers = 3, lang: "en" | "es" = "en") {
+  const foreman = await makeEmployee({ role: "foreman", crew: null, lang });
+  const sb = admin();
+  const crewId = crypto.randomUUID();
+  const c = await sb.from("crews").insert({ id: crewId, name: `E2E Crew ${foreman.digits.slice(-4)}`, foreman_id: foreman.id, default_jobsite_id: JOBSITE_1, active: true });
+  if (c.error) throw c.error;
+  const people = [];
+  for (let i = 0; i < workers; i++) people.push(await makeEmployee({ crew: crewId }));
+  return { foreman, crewId, people };
 }

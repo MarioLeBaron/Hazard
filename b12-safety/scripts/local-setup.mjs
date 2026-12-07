@@ -4,14 +4,17 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 
 const compose = ["compose", "-f", "local/docker-compose.yml"];
-const psql = (sql) => execFileSync("docker", [...compose, "exec", "-T", "db", "psql", "-U", "postgres", "-d", "postgres", "-v", "ON_ERROR_STOP=1", "-Atq", ...(sql ? ["-c", sql] : [])], { input: sql ? undefined : fs.readFileSync("supabase/setup.sql"), encoding: "utf8" });
+// --single-transaction: if anything fails, nothing is half-loaded.
+const psql = (sql) => execFileSync("docker", [...compose, "exec", "-T", "db", "psql", "-U", "postgres", "-d", "postgres", "-v", "ON_ERROR_STOP=1", "--single-transaction", "-Atq", ...(sql ? ["-c", sql] : [])], { input: sql ? undefined : fs.readFileSync("supabase/setup.sql"), encoding: "utf8", stdio: ["pipe", "pipe", "pipe"] });
 
+// Ready = Auth has created auth.users AND Storage has finished its own migrations (storage.objects + policies helpers).
 for (let i = 0; ; i++) {
   try {
-    if (psql("select count(*) from storage.migrations").trim() !== "") break;
-  } catch {
-    if (i > 60) throw new Error("local db/storage not ready after 60 s");
-  }
+    const ok = psql("select (to_regclass('auth.users') is not null) and (to_regclass('storage.objects') is not null) and exists (select 1 from pg_proc where proname = 'foldername')").trim();
+    const status = await fetch("http://localhost:54321/storage/v1/status").then((r) => r.ok).catch(() => false);
+    if (ok === "t" && status) break;
+  } catch { /* db still starting */ }
+  if (i > 90) throw new Error("local Supabase not ready after 90 s (docker compose -f local/docker-compose.yml logs)");
   await new Promise((r) => setTimeout(r, 1000));
 }
 const has = psql("select to_regclass('public.signatures') is not null").trim();

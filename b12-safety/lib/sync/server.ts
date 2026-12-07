@@ -12,6 +12,8 @@ const PNG_MAGIC = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 export function classify(id: string, err: PgErr): ItemResult {
   if (!err) return { id, status: "ok" };
   if (err.code === "23505") return { id, status: "duplicate" };
+  // The meeting row may simply not have arrived yet (split batch): try again later, don't reject.
+  if (err.message.startsWith("meeting_not_found")) return { id, status: "retry", reason: "meeting_not_found" };
   if (err.code === "P0001" || err.code === "42501" || err.code === "23514" || err.code === "23503" || err.code === "22P02") {
     const reason = err.code === "42501" ? "not_allowed" : err.message.split(":")[0].trim().slice(0, 80);
     return { id, status: "rejected", reason };
