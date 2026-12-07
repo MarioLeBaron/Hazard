@@ -3,7 +3,7 @@ import path from "node:path";
 import { TalkFile } from "./schema";
 
 /** Reads + validates every /content/talks/*.json. Throws with all problems listed. */
-export function readTalkFiles(root = process.cwd()): TalkFile[] {
+export function readTalkFiles(root = /* turbopackIgnore: true */ process.cwd()): TalkFile[] {
   const dir = path.join(root, "content", "talks");
   const problems: string[] = [];
   const talks: TalkFile[] = [];

@@ -38,7 +38,7 @@ You need: a GitHub login (you already have one) and an email address. Both servi
 1. Go to **vercel.com** → **Sign up** → **Continue with GitHub**.
 2. Click **Add New… → Project** → find the **Hazard** repo → **Import**.
 3. **Root Directory**: click **Edit** → choose `b12-safety` → **Continue**.
-4. Open **Environment Variables** and add these 5 (name → value):
+4. Open **Environment Variables** and add these (name → value):
 
 | Name | Value |
 |---|---|
@@ -47,6 +47,9 @@ You need: a GitHub login (you already have one) and an email address. Both servi
 | `SUPABASE_SERVICE_ROLE_KEY` | from Step 1 |
 | `SETUP_TOKEN` | make up a long password (12+ characters) |
 | `AUTH_EMAIL_DOMAIN` | `phone.b12safety.invalid` |
+| `CRON_SECRET` | make up another long password (16+ characters). Turns on the Monday job |
+| `NEXT_PUBLIC_APP_URL` | optional: your app link, used in the WhatsApp message |
+| `GOOGLE_SERVICE_ACCOUNT_JSON` | optional, see "Google Drive" below |
 
 5. Click **Deploy**. Wait ~2 minutes. Vercel gives you a link like `https://b12-safety-xxxx.vercel.app`.
 
@@ -55,8 +58,9 @@ You need: a GitHub login (you already have one) and an email address. Both servi
 1. Open `https://YOUR-LINK.vercel.app/setup`
 2. Type your `SETUP_TOKEN`.
 3. Press **1. Load 52 talks** → wait for ✔.
-4. (Testing only) Press **2. Load demo data** → wait for ✔.
-5. When you're done, go back to Vercel → Settings → Environment Variables → **delete `SETUP_TOKEN`** → Redeploy. This turns the setup page off.
+4. **2. First Safety Manager login**: type your name + phone → **Create login + PIN** → write the PIN down (shown once).
+5. (Test copy only) Press **3. Load demo data** → wait for ✔. Don't load demo data in the real one.
+6. When you're done, go back to Vercel → Settings → Environment Variables → **delete `SETUP_TOKEN`** → Redeploy. This turns the setup page off.
 
 ### Demo logins (test data only, from Step 3.4)
 
@@ -114,6 +118,18 @@ Log in with your phone + PIN → **Dashboard**.
 | Forgot PIN / locked out | People → Reset PIN |
 | Someone quit | People → Deactivate (their records stay) |
 | Holidays, worked Saturdays, rain-outs | Calendar |
+| Sign-in sheet PDF for a meeting, weekly CSV/PDF, Save to Google Drive | Reports |
+| Hazard reports from the crews | Hazards (red dot = new) |
+
+### Google Drive (optional)
+
+The app always keeps its own copy. To also copy reports to Drive:
+
+1. Google Cloud Console → new project → enable **Google Drive API** → **Service account** → **Keys → Add key → JSON** (downloads a file).
+2. In Google Drive, the folder must be in a **Shared drive** (needs Google Workspace). Add the service account's email as **Content manager**.
+3. Vercel → Environment Variables → `GOOGLE_SERVICE_ACCOUNT_JSON` = paste the whole JSON file → Redeploy.
+4. App → Settings → **Google Drive folder ID** = the part after `/folders/` in the folder's link → Save.
+5. Reports → **Save to Google Drive** to test.
 
 ---
 
@@ -159,6 +175,8 @@ npm run dev
 | `app/crew/` | Crew Sign Mode (foreman tablet, offline) |
 | `app/admin/` | Safety Manager: dashboard, weekly talk, people, crews, calendar, settings |
 | `lib/admin/` | Dashboard math, week plan, WhatsApp text, PINs |
+| `lib/reports/` | Report data, CSV, PDFs, Google Drive upload, weekly export |
+| `app/api/reports/`, `app/api/cron/weekly/` | Report downloads, Save to Drive, Monday job |
 | `lib/client/` | Browser-side: IndexedDB, outbox sync, device/GPS, language |
 | `lib/sync/` | Sync item schema (shared) + server processing |
 | `public/sw.js` | Service worker (offline app shell) |

@@ -9,6 +9,7 @@ import { counts, OUTBOX_EVENT } from "@/lib/client/outbox";
 import { categoryLabel } from "@/lib/i18n/dict";
 import { VideoBox } from "./VideoBox";
 import { TalkFlow } from "./TalkFlow";
+import { HazardForm } from "@/components/HazardForm";
 
 const cacheKey = (owner: string) => `bootstrap:${owner}`;
 
@@ -16,7 +17,7 @@ const cacheKey = (owner: string) => `bootstrap:${owner}`;
 export function EmployeeApp({ ownerId }: { ownerId: string }) {
   const { t, lang } = useLang();
   const [data, setData] = useState<Bootstrap | null>(null);
-  const [view, setView] = useState<"home" | "talk">("home");
+  const [view, setView] = useState<"home" | "talk" | "hazard">("home");
   const [pendingSigned, setPendingSigned] = useState(false);
 
   const load = useCallback(async () => {
@@ -73,6 +74,15 @@ export function EmployeeApp({ ownerId }: { ownerId: string }) {
     );
   }
 
+  if (view === "hazard") {
+    return (
+      <>
+        <AppHeader />
+        <main className="mx-auto flex max-w-xl flex-col gap-5 p-5"><HazardForm onClose={() => setView("home")} /></main>
+      </>
+    );
+  }
+
   const signed = data.signed_this_week || pendingSigned;
   const c = data.talk?.content[lang];
   const fmt = (iso: string) => new Date(iso).toLocaleString(lang === "es" ? "es-MX" : "en-US", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
@@ -115,6 +125,9 @@ export function EmployeeApp({ ownerId }: { ownerId: string }) {
             </>
           )}
         </section>
+
+        <button type="button" onClick={() => setView("hazard")} data-testid="report-hazard"
+          className="min-h-16 rounded-xl border-4 border-bad bg-white text-xl font-black text-bad active:translate-y-0.5">{t.reportHazard}</button>
 
         <section className="flex flex-col gap-2">
           <h2 className="text-xl font-black">{t.history}</h2>

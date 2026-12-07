@@ -19,6 +19,8 @@ export default async function SettingsPage() {
           <input type="number" name="overdue_red_days" min={1} max={10} defaultValue={s.overdue_red_days} className={input} /></label>
         <label className="flex flex-col gap-1 font-bold">{a.rotationStart}
           <input type="date" name="rotation_start_week" defaultValue={s.rotation_start_week} className={input} /></label>
+        <label className="flex flex-col gap-1 font-bold">{a.driveFolder}
+          <input name="drive_folder_id" defaultValue={s.drive_folder_id ?? ""} className="min-h-12 w-full rounded-lg border-2 border-ink bg-white px-3 font-mono text-sm" /></label>
         <p className="text-sm">{a.timezone}: <b>{s.timezone}</b></p>
         <Submit className="self-start bg-safety">{a.save}</Submit>
       </ActionForm>

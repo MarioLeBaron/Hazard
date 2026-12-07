@@ -34,7 +34,12 @@ export function apiSession() {
     const res = await fetch(BASE + path, {
       ...init,
       redirect: "manual",
-      headers: { "content-type": "application/json", cookie: [...jar].map(([k, v]) => `${k}=${v}`).join("; "), ...(init.headers ?? {}) },
+      headers: {
+        // multipart bodies set their own content-type (with the boundary)
+        ...(init.body instanceof FormData ? {} : { "content-type": "application/json" }),
+        cookie: [...jar].map(([k, v]) => `${k}=${v}`).join("; "),
+        ...(init.headers ?? {}),
+      },
     });
     for (const c of res.headers.getSetCookie()) {
       const [kv] = c.split(";");

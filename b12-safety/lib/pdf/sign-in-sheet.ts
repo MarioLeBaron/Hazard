@@ -31,6 +31,8 @@ export type SignInSheet = {
   recordId: string;
   /** e.g. "2026-12-07 07:31 PT" */
   generatedAt: string;
+  /** Hazards discussed / notes (crew meetings) or how it was delivered (individual). */
+  notes?: string | null;
   rows: SignInRow[];
 };
 
@@ -48,7 +50,7 @@ const COLS = [
   { key: "sig", label: "Signature / Firma", w: 176 },
 ] as const;
 const ROW_H = 40;
-const HEADER_BOTTOM = PAGE.h - 236; // y where the table starts on each page
+const HEADER_BOTTOM = PAGE.h - 258; // y where the table starts on each page
 const FOOTER_TOP = 64;
 
 type Fonts = { bold: PDFFont; reg: PDFFont };
@@ -97,6 +99,27 @@ function drawLetterhead(page: PDFPage, f: Fonts, logo: PDFImage, s: SignInSheet)
       page.drawText(fit(value, f.bold, 11, cellW - 96), { x: x + 92, y, size: 11, font: f.bold, color: BLACK });
     });
   });
+  // Notes: up to 2 wrapped lines, smaller type
+  const ny = top - lines.length * 21;
+  page.drawText("Notes / Notas", { x: margin, y: ny, size: 8, font: f.reg, color: BLACK });
+  wrap(s.notes?.replace(/\s+/g, " ").trim() || "—", f.reg, 9, fullW - 96, 2)
+    .forEach((t, i) => page.drawText(t, { x: margin + 92, y: ny - i * 11, size: 9, font: f.reg, color: BLACK }));
+}
+
+/** Greedy word wrap; the last allowed line gets an ellipsis if text is left over. */
+export function wrap(text: string, font: PDFFont, size: number, maxW: number, maxLines: number): string[] {
+  const out: string[] = [];
+  let cur = "";
+  const words = text.split(" ");
+  for (let i = 0; i < words.length; i++) {
+    const next = cur ? `${cur} ${words[i]}` : words[i];
+    if (font.widthOfTextAtSize(next, size) <= maxW) { cur = next; continue; }
+    if (out.length === maxLines - 1) return [...out, fit(words.slice(i).length ? `${cur} ${words.slice(i).join(" ")}` : cur, font, size, maxW)];
+    out.push(fit(cur || words[i], font, size, maxW));
+    cur = cur ? words[i] : "";
+  }
+  if (cur) out.push(cur);
+  return out.slice(0, maxLines);
 }
 
 function drawTableHeader(page: PDFPage, f: Fonts) {

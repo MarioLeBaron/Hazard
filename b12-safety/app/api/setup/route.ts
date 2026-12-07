@@ -4,13 +4,14 @@ import { adminClient } from "@/lib/supabase/admin";
 import { readTalkFiles } from "@/lib/content/load-files";
 import { loadContent } from "@/lib/seed/load-content";
 import { loadDemoData } from "@/lib/seed/demo-data";
+import { createOrPromoteAdmin } from "@/lib/auth/first-admin";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
 /**
  * One-time setup from the browser (no terminal needed).
- * POST { step: "content" | "demo" } with header x-setup-token = SETUP_TOKEN env var.
+ * POST { step: "content" | "demo" | "admin", name?, phone? } with header x-setup-token = SETUP_TOKEN env var.
  * Disabled when SETUP_TOKEN is not set.
  */
 export async function POST(req: Request) {
@@ -23,11 +24,12 @@ export async function POST(req: Request) {
   if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) {
     return NextResponse.json({ ok: false, error: "Wrong setup token." }, { status: 401 });
   }
-  const { step } = (await req.json().catch(() => ({}))) as { step?: string };
+  const { step, name, phone } = (await req.json().catch(() => ({}))) as { step?: string; name?: string; phone?: string };
   try {
     const sb = adminClient();
     if (step === "content") return NextResponse.json({ ok: true, result: await loadContent(sb, readTalkFiles()) });
     if (step === "demo") return NextResponse.json({ ok: true, result: await loadDemoData(sb) });
+    if (step === "admin") return NextResponse.json({ ok: true, result: await createOrPromoteAdmin(sb, name ?? "", phone ?? "") });
     return NextResponse.json({ ok: false, error: "Unknown step" }, { status: 400 });
   } catch (e) {
     return NextResponse.json({ ok: false, error: (e as Error).message }, { status: 500 });

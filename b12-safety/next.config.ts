@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
     "/api/setup": ["./content/talks/**/*.json"],
     "/talks": ["./content/talks/**/*.json"],
     "/talks/[slug]": ["./content/talks/**/*.json"],
+    // logo embedded in PDFs (public/ files are not in the server bundle by default)
+    "/api/reports/**": ["./public/brand/b12-logo.png"],
+    "/api/cron/weekly": ["./public/brand/b12-logo.png"],
   },
 };
 

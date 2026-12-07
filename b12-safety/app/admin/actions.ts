@@ -227,8 +227,19 @@ export async function saveSettings(_: ActionState, fd: FormData): Promise<Action
   if (!Number.isInteger(red) || red < 1 || red > 10 || !Number.isInteger(amber) || amber < 1 || amber > red) return bad(a.errDays);
   if (!isMonday(start)) return bad(a.errMonday);
   const r = await sb.from("company_settings").update({
-    overdue_amber_days: amber, overdue_red_days: red, rotation_start_week: start, updated_at: new Date().toISOString(),
+    overdue_amber_days: amber, overdue_red_days: red, rotation_start_week: start, drive_folder_id: opt(fd, "drive_folder_id"), updated_at: new Date().toISOString(),
   }).eq("id", 1);
+  if (r.error) return bad(a.errGeneric + r.error.message);
+  revalidatePath("/admin", "layout");
+  return done(a.saved);
+}
+
+// ---------------------------------------------------------------- hazards
+export async function setHazardStatus(_: ActionState, fd: FormData): Promise<ActionState> {
+  const { a, sb } = await ctx();
+  const status = str(fd, "status");
+  if (!["new", "seen", "closed"].includes(status)) return bad(a.errGeneric + "status");
+  const r = await sb.from("hazard_reports").update({ status }).eq("id", str(fd, "id"));
   if (r.error) return bad(a.errGeneric + r.error.message);
   revalidatePath("/admin", "layout");
   return done(a.saved);

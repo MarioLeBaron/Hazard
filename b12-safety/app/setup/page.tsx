@@ -12,7 +12,7 @@ export default async function SetupPage() {
         <ol className="list-decimal pl-6 text-lg">
           <li>Run <code>supabase/setup.sql</code> in Supabase → SQL Editor (see README).</li>
           <li>Enter the SETUP_TOKEN you put in Vercel.</li>
-          <li>Press 1, then 2. Safe to press again.</li>
+          <li>Press 1 (talks), then 2 (your own Safety Manager login). Press 3 only for a test/demo copy. Safe to press again.</li>
         </ol>
         <SetupForm />
       </main>

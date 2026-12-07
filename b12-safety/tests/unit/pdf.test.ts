@@ -47,3 +47,17 @@ describe("sign-in sheet PDF", () => {
     expect(doc.getPageCount()).toBe(3);
   });
 });
+
+import { wrap } from "@/lib/pdf/sign-in-sheet";
+import { PDFDocument as PD, StandardFonts as SF } from "pdf-lib";
+describe("note wrapping", () => {
+  it("wraps to 2 lines and ends with … when too long", async () => {
+    const f = await (await PD.create()).embedFont(SF.Helvetica);
+    const txt = "Hazards discussed: cords across the hallway by the elevator and open shaft on level 2, plus the scissor lift parked on the ramp near the loading dock which needs chocks";
+    const lines = wrap(txt, f, 9, 200, 2);
+    expect(lines).toHaveLength(2);
+    expect(lines.every((l) => f.widthOfTextAtSize(l, 9) <= 200)).toBe(true);
+    expect(lines[1].endsWith("…")).toBe(true);
+    expect(wrap("short note", f, 9, 200, 2)).toEqual(["short note"]);
+  });
+});

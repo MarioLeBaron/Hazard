@@ -28,6 +28,7 @@ if (!fs.existsSync(".env.local")) {
     `NEXT_PUBLIC_SUPABASE_ANON_KEY=${env.ANON_KEY}`,
     `SUPABASE_SERVICE_ROLE_KEY=${env.SERVICE_ROLE_KEY}`,
     "SETUP_TOKEN=local-setup-token-123",
+    "CRON_SECRET=local-cron-secret-not-for-production",
     "AUTH_EMAIL_DOMAIN=phone.b12safety.invalid",
     "",
   ].join("\n"));

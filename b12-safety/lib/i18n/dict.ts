@@ -116,6 +116,18 @@ const en = {
   people: "people",
   noTalkAssigned: "No talk assigned this week. Pick one.",
   noOne: "Nobody",
+  // Phase 5: hazard report (stub)
+  reportHazard: "⚠ Report a hazard",
+  hazardTitle: "Report a hazard",
+  hazardEmergency: "Someone hurt or in danger? Stop work, call your foreman. Emergency: 911.",
+  hazardWhat: "What did you see, and where?",
+  hazardPhoto: "Add a photo (optional)",
+  hazardSend: "Send report",
+  hazardSent: "Sent to the Safety Manager. Thank you!",
+  hazardNeedsSignal: "Needs signal to send. Write it down and try again when you have signal.",
+  hazardTooBig: "Photo is too big (max 8 MB).",
+  hazardShort: "Write a few words about the hazard.",
+  hazardFailed: "Could not send. Try again.",
 };
 const es: typeof en = {
   appName: "B12 Seguridad",
@@ -230,6 +242,17 @@ const es: typeof en = {
   people: "personas",
   noTalkAssigned: "No hay plática asignada esta semana. Escoge una.",
   noOne: "Nadie",
+  reportHazard: "⚠ Reportar un peligro",
+  hazardTitle: "Reportar un peligro",
+  hazardEmergency: "¿Alguien lastimado o en peligro? Paren el trabajo, llamen a su mayordomo. Emergencia: 911.",
+  hazardWhat: "¿Qué viste y dónde?",
+  hazardPhoto: "Agrega una foto (opcional)",
+  hazardSend: "Enviar reporte",
+  hazardSent: "Enviado al encargado de seguridad. ¡Gracias!",
+  hazardNeedsSignal: "Se necesita señal para enviar. Anótalo y vuelve a intentar cuando tengas señal.",
+  hazardTooBig: "La foto es muy grande (máx. 8 MB).",
+  hazardShort: "Escribe unas palabras sobre el peligro.",
+  hazardFailed: "No se pudo enviar. Intenta de nuevo.",
 };
 export const DICT: Record<Lang, typeof en> = { en, es };
 export type Dict = typeof en;
