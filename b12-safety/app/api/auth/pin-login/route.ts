@@ -4,7 +4,7 @@ import { z } from "zod";
 import { adminClient } from "@/lib/supabase/admin";
 import { userClient, homeFor, type Role } from "@/lib/supabase/server";
 import { normalizePhone, phoneToAuthEmail, isValidPin } from "@/lib/auth/phone";
-import { afterAttempt, isLocked, minutesLeft, MAX_ATTEMPTS } from "@/lib/auth/lockout";
+import { LOCK_MINUTES, MAX_ATTEMPTS } from "@/lib/auth/lockout";
 
 export const runtime = "nodejs";
 
@@ -23,24 +23,29 @@ export async function POST(req: Request) {
   const admin = adminClient();
   const { data: profile } = await admin.from("profiles").select("id, role, active").eq("phone", phone).maybeSingle();
   const { data: pin } = profile
-    ? await admin.from("auth_pins").select("pin_hash, failed_attempts, locked_until").eq("profile_id", profile.id).maybeSingle()
+    ? await admin.from("auth_pins").select("pin_hash").eq("profile_id", profile.id).maybeSingle()
     : { data: null };
 
-  const now = new Date();
   if (!profile || !profile.active || !pin) {
     await bcrypt.compare(parsed.data.pin, DUMMY_HASH);
     return fail({ ok: false, error: "wrong" }, 401);
   }
-  if (isLocked(pin, now)) return fail({ ok: false, error: "locked", minutes: minutesLeft(pin, now) }, 423);
+
+  // Count the attempt FIRST, in one locked database step, so parallel guesses can't skip the lockout.
+  const { data: att, error: attErr } = await admin
+    .rpc("pin_attempt", { p_profile: profile.id, p_max: MAX_ATTEMPTS, p_lock_minutes: LOCK_MINUTES })
+    .single<{ allowed: boolean; attempts: number; locked_until: string | null }>();
+  if (attErr || !att) return fail({ ok: false, error: "server" }, 500);
+  const minutes = (until: string | null) => Math.max(1, Math.ceil(((until ? Date.parse(until) : Date.now()) - Date.now()) / 60_000));
+  if (!att.allowed) return fail({ ok: false, error: "locked", minutes: minutes(att.locked_until) }, 423);
 
   const ok = await bcrypt.compare(parsed.data.pin, pin.pin_hash);
-  const next = afterAttempt(pin, ok, now);
-  const upd = await admin.from("auth_pins").update(next).eq("profile_id", profile.id);
-  if (upd.error) return fail({ ok: false, error: "server" }, 500);
   if (!ok) {
-    if (isLocked(next, now)) return fail({ ok: false, error: "locked", minutes: minutesLeft(next, now) }, 423);
-    return fail({ ok: false, error: "wrong", left: MAX_ATTEMPTS - next.failed_attempts }, 401);
+    if (att.locked_until) return fail({ ok: false, error: "locked", minutes: minutes(att.locked_until) }, 423);
+    return fail({ ok: false, error: "wrong", left: MAX_ATTEMPTS - att.attempts }, 401);
   }
+  const reset = await admin.from("auth_pins").update({ failed_attempts: 0, locked_until: null }).eq("profile_id", profile.id);
+  if (reset.error) return fail({ ok: false, error: "server" }, 500);
 
   // PIN ok → mint a Supabase session without any password: one-time token, verified server-side.
   // Nothing is emailed (generateLink only returns the token).

@@ -5,6 +5,7 @@ import { readTalkFiles } from "@/lib/content/load-files";
 import { loadContent } from "@/lib/seed/load-content";
 import { loadDemoData } from "@/lib/seed/demo-data";
 import { createOrPromoteAdmin } from "@/lib/auth/first-admin";
+import { adminStepBlocked, demoStepBlocked } from "@/lib/auth/setup-guard";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -28,6 +29,12 @@ export async function POST(req: Request) {
   try {
     const sb = adminClient();
     if (step === "content") return NextResponse.json({ ok: true, result: await loadContent(sb, readTalkFiles()) });
+    if (step === "demo" || step === "admin") {
+      const { data: people, error } = await sb.from("profiles").select("phone, role, active");
+      if (error) throw new Error(error.message);
+      const blocked = step === "demo" ? demoStepBlocked(people ?? []) : adminStepBlocked(people ?? []);
+      if (blocked) return NextResponse.json({ ok: false, error: blocked }, { status: 409 });
+    }
     if (step === "demo") return NextResponse.json({ ok: true, result: await loadDemoData(sb) });
     if (step === "admin") return NextResponse.json({ ok: true, result: await createOrPromoteAdmin(sb, name ?? "", phone ?? "") });
     return NextResponse.json({ ok: false, error: "Unknown step" }, { status: 400 });

@@ -32,7 +32,7 @@ const gpsCols = (g: { lat: number; lng: number; acc: number } | null) => ({
   gps_accuracy_m: g ? Math.round(g.acc) : null,
 });
 
-async function storePng(ctx: Ctx, item: IndividualSignatureItem | CrewSignatureItem): Promise<{ path: string } | ItemResult> {
+async function storePng(ctx: Ctx, item: IndividualSignatureItem | CrewSignatureItem): Promise<{ path: string; fresh: boolean } | ItemResult> {
   const png = Buffer.from(item.png_b64, "base64");
   if (png.length > 300_000 || !png.subarray(0, 8).equals(PNG_MAGIC)) return { id: item.id, status: "rejected", reason: "bad_png" };
   const hash = createHash("sha256").update(png).digest("hex");
@@ -41,7 +41,7 @@ async function storePng(ctx: Ctx, item: IndividualSignatureItem | CrewSignatureI
   const up = await ctx.admin.storage.from("signatures").upload(path, png, { contentType: "image/png", upsert: false });
   // Already there = an earlier attempt uploaded it but didn't finish the row. Fine (same id, same hash).
   if (up.error && !/exists|duplicate/i.test(up.error.message)) return { id: item.id, status: "retry", reason: "upload_failed" };
-  return { path };
+  return { path, fresh: !up.error };
 }
 
 async function syncMeeting(ctx: Ctx, m: MeetingItem): Promise<ItemResult> {
@@ -65,7 +65,13 @@ async function syncSignature(ctx: Ctx, s: IndividualSignatureItem | CrewSignatur
     : { ...common, mode: "crew", meeting_id: s.meeting_id, employee_id: s.employee_id, guest_name: s.guest_name,
         identity_method: s.employee_id ? "crew_name_tap" : "guest" };
   const { error } = await ctx.user.from("signatures").insert(row);
-  return classify(s.id, error);
+  const result = classify(s.id, error);
+  // No row for this image → don't leave the file behind. Keep it only when the row exists
+  // (ok, or "duplicate" of an earlier attempt that uploaded this same file).
+  if (result.status !== "ok" && !(result.status === "duplicate" && !stored.fresh)) {
+    await ctx.admin.storage.from("signatures").remove([stored.path]).catch(() => {});
+  }
+  return result;
 }
 
 /** Process one batch. Never throws for a single bad item; each item gets its own result. */

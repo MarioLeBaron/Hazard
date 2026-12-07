@@ -19,6 +19,8 @@ export async function createOrPromoteAdmin(sb: SupabaseClient, fullName: string,
   if (id) {
     const u = await sb.from("profiles").update({ role: "admin", active: true, full_name: name }).eq("id", id);
     if (u.error) throw new Error(u.error.message);
+    const b = await sb.auth.admin.updateUserById(id, { ban_duration: "none" }); // undo a past deactivation
+    if (b.error) throw new Error(b.error.message);
   } else {
     id = await ensureAuthUser(sb, phoneToAuthEmail(phone), phone);
     const p = await sb.from("profiles").insert({ id, full_name: name, phone, role: "admin", preferred_language: "en", active: true });

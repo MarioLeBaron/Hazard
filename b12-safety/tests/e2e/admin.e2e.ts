@@ -1,7 +1,9 @@
 import crypto from "node:crypto";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import type { Browser, Page } from "playwright";
+import { createClient } from "@supabase/supabase-js";
 import { admin, apiSession, BASE, chromium, JOBSITE_1, makeCrew, makeEmployee, uiLogin } from "./helpers";
+import { phoneToAuthEmail } from "@/lib/auth/phone";
 
 let browser: Browser;
 beforeAll(async () => { browser = await chromium.launch(); });
@@ -50,6 +52,10 @@ describe("manage people", () => {
     const { page, errors, ctx } = await adminPage();
     await page.goto(BASE + "/admin/people", { waitUntil: "networkidle" });
     const digits = `555${crypto.randomInt(1_000_000, 9_999_999)}`;
+    // Someone pre-registers this phone's login with a password they know (security review #2)
+    const known = "attacker-knows-this-1";
+    const pre = await admin().auth.admin.createUser({ email: phoneToAuthEmail(`+1${digits}`), password: known, email_confirm: true });
+    expect(pre.error).toBeNull();
     await page.getByTestId("add-person").click();
     const f = page.getByTestId("add-person-form");
     await f.locator("[name=full_name]").fill(`E2E Added ${digits.slice(-4)}`);
@@ -63,6 +69,10 @@ describe("manage people", () => {
 
     const { data: prof } = await admin().from("profiles").select("id, role, preferred_language, active").eq("phone", phone).single();
     expect(prof).toMatchObject({ role: "employee", preferred_language: "es", active: true });
+    // ...the pre-registered login was replaced, so that password is useless
+    expect(prof!.id).not.toBe(pre.data.user!.id);
+    const anon = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, { auth: { persistSession: false } });
+    expect((await anon.auth.signInWithPassword({ email: phoneToAuthEmail(phone), password: known })).error).not.toBeNull();
 
     // duplicate phone is refused (form stays open after adding)
     await f.locator("[name=full_name]").fill("E2E Dup");
@@ -81,6 +91,9 @@ describe("manage people", () => {
     await row.getByTestId("deactivate").click();
     await page.getByTestId(`person-${phone}`).waitFor({ state: "detached" });
     expect(await loginStatus(phone, pin2)).toBe(401);
+    // the login itself is blocked too (no token refresh for a session that was already open)
+    const { data: au } = await admin().auth.admin.getUserById(prof!.id);
+    expect(Date.parse(au.user!.banned_until!)).toBeGreaterThan(Date.now() + 365 * 86_400_000);
     expect(errors).toEqual([]);
     await ctx.close();
   });

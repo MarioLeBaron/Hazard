@@ -73,7 +73,7 @@ export async function loadDemoData(sb: SupabaseClient, now = new Date()) {
   must(await sb.from("jobsites").upsert([...DEMO.jobsites]), "jobsites");
 
   const uid: Record<string, string> = {};
-  for (const p of DEMO.people) uid[p.key] = await ensureAuthUser(sb, phoneToAuthEmail(p.phone), p.phone);
+  for (const p of DEMO.people) uid[p.key] = await ensureAuthUser(sb, phoneToAuthEmail(p.phone), p.phone, { adopt: true });
 
   must(await sb.from("profiles").upsert(DEMO.people.map((p) => ({
     id: uid[p.key], full_name: p.name, phone: p.phone, role: p.role, preferred_language: p.lang, active: true,

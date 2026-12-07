@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto";
 import type { PGlite } from "@electric-sql/pglite";
 
 export const U = {
@@ -50,16 +51,34 @@ export async function loadFixtures(db: PGlite): Promise<void> {
 let n = 0;
 export const uuid = () => `00000000-0000-4000-8000-${String(++n).padStart(12, "0")}`;
 
-export function individualSig(employee: string, answers: number[] | null, extra: Record<string, unknown> = {}) {
+/** A path like the server writes (YYYY/MM/<id>.png), a unique image hash, and a recent time. */
+const sigFile = (id: string) => {
+  const d = new Date();
   return {
-    id: uuid(), mode: "individual", employee_id: employee, talk_version_id: TV, language: "en",
-    quiz_answers: answers, signature_path: `2027/${employee}.png`, signature_sha256: SHA,
-    signed_at: "2027-01-05T15:00:00Z", identity_method: "pin_session", ...extra,
+    signature_path: `${d.getUTCFullYear()}/${String(d.getUTCMonth() + 1).padStart(2, "0")}/${id}.png`,
+    signature_sha256: randomUUID().replace(/-/g, "") + randomUUID().replace(/-/g, ""),
+    signed_at: new Date(d.getTime() - 60_000).toISOString(),
+  };
+};
+
+export function individualSig(employee: string, answers: number[] | null, extra: Record<string, unknown> = {}) {
+  const id = uuid();
+  return {
+    id, mode: "individual", employee_id: employee, talk_version_id: TV, language: "en",
+    quiz_answers: answers, ...sigFile(id), identity_method: "pin_session", ...extra,
   };
 }
 
 /** INSERT helper using parameters. arrays -> postgres arrays. */
 export async function insert(db: PGlite, table: string, row: Record<string, unknown>) {
+  // The real server stores the PNG first; mimic that (as superuser, then back to the caller's role).
+  if (table === "signatures" && typeof row.signature_path === "string" && !row.no_file) {
+    const who = (await db.query<{ r: string }>("select current_user as r")).rows[0].r;
+    await db.exec("reset role");
+    await db.query("insert into storage.objects (bucket_id, name) values ('signatures', $1)", [row.signature_path]);
+    await db.exec(`set role ${who}`);
+  }
+  if ("no_file" in row) { row = { ...row }; delete row.no_file; }
   const cols = Object.keys(row);
   const vals = cols.map((_, i) => `$${i + 1}`);
   return db.query(`insert into public.${table} (${cols.join(",")}) values (${vals.join(",")}) returning *`, Object.values(row));
@@ -72,9 +91,9 @@ export function meeting(crew: string, foreman: string, extra: Record<string, unk
   };
 }
 export function crewSig(meetingId: string, person: { employee_id?: string; guest_name?: string }, extra: Record<string, unknown> = {}) {
+  const id = uuid();
   return {
-    id: uuid(), mode: "crew", meeting_id: meetingId, talk_version_id: TV, language: "es",
-    signature_path: `2027/${uuid()}.png`, signature_sha256: SHA, signed_at: "2027-01-05T14:10:00Z",
-    identity_method: person.guest_name ? "guest" : "crew_name_tap", ...person, ...extra,
+    id, mode: "crew", meeting_id: meetingId, talk_version_id: TV, language: "es",
+    ...sigFile(id), identity_method: person.guest_name ? "guest" : "crew_name_tap", ...person, ...extra,
   };
 }

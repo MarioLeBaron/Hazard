@@ -109,25 +109,39 @@ export async function addPerson(_: ActionState, fd: FormData): Promise<ActionSta
 }
 
 export async function updatePerson(_: ActionState, fd: FormData): Promise<ActionState> {
-  const { a, sb } = await ctx();
+  const { me, a, sb } = await ctx();
   const id = str(fd, "id"), full_name = str(fd, "full_name");
   const phone = normalizePhone(str(fd, "phone"));
+  const newRole = role(str(fd, "role"));
   if (!full_name) return bad(a.errName);
   if (!phone) return bad(a.errPhone);
-  const cur = await sb.from("profiles").select("phone").eq("id", id).single();
+  const cur = await sb.from("profiles").select("phone, role").eq("id", id).single();
   if (cur.error) return bad(a.errGeneric + cur.error.message);
-  if (cur.data.phone !== phone) {
+  if (id === me.id && newRole !== cur.data.role) return bad(a.errSelfRole);
+  const phoneChanged = cur.data.phone !== phone;
+  if (phoneChanged) {
     const taken = await sb.from("profiles").select("id").eq("phone", phone).maybeSingle();
     if (taken.data) return bad(a.errPhoneTaken);
-    // login looks the user up by phone, then signs in the auth user whose email is derived from it
-    const u = await adminClient().auth.admin.updateUserById(id, { email: phoneToAuthEmail(phone), email_confirm: true, user_metadata: { phone } });
-    if (u.error) return bad(a.errGeneric + u.error.message);
   }
+  // Profile first (the unique phone index catches races), then the auth email; undo the phone if that fails.
   const r = await sb.from("profiles").update({
-    full_name, phone, role: role(str(fd, "role")), crew_id: opt(fd, "crew_id"),
+    full_name, phone, role: newRole, crew_id: opt(fd, "crew_id"),
     preferred_language: lang(str(fd, "lang")), employee_number: opt(fd, "employee_number"),
   }).eq("id", id);
-  if (r.error) return bad(a.errGeneric + r.error.message);
+  if (r.error) return bad(r.error.code === "23505" ? a.errPhoneTaken : a.errGeneric + r.error.message);
+  if (phoneChanged) {
+    // login looks the user up by phone, then signs in the auth user whose email is derived from it
+    const u = await adminClient().auth.admin.updateUserById(id, { email: phoneToAuthEmail(phone), email_confirm: true, user_metadata: { phone } });
+    if (u.error) {
+      await sb.from("profiles").update({ phone: cur.data.phone }).eq("id", id);
+      return bad(a.errGeneric + u.error.message);
+    }
+  }
+  if (newRole === "employee") {
+    // a worker can't stay listed as a crew's foreman
+    const c = await sb.from("crews").update({ foreman_id: null }).eq("foreman_id", id);
+    if (c.error) return bad(a.errGeneric + c.error.message);
+  }
   revalidatePath("/admin", "layout");
   return done(a.saved);
 }
@@ -147,6 +161,9 @@ export async function setPersonActive(_: ActionState, fd: FormData): Promise<Act
   if (id === me.id && !active) return bad(a.errSelf);
   const r = await sb.from("profiles").update({ active }).eq("id", id);
   if (r.error) return bad(a.errGeneric + r.error.message);
+  // Also block the login itself (no new sessions, no token refresh). Records stay.
+  const b = await adminClient().auth.admin.updateUserById(id, { ban_duration: active ? "none" : "876000h" });
+  if (b.error) return bad(a.errGeneric + b.error.message);
   revalidatePath("/admin", "layout");
   return done(a.saved);
 }

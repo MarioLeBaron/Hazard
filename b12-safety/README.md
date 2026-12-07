@@ -33,6 +33,8 @@ You need: a GitHub login (you already have one) and an email address. Both servi
 | `anon` / **publishable** key | `NEXT_PUBLIC_SUPABASE_ANON_KEY` |
 | `service_role` / **secret** key | `SUPABASE_SERVICE_ROLE_KEY` ⚠ keep secret |
 
+7. **Turn off public sign-up** (important): left menu → **Authentication** → **Sign In / Providers** → turn **off** "Allow new users to sign up" → **Save**. The app creates every login itself; leaving this on lets strangers make accounts.
+
 ### Step 2 — Put the app online (Vercel)
 
 1. Go to **vercel.com** → **Sign up** → **Continue with GitHub**.
@@ -61,6 +63,8 @@ You need: a GitHub login (you already have one) and an email address. Both servi
 4. **2. First Safety Manager login**: type your name + phone → **Create login + PIN** → write the PIN down (shown once).
 5. (Test copy only) Press **3. Load demo data** → wait for ✔. Don't load demo data in the real one.
 6. When you're done, go back to Vercel → Settings → Environment Variables → **delete `SETUP_TOKEN`** → Redeploy. This turns the setup page off.
+   - Even while it's on: step 2 stops working once a real Safety Manager exists, and step 3 refuses once real people are added.
+   - **Lost the only Safety Manager PIN?** Supabase → SQL Editor → `update public.profiles set active = false where phone = '+1XXXXXXXXXX';` (their 10 digits) → set `SETUP_TOKEN` again → `/setup` step 2 with the same phone → new PIN. Their records stay.
 
 ### Demo logins (test data only, from Step 3.4)
 
@@ -180,6 +184,8 @@ npm run dev
 | `lib/client/` | Browser-side: IndexedDB, outbox sync, device/GPS, language |
 | `lib/sync/` | Sync item schema (shared) + server processing |
 | `public/sw.js` | Service worker (offline app shell) |
+
+**Security notes:** see [`../docs/b12-safety/SECURITY.md`](../docs/b12-safety/SECURITY.md) (what's protected, known limits).
 
 **Records are append-only.** Database triggers block UPDATE/DELETE/TRUNCATE on signatures, meetings, talk versions, assignments and releases, even for the service role. To fix a record, insert a new row with `corrects_signature_id` and a `correction_note`.
 

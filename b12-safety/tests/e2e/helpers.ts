@@ -69,11 +69,13 @@ export async function uiLogin(page: Page, digits: string, pin: string) {
   for (const d of pin) await page.getByRole("button", { name: d, exact: true }).click();
 }
 
+/** A different squiggle every time (the database refuses the same signature image twice). */
 export async function drawSignature(page: Page) {
   const box = (await page.getByTestId("signature-pad").boundingBox())!;
-  await page.mouse.move(box.x + 30, box.y + 110);
+  const x0 = 20 + crypto.randomInt(30), y0 = 90 + crypto.randomInt(40), amp = 20 + crypto.randomInt(30), f = 1.5 + Math.random() * 2;
+  await page.mouse.move(box.x + x0, box.y + y0);
   await page.mouse.down();
-  for (let i = 0; i < 20; i++) await page.mouse.move(box.x + 30 + i * 14, box.y + 110 + Math.sin(i / 2) * 40, { steps: 2 });
+  for (let i = 0; i < 20; i++) await page.mouse.move(box.x + x0 + i * 14, box.y + y0 + Math.sin(i / f) * amp, { steps: 2 });
   await page.mouse.up();
 }
 

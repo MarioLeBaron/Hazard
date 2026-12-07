@@ -94,6 +94,10 @@ describe("bootstrap + sync (individual sign-off)", () => {
     const item = sigItem(boot.talk!.version_id, wrong);
     const r = await (await s.call("/api/sync", { method: "POST", body: JSON.stringify({ items: [item] }) })).json();
     expect(r.results[0]).toMatchObject({ status: "rejected", reason: "quiz_not_passed" });
+    // no orphan image left behind for a refused row
+    const d = new Date(item.signed_at);
+    const path = `${d.getUTCFullYear()}/${String(d.getUTCMonth() + 1).padStart(2, "0")}/${item.id}.png`;
+    expect((await admin().storage.from("signatures").download(path)).error).not.toBeNull();
   });
 
   it("tampered signature image (hash mismatch) is rejected", async () => {
@@ -153,7 +157,7 @@ describe("crew sync security", () => {
     await s.login(c.foreman.phone, c.foreman.pin);
     const bundle = await (await s.call("/api/crew/bundle")).json();
     const tv = (await (await s.call(`/api/talks/${bundle.library[0].talk_id}`)).json()).version_id;
-    const png = fakeSignaturePng(7);
+    const png = fakeSignaturePng(crypto.randomInt(1e6));
     const sig = {
       type: "signature", mode: "crew", id: crypto.randomUUID(), meeting_id: crypto.randomUUID(), talk_version_id: tv, language: "en",
       signed_at: new Date().toISOString(), gps: null, device_info: { device_id: "e2e" }, png_b64: png.toString("base64"),
