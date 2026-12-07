@@ -1,0 +1,109 @@
+# B12 Safety
+
+Phone-first toolbox-talk app for California construction crews. Workers review the weekly talk, pass a short quiz and sign on their phone. Foremen run **Crew Sign Mode** on a tablet. Supports Cal/OSHA T8 CCR 1509(e). **It supplements foreman-led toolbox meetings. It does not replace them.**
+
+- Plan + data model: [`../docs/b12-safety/PLAN.md`](../docs/b12-safety/PLAN.md)
+- Talk content: `content/talks/` (52 talks, EN + ES) · Video scripts: `content/video-scripts/`
+- **Before rollout:** a qualified safety person must clear every item in [`content/REVIEW.md`](content/REVIEW.md)
+
+---
+
+## Setup (no coding needed) · ~30 minutes
+
+You need: a GitHub login (you already have one) and an email address. Both services have free plans.
+
+### Step 1 — Create the database (Supabase)
+
+1. Go to **supabase.com** → **Start your project** → sign in with GitHub.
+2. Click **New project**.
+   - Name: `b12-safety`
+   - Database password: click **Generate**, then save it in your password manager.
+   - Region: **West US (North California)**
+   - Click **Create new project**. Wait ~2 minutes.
+3. In the left menu click **SQL Editor** → **New query**.
+4. Open this file on GitHub: `b12-safety/supabase/setup.sql` → click **Raw** → select all → copy.
+5. Paste into the Supabase SQL Editor → click **Run**. You should see **Success. No rows returned.**
+   - If you see an error, don't run it twice. Send the error text to your developer.
+6. Left menu → **Project Settings** → **API Keys** (older projects: **API**). Copy these 3 values into a note:
+
+| Supabase shows it as | Call it |
+|---|---|
+| Project URL (Settings → Data API) | `NEXT_PUBLIC_SUPABASE_URL` |
+| `anon` / **publishable** key | `NEXT_PUBLIC_SUPABASE_ANON_KEY` |
+| `service_role` / **secret** key | `SUPABASE_SERVICE_ROLE_KEY` ⚠ keep secret |
+
+### Step 2 — Put the app online (Vercel)
+
+1. Go to **vercel.com** → **Sign up** → **Continue with GitHub**.
+2. Click **Add New… → Project** → find the **Hazard** repo → **Import**.
+3. **Root Directory**: click **Edit** → choose `b12-safety` → **Continue**.
+4. Open **Environment Variables** and add these 5 (name → value):
+
+| Name | Value |
+|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | from Step 1 |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | from Step 1 |
+| `SUPABASE_SERVICE_ROLE_KEY` | from Step 1 |
+| `SETUP_TOKEN` | make up a long password (12+ characters) |
+| `AUTH_EMAIL_DOMAIN` | `phone.b12safety.invalid` |
+
+5. Click **Deploy**. Wait ~2 minutes. Vercel gives you a link like `https://b12-safety-xxxx.vercel.app`.
+
+### Step 3 — Load the talks (+ demo data)
+
+1. Open `https://YOUR-LINK.vercel.app/setup`
+2. Type your `SETUP_TOKEN`.
+3. Press **1. Load 52 talks** → wait for ✔.
+4. (Testing only) Press **2. Load demo data** → wait for ✔.
+5. When you're done, go back to Vercel → Settings → Environment Variables → **delete `SETUP_TOKEN`** → Redeploy. This turns the setup page off.
+
+### Demo logins (test data only, from Step 3.4)
+
+Login screen arrives in Phase 2. Phones use the fake 555-01XX range.
+
+| Role | Name | Phone | PIN |
+|---|---|---|---|
+| Admin / Safety Manager | Laura Méndez | (559) 555-0100 | 0000 |
+| Foreman (Crew A + B) | Ramón Torres | (559) 555-0101 | 1111 |
+| Crew A – Framing | José Hernández · Mike Johnson · Luis García | 555-0111 · 0112 · 0113 | 2001 · 2002 · 2003 |
+| Crew B – Board & Tape | Carlos Ramírez · Dave Miller · Juan Pérez | 555-0114 · 0115 · 0116 | 2004 · 2005 · 2006 |
+
+Demo history: **Crew A = green** (met yesterday). **Crew B = red** (no meeting for 12 working days). Luis missed the last Crew A meeting, and one guest ("Pedro") signed it.
+
+---
+
+## Videos (one file per talk, per language)
+
+- Make each video in Canva from `content/video-scripts/NN-slug.md`, export **MP4, 720p**.
+- Supabase → **Storage** → bucket **videos** → create a folder per talk → upload `en.mp4` and `es.mp4`.
+  Example: `videos/27-heat-illness-outdoor/en.mp4`
+- Phones only download **that week's** video, after the Safety Manager sends the week's talk.
+
+---
+
+## For developers
+
+```bash
+cd b12-safety
+cp .env.example .env.local     # fill in values
+npm install
+npm test                       # unit + database tests (PGlite: real Postgres in WASM, no Docker)
+npm run content:check          # validates all talks + rewrites content/REVIEW.md
+npm run db:setup-sql           # rebuilds supabase/setup.sql from supabase/migrations/
+npm run content:load           # loads talks via service role (same as /setup step 1)
+npm run seed:demo              # demo data (same as /setup step 2)
+npm run dev
+```
+
+| Folder | What |
+|---|---|
+| `supabase/migrations/` | Schema, triggers (append-only, quiz gate), RLS, storage policies |
+| `content/` | Talks JSON, video scripts, style guide, REVIEW list |
+| `lib/` | `workdays.ts` (1509(e) working-day math), content schema, seed, auth helpers |
+| `tests/db/` | Immutability, quiz gating, RLS: run against the real migrations |
+| `tests/unit/` | Working days, content, phone/PIN |
+
+**Records are append-only.** Database triggers block UPDATE/DELETE/TRUNCATE on signatures, meetings, talk versions, assignments and releases, even for the service role. To fix a record, insert a new row with `corrects_signature_id` and a `correction_note`.
+
+### Editing a talk
+Change the JSON, **increase `version`**, run `npm run content:check`, then `/setup` step 1 (or `npm run content:load`). Old signatures keep pointing to the version people actually signed.

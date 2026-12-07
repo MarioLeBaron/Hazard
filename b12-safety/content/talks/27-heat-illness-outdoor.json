@@ -1,0 +1,91 @@
+{
+  "number": 27,
+  "slug": "heat-illness-outdoor",
+  "category": "Heat",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3395"
+  ],
+  "review_notes": [],
+  "quiz_key": [
+    1,
+    0,
+    2
+  ],
+  "en": {
+    "title": "Heat Illness Prevention – Outdoor",
+    "script": "Today we're talking about heat illness when we work outside.\n\nHeat can make you sick fast. It can even kill. In California, we must have a written heat plan. It says how we give you water, shade, and rest, and what we do in an emergency. A copy is at the job trailer. Ask to see it.\n\nHere's what you get. Fresh, cool water, free, close to where you work. Shade when it gets above 80 degrees. And you can take a cool-down break in the shade any time you feel too hot. Nobody will give you a hard time for it.\n\nWhen it hits 95 degrees or more, we go on high-heat rules. We meet before work to go over the plan. We check on each other more. The foreman watches the crew, or we use a buddy system. And we remind you all day to drink water.\n\nThink about framing an outside wall in July. You're up on a baker scaffold, in full sun, with a screw gun in your hand. Or you're loading board off a truck at noon. That's hard work in hot sun.\n\nKnow the signs. Headache. Dizzy. Cramps. Sick to your stomach. Heavy sweat, or no sweat at all. Mixed up, or acting strange. If you see this in yourself or a buddy, tell your foreman right away. Get them to the shade. Give them water if they can drink. Never leave them alone, and don't send them home alone.\n\nIf someone passes out, throws up, or can't think straight, that's an emergency. Call 911 right away. Give the exact address and the cross street. Send someone to meet the ambulance at the gate.\n\nSo: drink water, use the shade, rest when you need to, and watch your buddy.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Drink water all day. It's free and close to your work.",
+      "Shade is set up when it's over 80°F. Use it.",
+      "Take a cool-down rest in the shade any time you need it.",
+      "At 95°F or more: high-heat rules, buddy checks, and water reminders.",
+      "Passing out or confusion is an emergency. Call 911 right away."
+    ],
+    "quiz": [
+      {
+        "question": "When must shade be set up on an outdoor job?",
+        "options": [
+          "Only at 100°F",
+          "When it's over 80°F",
+          "Only at lunch"
+        ]
+      },
+      {
+        "question": "A coworker is dizzy and confused. What do you do?",
+        "options": [
+          "Tell the foreman, get them to shade, get help",
+          "Send them home to rest",
+          "Tell them to drink a soda and keep working"
+        ]
+      },
+      {
+        "question": "What happens when it's 95°F or more?",
+        "options": [
+          "Work stops for the day",
+          "Nothing changes",
+          "High-heat rules start, like buddy checks"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Prevención de enfermedades por calor – Afuera",
+    "script": "Hoy vamos a hablar de las enfermedades por calor cuando trabajamos afuera.\n\nEl calor te puede enfermar rápido. Hasta te puede matar. En California tenemos que tener un plan de calor por escrito. Ahí dice cómo les damos agua, sombra y descanso, y qué hacemos en una emergencia. Hay una copia en la oficina de la obra. Pídanla cuando quieran.\n\nEsto es lo que te toca. Agua fresca y limpia, gratis, cerca de donde trabajas. Sombra cuando la temperatura pasa de 80 grados. Y puedes tomar un descanso para refrescarte en la sombra cuando sientas mucho calor. Nadie te va a regañar por eso.\n\nCuando llega a 95 grados o más, entramos en las reglas de calor extremo. Hacemos una junta antes de empezar para repasar el plan. Nos cuidamos más entre todos. El mayordomo vigila al equipo, o trabajamos en parejas. Y les vamos a recordar todo el día que tomen agua.\n\nPiensa en armar postes en una pared de afuera en julio. Estás arriba en un andamio rodante, en pleno sol, con la pistola de tornillos en la mano. O estás descargando hojas de tablaroca del camión a mediodía. Es trabajo pesado bajo el sol.\n\nConoce las señales. Dolor de cabeza. Mareo. Calambres. Ganas de vomitar. Sudas muchísimo, o ya no sudas nada. Andas confundido o actúas raro. Si lo ves en ti o en un compañero, avísale al mayordomo luego luego. Llévalo a la sombra. Dale agua si puede tomar. Nunca lo dejes solo, y no lo mandes solo a su casa.\n\nSi alguien se desmaya, vomita o no puede pensar bien, es una emergencia. Llama al 911 de inmediato. Da la dirección exacta y la calle que cruza. Manda a alguien a esperar la ambulancia en la entrada.\n\nEntonces: toma agua, usa la sombra, descansa cuando lo necesites y cuida a tu compañero.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Toma agua todo el día. Es gratis y está cerca de tu trabajo.",
+      "Arriba de 80°F tiene que haber sombra. Úsala.",
+      "Descansa en la sombra para refrescarte cuando lo necesites.",
+      "A 95°F o más: reglas de calor extremo, parejas y recordatorios de agua.",
+      "Desmayo o confusión es emergencia. Llama al 911 luego luego."
+    ],
+    "quiz": [
+      {
+        "question": "¿Cuándo tiene que haber sombra en una obra afuera?",
+        "options": [
+          "Solo a 100°F",
+          "Cuando pasa de 80°F",
+          "Solo a la hora de comer"
+        ]
+      },
+      {
+        "question": "Un compañero está mareado y confundido. ¿Qué haces?",
+        "options": [
+          "Avisas al mayordomo, lo llevas a la sombra y pides ayuda",
+          "Lo mandas a su casa a descansar",
+          "Le dices que tome un refresco y siga trabajando"
+        ]
+      },
+      {
+        "question": "¿Qué pasa cuando hace 95°F o más?",
+        "options": [
+          "Se para el trabajo todo el día",
+          "No cambia nada",
+          "Empiezan las reglas de calor extremo, como trabajar en parejas"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

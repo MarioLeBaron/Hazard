@@ -1,0 +1,43 @@
+{
+  "number": 48,
+  "slug": "excavation-trench-awareness",
+  "category": "Environment",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1541", "T8 CCR 1541.1", "T8 CCR 341", "Labor Code 6500"],
+  "review_notes": [],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "Excavation & Trench Awareness",
+    "script": "Today's topic is trenches and excavations. We don't dig for a living. But we work next to people who do. So this is about staying safe near a hole in the ground.\n\nA trench can cave in with no warning. Dirt is heavy. A small amount can crush you or bury you before anyone can dig you out. You can't outrun it.\n\nIn California, any trench or hole five feet or deeper that workers go into needs a Cal/OSHA permit. It also needs protection, like shoring, a trench box, or sloped walls. A competent person checks it. That's the digging crew's job. Our job is to stay out and stay back.\n\nHere's where we see it. Say we're on a tenant improvement. The plumbers saw-cut the slab and dig a trench for new drain lines. Our framing layout runs right across it. Don't hop down in there to snap a line or set track. Wait until it's filled back in, or talk to your foreman.\n\nOr you're pushing a cart of board across the site. The short way goes along the edge of a trench. Don't take it. The weight of the cart can make the edge give way. Then you, the cart, and the board go in. And anyone down there gets hit.\n\nSo here is what you do. Stay out of any trench unless you are trained and it's been made safe. Keep board, carts, tools, and buckets at least two feet back from the edge. Farther is better. Walk around, not along the edge. Use the crossings and walkways the GC set up. Never stand on the edge to watch.\n\nIf you see a crack in the dirt, water in the hole, or someone in a trench with no protection, stop and tell your foreman right away.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Stay out of trenches unless you're trained and it's protected.",
+      "Trenches 5 feet or deeper that workers enter need a Cal/OSHA permit.",
+      "Keep board, carts, and tools at least 2 feet from the edge.",
+      "Walk around trenches. Use the crossings the GC set up.",
+      "Report cracks, water, or anyone in an unprotected trench right away."
+    ],
+    "quiz": [
+      { "question": "How far back should you keep board and carts from a trench edge?", "options": ["Right at the edge is fine", "At least 2 feet, and farther is better", "It only matters at night"] },
+      { "question": "The plumbers dug a trench across your layout. What do you do?", "options": ["Jump in to snap your line", "Lay a board over it and walk across", "Stay out and talk to your foreman"] },
+      { "question": "Why are trench cave-ins so deadly?", "options": ["Dirt is heavy and falls with no warning", "They only happen in the rain", "They are slow, so you can climb out"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Alerta con excavaciones y zanjas",
+    "script": "Hoy el tema son las zanjas y las excavaciones. Nosotros no nos dedicamos a escarbar. Pero trabajamos junto a los que sí. Así que esta plática es para cuidarnos cerca de un hoyo en la tierra.\n\nUna zanja se puede derrumbar sin avisar. La tierra pesa muchísimo. Un poquito te puede aplastar o enterrar antes de que alguien te pueda sacar. No le vas a ganar corriendo.\n\nEn California, cualquier zanja o excavación de cinco pies o más donde entren trabajadores necesita un permiso de Cal/OSHA. También necesita protección, como apuntalamiento, una caja de zanja o paredes en declive. Una persona competente la revisa. Eso le toca a la cuadrilla que escarba. A nosotros nos toca quedarnos afuera y lejos de la orilla.\n\n¿Dónde lo vemos? Imagínate que estamos en una remodelación de oficinas. Los plomeros cortan el piso de concreto y abren una zanja para el drenaje nuevo. Nuestro trazo de canales pasa justo por ahí. No te bajes a tirar la línea o a poner canal. Espera a que la rellenen, o habla con tu mayordomo.\n\nO vas empujando un carrito con hojas de tablaroca por la obra. El camino corto va por la orilla de una zanja. No lo tomes. El peso del carrito puede hacer que la orilla se desbarate. Y se van para adentro tú, el carrito y las hojas. Y al que esté abajo le cae todo encima.\n\nEntonces, esto es lo que haces. No te metas a ninguna zanja si no tienes capacitación y si no está protegida. Deja las hojas, los carritos, las herramientas y las cubetas por lo menos a dos pies de la orilla. Más lejos, mejor. Rodea la zanja, no camines por la orilla. Usa los pasos y los caminos que puso el contratista general. Nunca te pares en la orilla a mirar.\n\nSi ves una grieta en la tierra, agua en el hoyo o a alguien en una zanja sin protección, párate y avísale a tu mayordomo luego luego.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "No te metas a zanjas si no tienes capacitación y no están protegidas.",
+      "Zanjas de 5 pies o más donde entran trabajadores necesitan permiso de Cal/OSHA.",
+      "Deja hojas, carritos y herramientas por lo menos a 2 pies de la orilla.",
+      "Rodea las zanjas. Usa los pasos que puso el contratista general.",
+      "Reporta grietas, agua o gente en una zanja sin protección, luego luego."
+    ],
+    "quiz": [
+      { "question": "¿Qué tan lejos de la orilla de una zanja debes dejar las hojas y los carritos?", "options": ["Pegados a la orilla está bien", "Por lo menos a 2 pies, y más lejos es mejor", "Solo importa de noche"] },
+      { "question": "Los plomeros abrieron una zanja en tu trazo. ¿Qué haces?", "options": ["Te bajas a tirar tu línea", "Pones una hoja encima y pasas", "Te quedas afuera y hablas con tu mayordomo"] },
+      { "question": "¿Por qué son tan peligrosos los derrumbes de zanjas?", "options": ["La tierra pesa mucho y cae sin avisar", "Solo pasan cuando llueve", "Son lentos y te da tiempo de salir"] }
+    ],
+    "video_url": null
+  }
+}

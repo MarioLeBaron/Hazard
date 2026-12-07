@@ -1,0 +1,46 @@
+{
+  "number": 14,
+  "slug": "housekeeping",
+  "category": "Environment",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1513"],
+  "review_notes": [
+    "T8 CCR 1513 checked on dir.ca.gov, Dec 2026: debris kept clear of work areas, passageways, and stairs; combustible debris removed promptly; flammable/hazardous waste in covered containers separate from normal debris; no throwing waste or materials from buildings unless the area below is guarded and signed.",
+    "Script tells crews to ask the foreman about the dust plan before sweeping, without stating rules. If the company wants specifics (e.g., limits on dry sweeping of silica dust; HEPA vacuum or wet methods), verify the Cal/OSHA respirable crystalline silica rule for construction (believed to be T8 CCR 1532.3) and the company's exposure control plan before adding them."
+  ],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "Housekeeping",
+    "script": "Good morning, everyone. Today we're talking about housekeeping. That means keeping our work area clean.\n\nIt's not just about looks. A messy floor trips people, cuts people, and starts fires. In California, the rules say debris has to be kept clear of work areas, walkways, and stairs.\n\nThink about what we leave behind. Board scraps. Track and stud cut-offs with sharp edges. Loose screws that roll like marbles under your boots. Mud on the floor that gets slick. Banding straps that catch your foot. Empty boxes and bags. Cords across the hall.\n\nHere's a real one. A taper backs up on stilts, steps on a screw or a scrap of corner bead, and goes down hard. Stilts make every bit of trash on the floor more dangerous.\n\nAnother one. We're doing a tenant improvement in a building where people still work. Our cords and scrap end up in a hall the public uses. Now it's not just our crew who can get hurt.\n\nSo do this. Clean as you go, not just at the end of the day. Pick up scraps and cut-offs as you make them. Put sharp metal in the bin, not in a pile on the floor. Keep walkways, stairs, and exits open at all times. Run cords along walls or up high, and coil them when you're done. Stack board flat and neat, away from edges and openings. Keep paper and boxes picked up, because they burn. Put rags and cans with flammable stuff in a covered can, apart from the regular trash.\n\nNever throw scrap off a floor or out a window unless the area below is blocked off with signs up. Use a chute or carry it down.\n\nAnd before you sweep up dust, ask your foreman about our dust plan.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Clean as you go. Don't wait for the end of the shift.",
+      "Keep walkways, stairs, and exits clear at all times.",
+      "Pick up screws, scraps, and sharp cut-offs as you make them.",
+      "Flammable rags and cans go in a covered can, apart from trash.",
+      "Never throw scrap off a floor unless the area below is blocked off."
+    ],
+    "quiz": [
+      { "question": "When should you clean up scraps and screws?", "options": ["Only at the end of the week", "As you go, all day", "When the GC complains"] },
+      { "question": "Where do rags with flammable liquid go?", "options": ["In the regular trash pile", "In a corner of the room", "In a covered can, apart from regular trash"] },
+      { "question": "When can you throw scrap out a window?", "options": ["Only if the area below is blocked off with signs up", "Any time no one is looking", "If it's a small piece"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Orden y limpieza",
+    "script": "Buenos días a todos. Hoy vamos a hablar de orden y limpieza. O sea, mantener limpia el área de trabajo.\n\nNo es nada más para que se vea bonito. Un piso tirado hace que la gente se tropiece, se corte y hasta provoca incendios. En California, las reglas dicen que la basura se tiene que mantener fuera de las áreas de trabajo, los pasillos y las escaleras.\n\nPiensen en lo que vamos dejando. Pedacería de tablaroca. Pedazos de canal y de poste con filo. Tornillos sueltos que ruedan como canicas bajo las botas. Pasta en el piso que se pone resbalosa. Flejes que te agarran el pie. Cajas y bolsas vacías. Extensiones atravesadas en el pasillo.\n\nUn ejemplo de verdad. Un encintador va para atrás en zancos, pisa un tornillo o un pedazo de esquinero y se da un buen golpe. Con los zancos, cualquier basurita en el piso es más peligrosa.\n\nOtro ejemplo. Estamos en una remodelación en un edificio donde la gente sigue trabajando. Nuestras extensiones y pedacería terminan en un pasillo que usa el público. Ya no nada más se puede lastimar nuestra cuadrilla.\n\nAsí que hagan esto. Limpia conforme trabajas, no nada más al final del día. Recoge la pedacería y los cortes cuando los vas haciendo. El metal con filo va al contenedor, no en un montón en el piso. Mantén pasillos, escaleras y salidas despejados siempre. Pasa las extensiones por la orilla de la pared o por arriba, y enróllalas cuando acabes. Estiba la tablaroca plana y ordenada, lejos de orillas y aberturas. Recoge papel y cajas, porque se queman. Los trapos y latas con cosas inflamables van en un bote con tapa, aparte de la basura normal.\n\nNunca avientes pedacería de un piso o por una ventana, a menos que abajo esté bloqueado y con letreros. Usa un tobogán o bájala cargando.\n\nY antes de barrer polvo, pregúntale a tu mayordomo cuál es nuestro plan para el polvo.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Limpia conforme trabajas. No esperes al final del turno.",
+      "Mantén pasillos, escaleras y salidas despejados siempre.",
+      "Recoge tornillos, pedacería y cortes con filo conforme salen.",
+      "Trapos y latas inflamables van en bote con tapa, aparte.",
+      "Nunca avientes pedacería de un piso si abajo no está bloqueado."
+    ],
+    "quiz": [
+      { "question": "¿Cuándo debes recoger la pedacería y los tornillos?", "options": ["Solo al final de la semana", "Conforme trabajas, todo el día", "Cuando el contratista general se queje"] },
+      { "question": "¿Dónde van los trapos con líquido inflamable?", "options": ["En el montón de basura normal", "En una esquina del cuarto", "En un bote con tapa, aparte de la basura normal"] },
+      { "question": "¿Cuándo puedes aventar pedacería por una ventana?", "options": ["Solo si abajo está bloqueado y con letreros", "Cuando nadie te ve", "Si es un pedazo chico"] }
+    ],
+    "video_url": null
+  }
+}

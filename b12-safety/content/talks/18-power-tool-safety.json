@@ -1,0 +1,99 @@
+{
+  "number": 18,
+  "slug": "power-tool-safety",
+  "category": "Tools",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3556",
+    "T8 CCR 3557",
+    "T8 CCR 1707",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "GISO 3556/3557 apply on construction sites through CSO 1502(c) (GISO governs tools not covered by the CSO). Reviewer to confirm.",
+    "Script says 'plug into a GFCI.' The GFCI / assured equipment grounding section for construction was not verified, so it is not cited. Add the correct Electrical Safety Orders section or reword to match company policy.",
+    "Guard rules for grinders and abrasive chop saws (GISO abrasive wheel sections) were not verified and are not cited. Confirm the right section.",
+    "Script tells crews cutting concrete or block to use water or a vacuum and follow 'our silica plan.' Confirm the company has a written silica exposure control plan and the correct construction silica section (likely T8 CCR 1532.3, not verified)."
+  ],
+  "quiz_key": [
+    2,
+    0,
+    1
+  ],
+  "en": {
+    "title": "Power Tool Safety",
+    "script": "Today we're talking about power tool safety. Screw guns, chop saws, cut-off saws, and grinders. We use them so much that it's easy to get careless.\n\nPower tools can cut, burn, shock, and throw things at your face.\n\nA framer is cutting metal studs on a chop saw. The guard is pinned back to go faster. A hot chip of steel flies off, and there's no face shield. Or the blade grabs and a hand gets too close. That's how people lose fingers.\n\nAnother one. Someone cuts track with a grinder, but the guard is off. The disc breaks and the pieces fly out fast.\n\nSo here's what we do.\n\nCheck the cord, plug, guard, and switch before you use a tool. A cut cord, a missing ground pin, or a broken guard? Tag it out and tell your foreman.\n\nNever take off or pin back a guard.\n\nUse the right tool, and the right blade or disc for the job. Make sure the disc is rated for the tool's speed.\n\nWear your PPE. Safety glasses every time. Add a face shield to grind or cut. Ear plugs for saws. Gloves for sharp metal, but keep them away from spinning parts.\n\nUnplug the tool or pull the battery before you change a blade or bit.\n\nKeep your hands out of the line of the cut. Clamp small pieces.\n\nKeep cords out of walkways and away from sharp edges. Never carry or lower a tool by its cord. Plug into a GFCI.\n\nCutting concrete or block? That makes silica dust. Use water or a vacuum on the saw, and follow our silica plan.\n\nIf no one has shown you how to use a tool, ask first.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Check cord, plug, guard, and switch before every use.",
+      "Never remove or pin back a guard.",
+      "Wear safety glasses always. Add a face shield to grind or cut.",
+      "Unplug or pull the battery before changing blades or bits.",
+      "Damaged tool? Tag it out and tell your foreman."
+    ],
+    "quiz": [
+      {
+        "question": "The guard on the chop saw slows you down. What do you do?",
+        "options": [
+          "Pin it back",
+          "Take it off",
+          "Leave it on and working"
+        ]
+      },
+      {
+        "question": "Before you change a blade or bit, you should...",
+        "options": [
+          "Unplug it or pull the battery",
+          "Just let go of the trigger",
+          "Turn the tool upside down"
+        ]
+      },
+      {
+        "question": "You find a tool with a cut cord. What do you do?",
+        "options": [
+          "Wrap it with tape and use it",
+          "Tag it out and tell your foreman",
+          "Put it back in the gang box"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Seguridad con herramientas eléctricas",
+    "script": "Hoy vamos a hablar de la seguridad con herramientas eléctricas. Pistolas de tornillos, sierras de corte, cortadoras y esmeriles. Las usamos tanto que es fácil confiarse.\n\nEstas herramientas te pueden cortar, quemar, dar toques y aventarte cosas a la cara.\n\nUn framero está cortando postes de metal en la sierra de corte. Tiene la guarda amarrada para ir más rápido. Sale volando una rebaba caliente de acero, y no trae careta. O el disco agarra y la mano se acerca de más. Así es como la gente pierde dedos.\n\nOtro caso. Alguien corta canal con el esmeril, pero le quitaron la guarda. El disco se rompe y los pedazos salen volando bien rápido.\n\nEntonces, esto es lo que hacemos.\n\nAntes de usar una herramienta, checa el cable, la clavija, la guarda y el gatillo. ¿Cable cortado, le falta la pata de tierra o la guarda está rota? Ponle una etiqueta de fuera de servicio y avísale a tu mayordomo.\n\nNunca quites ni amarres la guarda.\n\nUsa la herramienta correcta, y el disco o la hoja correcta para el trabajo. Asegúrate de que el disco aguante la velocidad de la herramienta.\n\nUsa tu equipo de protección. Lentes de seguridad siempre. Careta para esmerilar o cortar. Tapones para los oídos con las sierras. Guantes para el metal filoso, pero lejos de las partes que giran.\n\nDesconecta la herramienta o quítale la batería antes de cambiar el disco o la broca.\n\nMantén las manos fuera de la línea de corte. Sujeta con prensa las piezas chicas.\n\nMantén las extensiones fuera de los pasillos y lejos de filos. Nunca cargues ni bajes una herramienta por el cable. Conéctala a un GFCI.\n\n¿Vas a cortar concreto o block? Eso suelta polvo de sílice. Usa agua o aspiradora en la sierra y sigue nuestro plan de sílice.\n\nSi nadie te ha enseñado a usar una herramienta, pregunta primero.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Revisa cable, clavija, guarda y gatillo antes de cada uso.",
+      "Nunca quites ni amarres la guarda.",
+      "Lentes de seguridad siempre. Careta para esmerilar o cortar.",
+      "Desconecta o quita la batería antes de cambiar discos o brocas.",
+      "¿Herramienta dañada? Etiquétala fuera de servicio y avísale a tu mayordomo."
+    ],
+    "quiz": [
+      {
+        "question": "La guarda de la sierra de corte te hace ir lento. ¿Qué haces?",
+        "options": [
+          "La amarras para atrás",
+          "Se la quitas",
+          "La dejas puesta y funcionando"
+        ]
+      },
+      {
+        "question": "Antes de cambiar un disco o una broca, debes...",
+        "options": [
+          "Desconectarla o quitarle la batería",
+          "Nomás soltar el gatillo",
+          "Voltear la herramienta"
+        ]
+      },
+      {
+        "question": "Encuentras una herramienta con el cable cortado. ¿Qué haces?",
+        "options": [
+          "Le pones cinta y la usas",
+          "La etiquetas fuera de servicio y avisas al mayordomo",
+          "La regresas a la caja de herramientas"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

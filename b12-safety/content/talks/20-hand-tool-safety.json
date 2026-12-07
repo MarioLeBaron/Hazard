@@ -1,0 +1,92 @@
+{
+  "number": 20,
+  "slug": "hand-tool-safety",
+  "category": "Tools",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 1699",
+    "T8 CCR 3556"
+  ],
+  "review_notes": [],
+  "quiz_key": [
+    1,
+    0,
+    2
+  ],
+  "en": {
+    "title": "Hand Tool Safety",
+    "script": "Today we're talking about hand tools. Utility knives, snips, hammers, drywall saws, and pry bars. They seem simple, but they hurt a lot of people.\n\nHere's an example. A hanger is scoring board and pulls the knife toward the body. The blade slips off the edge and goes into the leg. That's a trip to the clinic, and maybe stitches.\n\nAnother one. A framer cuts track with old snips. The jaws are loose and the metal twists. The sharp edge slices the other hand. Metal track and studs can cut like a razor.\n\nAnd one more. Someone leaves a hammer on top of a baker scaffold. It gets bumped and falls on the person below.\n\nSo here's what we do.\n\nCheck your tools before you use them. A hammer with a cracked handle? A chisel with a mushroomed head? Snips that don't close right? Take it out of service. Get it fixed or replaced.\n\nUse the right tool for the job. A screwdriver is not a pry bar. A knife is not a can opener.\n\nCut away from your body. Keep your other hand out of the path of the blade. Change dull blades often. A dull blade takes more force, and it slips more.\n\nClose your knife when you're not cutting. Don't leave open blades on the floor or in your pocket.\n\nWear cut-resistant gloves when you handle metal studs and track. Wear safety glasses when you cut, chip, or strike.\n\nDon't leave tools on scaffolds, ladders, or lifts when you don't need them. When you work up high, use a tool lanyard or keep tools in a pouch so they can't fall.\n\nCarry sharp tools pointed down, and put them away when you're done.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Check tools before use. Take broken ones out of service.",
+      "Use the right tool for the job. No screwdriver pry bars.",
+      "Cut away from your body. Change dull blades often.",
+      "Wear cut-resistant gloves for metal and glasses when you cut or strike.",
+      "Don't leave tools up high. Use a lanyard or pouch."
+    ],
+    "quiz": [
+      {
+        "question": "Which way should you cut with a utility knife?",
+        "options": [
+          "Toward your body",
+          "Away from your body",
+          "Toward your other hand"
+        ]
+      },
+      {
+        "question": "A hammer has a cracked handle. What do you do?",
+        "options": [
+          "Take it out of service",
+          "Tape the handle",
+          "Use it gently"
+        ]
+      },
+      {
+        "question": "You're done using a hammer on a baker scaffold. What do you do?",
+        "options": [
+          "Leave it on the deck for later",
+          "Toss it down to a coworker",
+          "Take it down or put it in your pouch"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Seguridad con herramientas de mano",
+    "script": "Hoy vamos a hablar de las herramientas de mano. Cúteres, tijeras para lámina, martillos, serruchos para tablaroca y barretas. Parecen sencillas, pero lastiman a mucha gente.\n\nUn ejemplo. Un colgador está marcando una hoja y jala el cúter hacia su cuerpo. La navaja se resbala de la orilla y se le entierra en la pierna. Eso es una vuelta a la clínica, y a lo mejor puntadas.\n\nOtro caso. Un framero corta canal con unas tijeras viejas. Las quijadas están flojas y el metal se tuerce. La orilla filosa le corta la otra mano. Los canales y postes de metal cortan como navaja.\n\nY uno más. Alguien deja un martillo arriba de un andamio rodante. Alguien lo golpea sin querer y le cae al que está abajo.\n\nEntonces, esto es lo que hacemos.\n\nRevisa tus herramientas antes de usarlas. ¿Martillo con el mango rajado? ¿Cincel con la cabeza aplastada y rebabas? ¿Tijeras que no cierran bien? Sácala de servicio. Que la arreglen o la cambien.\n\nUsa la herramienta correcta para el trabajo. Un desarmador no es barreta. Un cúter no es abrelatas.\n\nCorta hacia afuera, lejos de tu cuerpo. Mantén la otra mano fuera del camino de la navaja. Cambia las navajas sin filo seguido. Una navaja sin filo necesita más fuerza y se resbala más.\n\nCierra o mete la navaja del cúter cuando no estés cortando. No dejes navajas abiertas en el piso ni en la bolsa del pantalón.\n\nUsa guantes contra cortadas cuando agarres postes y canales de metal. Usa lentes de seguridad cuando cortes, cinceles o golpees.\n\nNo dejes herramientas en andamios, escaleras o plataformas cuando no las necesites. Cuando trabajes en alto, usa una correa para herramientas o tráelas en tu cangurera para que no se caigan.\n\nCarga las herramientas filosas con la punta hacia abajo, y guárdalas cuando termines.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Revisa tus herramientas antes de usarlas. Saca de servicio las dañadas.",
+      "Usa la herramienta correcta. Un desarmador no es barreta.",
+      "Corta lejos de tu cuerpo. Cambia seguido las navajas sin filo.",
+      "Guantes contra cortadas para metal, y lentes cuando cortes o golpees.",
+      "No dejes herramientas en alto. Usa correa o cangurera."
+    ],
+    "quiz": [
+      {
+        "question": "¿Hacia dónde debes cortar con el cúter?",
+        "options": [
+          "Hacia tu cuerpo",
+          "Lejos de tu cuerpo",
+          "Hacia tu otra mano"
+        ]
+      },
+      {
+        "question": "Un martillo tiene el mango rajado. ¿Qué haces?",
+        "options": [
+          "Lo sacas de servicio",
+          "Le pones cinta al mango",
+          "Lo usas con cuidado"
+        ]
+      },
+      {
+        "question": "Terminaste de usar el martillo en un andamio rodante. ¿Qué haces?",
+        "options": [
+          "Lo dejas arriba para después",
+          "Se lo avientas a un compañero",
+          "Lo bajas o lo guardas en tu cangurera"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

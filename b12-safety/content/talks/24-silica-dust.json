@@ -1,0 +1,48 @@
+{
+  "number": 24,
+  "slug": "silica-dust",
+  "category": "Health",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1532.3", "REVIEW"],
+  "review_notes": [
+    "Joint compound: script says most modern joint compounds have little or no silica and tells workers to check the label/SDS. Silica content varies by product. Confirm against the SDS of the compounds we actually buy.",
+    "Script says the company has a written plan for silica. Confirm a written exposure control plan and a competent person are in place, as 1532.3 requires when it applies.",
+    "Script names tasks (drilling slab for bottom track, cutting/coring block, grinding floor high spots, cutting fiber cement board) and controls (HEPA vacuum shroud, water). Confirm each matches the 1532.3 Table 1 entry for the actual tool, including when a respirator is required.",
+    "Script mentions lung cancer and kidney disease as silica health effects. Confirm wording with safety manager."
+  ],
+  "quiz_key": [0, 2, 1],
+  "en": {
+    "title": "Silica Dust",
+    "script": "Today we're talking about silica dust.\n\nSilica is in sand, rock, concrete, brick, and block. When you cut, grind, or drill these, you make a very fine dust. Most of it is too small to see. You breathe it deep into your lungs, and it stays there.\n\nOver time it scars your lungs. That disease is called silicosis. There is no cure. Silica can also cause lung cancer and kidney disease. It can take years to show up, so you won't feel it today.\n\nWhere do we hit silica? More than you'd think. You drill into a concrete slab to anchor bottom track. You cut a block wall for a new door. You grind a high spot on the floor so the track sits flat. You cut fiber cement board. All of that makes silica dust.\n\nWhat about mud? Most joint compound we use today has little or no silica. But don't guess. Check the label or the SDS. And sanding dust is still bad for your lungs, so keep it down too.\n\nCalifornia has a rule for silica in construction. Our company has a written plan for it. Here's what to do.\n\nUse the dust control made for the tool. That means a shroud hooked to a HEPA vacuum, or water to keep the dust down. Make sure it's on and working before you start.\n\nWear your respirator when the plan says to. Keep other workers out of your dust.\n\nClean up with a HEPA vac or with water. Don't dry sweep. Never blow dust off with compressed air.\n\nIf you're not sure a task needs dust control, stop and ask your foreman. Your lungs have to last the rest of your life.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Cutting, drilling, or grinding concrete, block, or fiber cement makes silica dust.",
+      "Use the tool's dust control: HEPA vacuum shroud or water. Check it works.",
+      "Wear your respirator when the silica plan says to.",
+      "Clean with a HEPA vac or water. No dry sweeping, no compressed air.",
+      "Check the label or SDS for silica in mud and other products."
+    ],
+    "quiz": [
+      { "question": "Which task makes silica dust?", "options": ["Drilling into a concrete slab", "Hanging a sheet of board", "Screwing metal studs together"] },
+      { "question": "How should you clean up concrete dust?", "options": ["Dry sweep it", "Blow it off with compressed air", "Use a HEPA vac or water"] },
+      { "question": "Does joint compound have silica?", "options": ["Always a lot", "Most has little or none, but check the label or SDS", "Never, so don't worry"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Polvo de sílice",
+    "script": "Hoy vamos a hablar del polvo de sílice.\n\nLa sílice está en la arena, la piedra, el concreto, el ladrillo y el block. Cuando cortas, esmerilas o taladras estos materiales, sale un polvo bien fino. Casi todo es tan chiquito que ni se ve. Lo respiras hasta el fondo de los pulmones y ahí se queda.\n\nCon el tiempo te deja cicatrices en los pulmones. Esa enfermedad se llama silicosis. No tiene cura. La sílice también puede causar cáncer de pulmón y enfermedad de los riñones. Puede tardar años en aparecer, así que hoy no lo vas a sentir.\n\n¿Dónde nos topamos con la sílice? Más seguido de lo que crees. Taladras la losa de concreto para anclar el canal de abajo. Cortas una pared de block para una puerta nueva. Esmerilas un bordo en el piso para que el canal quede parejo. Cortas tabla de fibrocemento. Todo eso saca polvo de sílice.\n\n¿Y el mud? Casi todo el compuesto que usamos hoy tiene poca o nada de sílice. Pero no adivines. Revisa la etiqueta o la hoja SDS. Y el polvo de lijar de todos modos le hace daño a tus pulmones, así que contrólalo también.\n\nCalifornia tiene una regla para la sílice en la construcción. Nuestra empresa tiene un plan por escrito. Esto es lo que hay que hacer.\n\nUsa el control de polvo que va con la herramienta. O sea, una cubierta conectada a una aspiradora HEPA, o agua para que no se levante el polvo. Asegúrate de que esté prendido y funcionando antes de empezar.\n\nPonte el respirador cuando el plan lo diga. No dejes que otros trabajadores estén en tu polvo.\n\nLimpia con aspiradora HEPA o con agua. No barras en seco. Nunca sopletees el polvo con aire comprimido.\n\nSi no estás seguro si un trabajo necesita control de polvo, para y pregúntale a tu mayordomo. Tus pulmones te tienen que durar toda la vida.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Cortar, taladrar o esmerilar concreto, block o fibrocemento saca polvo de sílice.",
+      "Usa el control de polvo: aspiradora HEPA con cubierta o agua. Revisa que funcione.",
+      "Ponte el respirador cuando el plan de sílice lo indique.",
+      "Limpia con aspiradora HEPA o agua. Nada de barrer en seco ni sopletear.",
+      "Revisa la etiqueta o la SDS para ver si el mud tiene sílice."
+    ],
+    "quiz": [
+      { "question": "¿Qué trabajo saca polvo de sílice?", "options": ["Taladrar una losa de concreto", "Colgar una hoja de tablaroca", "Atornillar postes de metal"] },
+      { "question": "¿Cómo debes limpiar el polvo de concreto?", "options": ["Barrerlo en seco", "Sopletearlo con aire comprimido", "Con aspiradora HEPA o con agua"] },
+      { "question": "¿El compuesto (mud) tiene sílice?", "options": ["Siempre tiene mucha", "Casi todo tiene poca o nada, pero revisa la etiqueta o la SDS", "Nunca, no te preocupes"] }
+    ],
+    "video_url": null
+  }
+}

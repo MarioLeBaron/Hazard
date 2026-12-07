@@ -1,0 +1,48 @@
+{
+  "number": 11,
+  "slug": "rolling-baker-scaffolds",
+  "category": "Access",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1646", "REVIEW"],
+  "review_notes": [
+    "T8 CCR 1646 confirmed on dir.ca.gov (Dec 2026) as 'Tower Scaffolds and Rolling Scaffolds, Wood or Metal': railings at 7½ ft platform height, wheels locked while climbing/working, locking pins, no ladders on top. Confirm bakers/narrow-frame scaffolds are treated under 1646 and check whether other CSO scaffold sections (e.g., general scaffold rules for access and load) should also be cited.",
+    "Script says 'get down before you move it.' 1646(i)-(j) allows riding a rolling scaffold under strict conditions with training; confirm company policy is no riding.",
+    "Script says climb the end frame rungs or built-in ladder, not cross braces; confirm against the CSO scaffold access rule and manufacturer instructions.",
+    "Script avoids stating the base-to-height ratio (1646(a) says base at least 1/3 of height unless tied) and tells crews to follow the manufacturer's rating for loads."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Rolling / Baker Scaffolds",
+    "script": "Good morning, everyone. Today we're talking about rolling scaffolds, the bakers we use every day.\n\nBakers are great for hanging ceilings, taping soffits, and running top track. But people get hurt on them all the time. Most of it comes down to a few simple things.\n\nStart with a check before you climb. Are all the pins in and locked? Are the braces on? Is the deck seated and latched, with no gaps? Do all four wheels roll and lock? If something is missing or bent, don't use it. Tell your foreman.\n\nLock the wheels. Every time you climb, and every time you work, the wheels get locked. Here's what happens if you don't. You push up on the ceiling with a screw gun. The baker rolls, and you go off the end.\n\nKnow the rail rule. In California, if the deck is seven and a half feet up or more, it needs guardrails. Some GCs want rails at any height. Ask your foreman what this job needs. Even on a low deck, watch your step. People step back off the end while they look up at the ceiling.\n\nClimb the right way. Use the end frame rungs made for climbing, or the built-in ladder. Don't climb the cross braces. And never put a ladder, a bucket, or a box on the deck to get higher.\n\nDon't overload it. A stack of board on the deck adds a lot of weight fast. Follow the maker's rating.\n\nMoving it? Get down first. Then look at the path. Watch for cords, holes, scrap, and floor edges. One wheel in a hole can tip the whole thing. Push from low on the frame, not the top. Then lock the wheels again.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Check pins, braces, deck, and wheels before you climb.",
+      "Lock all wheels every time you climb or work.",
+      "Deck 7½ feet or higher needs guardrails. Ask about this job's rule.",
+      "No ladders, buckets, or boxes on the deck to get higher.",
+      "Get down before moving it. Check the path for holes and cords."
+    ],
+    "quiz": [
+      { "question": "When do the baker's wheels need to be locked?", "options": ["Only at the end of the day", "Only when the deck is high", "Every time you climb or work on it"] },
+      { "question": "You need a little more height on a baker. What do you do?", "options": ["Get a taller scaffold or a lift", "Stand on a bucket on the deck", "Stand on the guardrail"] },
+      { "question": "What should you do before you move a baker?", "options": ["Stay on it and hold on", "Get down and check the path", "Unlock just one wheel"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Andamios rodantes (baker)",
+    "script": "Buenos días a todos. Hoy vamos a hablar de los andamios rodantes, los baker que usamos todos los días.\n\nLos baker son buenísimos para colgar techos, encintar plafones y poner canal de arriba. Pero la gente se lastima en ellos a cada rato. Casi siempre es por unas cuantas cosas sencillas.\n\nEmpieza revisándolo antes de subirte. ¿Están todos los pernos puestos y asegurados? ¿Tiene las crucetas? ¿La plataforma está bien asentada y trabada, sin huecos? ¿Las cuatro ruedas ruedan y frenan? Si falta algo o está doblado, no lo uses. Avísale a tu mayordomo.\n\nFrena las ruedas. Cada vez que te subes y cada vez que trabajas, las ruedas van frenadas. Esto es lo que pasa si no. Empujas el techo con la pistola de tornillos, el baker se mueve y te caes por la orilla.\n\nConoce la regla de los barandales. En California, si la plataforma está a siete pies y medio o más, necesita barandales. Algunos contratistas generales piden barandales a cualquier altura. Pregúntale a tu mayordomo qué pide esta obra. Aunque esté bajito, fíjate dónde pisas. La gente se echa para atrás y se sale de la orilla por ir viendo el techo.\n\nSúbete bien. Usa los peldaños del marco de la punta que son para subir, o la escalera que trae integrada. No te subas por las crucetas. Y nunca pongas una escalera, una cubeta o una caja arriba de la plataforma para alcanzar más alto.\n\nNo lo sobrecargues. Una pila de tablaroca arriba agrega mucho peso bien rápido. Sigue la capacidad que marca el fabricante.\n\n¿Lo vas a mover? Primero bájate. Luego revisa el camino. Fíjate en extensiones, hoyos, pedacería y orillas del piso. Una rueda que cae en un hoyo puede voltear todo el andamio. Empújalo desde abajo del marco, no desde arriba. Y vuelve a frenar las ruedas.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Revisa pernos, crucetas, plataforma y ruedas antes de subirte.",
+      "Frena todas las ruedas cada vez que subes o trabajas.",
+      "A 7½ pies o más lleva barandales. Pregunta la regla de esta obra.",
+      "Nada de escaleras, cubetas ni cajas arriba para alcanzar más.",
+      "Bájate antes de moverlo. Revisa el camino por hoyos y extensiones."
+    ],
+    "quiz": [
+      { "question": "¿Cuándo deben estar frenadas las ruedas del baker?", "options": ["Solo al final del día", "Solo cuando la plataforma está alta", "Cada vez que te subes o trabajas en él"] },
+      { "question": "Te falta un poco de altura en el baker. ¿Qué haces?", "options": ["Consigues un andamio más alto o una plataforma", "Te paras en una cubeta arriba", "Te paras en el barandal"] },
+      { "question": "¿Qué debes hacer antes de mover un baker?", "options": ["Quedarte arriba y agarrarte", "Bajarte y revisar el camino", "Quitarle el freno a una sola rueda"] }
+    ],
+    "video_url": null
+  }
+}

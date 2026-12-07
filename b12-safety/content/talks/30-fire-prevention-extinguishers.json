@@ -1,0 +1,98 @@
+{
+  "number": 30,
+  "slug": "fire-prevention-extinguishers",
+  "category": "Fire",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 1920",
+    "T8 CCR 1922",
+    "T8 CCR 6151",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "Confirm company policy: are all employees expected to use extinguishers on small fires (script says yes, if small and with a way out)? If so, 6151(g) requires extinguisher training at hire and at least annually; if the policy is evacuate-only, rewrite the 'fight small fires' and PASS lines.",
+    "Script says extinguishers are 'on each floor, by the stairs.' 1922(a)(1) requires at least one 2A extinguisher per floor, next to the stairway in multi-story buildings, with travel distance no more than 75 ft. Confirm the GC/our crew actually stage them that way on our jobs.",
+    "Confirm smoking rule wording ('only where the GC allows it') matches company and typical GC site rules."
+  ],
+  "quiz_key": [
+    1,
+    2,
+    0
+  ],
+  "en": {
+    "title": "Fire Prevention & Extinguishers",
+    "script": "Today we're talking about fire. How to keep one from starting, and what to do if one does.\n\nA job site has lots of things that burn. Cardboard, wood blocking, plastic wrap, and scrap paper off the board. Add something hot, like sparks, a bad cord, or a cigarette. That's all it takes.\n\nSo keep it clean. Pick up cardboard and scrap every day. Don't pile trash by a stairwell or an electrical panel. Keep gas and solvents in approved cans, lids on, away from heat. Smoke only where the GC allows it. Toss damaged extension cords.\n\nHere's one we see a lot. Cutting metal studs with a chop saw throws hot sparks. If those land in a pile of cardboard, you've got a fire. Cut away from trash and packaging.\n\nKnow where the fire extinguishers are. There should be one on each floor, by the stairs, and never a long walk away. Keep them clear. The needle on the gauge should be in the green. If one is used, missing, or empty, tell your foreman.\n\nIf a fire starts, yell \"Fire!\" and call 911. Only fight a fire if it's small, like a trash can, and you have a clear way out behind you. If it's bigger than that, or there's lots of smoke, get out and stay out.\n\nTo use an extinguisher, think PASS. Pull the pin. Aim at the base of the fire, not the flames. Squeeze the handle. Sweep side to side.\n\nPicture this. Someone tosses a cigarette in a box of scrap board on the third floor. It starts to smoke. You grab the extinguisher by the stairs, use PASS, and it's out. Then tell your foreman so it gets refilled.\n\nSo: keep it clean, know where the extinguishers are, and fight only small fires.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Clean up cardboard and scrap every day.",
+      "Cut metal studs away from cardboard and trash.",
+      "Know where the extinguishers are. Keep them clear.",
+      "Use PASS: Pull, Aim at the base, Squeeze, Sweep.",
+      "Big fire or heavy smoke? Get out, call 911, stay out."
+    ],
+    "quiz": [
+      {
+        "question": "What does the A in PASS mean?",
+        "options": [
+          "Ask for help",
+          "Aim at the base of the fire",
+          "Alarm"
+        ]
+      },
+      {
+        "question": "When should you try to put out a fire?",
+        "options": [
+          "Any fire, any size",
+          "Only if the GC says so",
+          "Only if it's small and you have a way out"
+        ]
+      },
+      {
+        "question": "What should you do with cardboard and scrap?",
+        "options": [
+          "Clean it up every day",
+          "Pile it by the stairs",
+          "Leave it for the next trade"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Prevención de incendios y extintores",
+    "script": "Hoy vamos a hablar del fuego. Cómo evitar que empiece y qué hacer si empieza.\n\nEn la obra hay muchas cosas que se queman. Cartón, madera, plástico de envoltura y el papel que sobra de la tablaroca. Si le juntas algo caliente, como chispas, una extensión dañada, un cigarro o un bote de gasolina, ya está. Eso es todo lo que se necesita.\n\nAsí que mantén limpio. Recoge el cartón y la basura todos los días. No amontones basura junto a una escalera o un tablero eléctrico. Guarda la gasolina y los solventes en botes aprobados, con la tapa puesta, lejos del calor. Fuma solo donde el GC lo permite. Tira las extensiones dañadas.\n\nUno que vemos mucho. Cortar postes de metal con la sierra tronzadora avienta chispas calientes. Si caen en un montón de cartón, ya tienes un incendio. Corta lejos de la basura y los empaques.\n\nConoce dónde están los extintores. Debe haber uno en cada piso, junto a la escalera, y nunca muy lejos. No les pongas nada enfrente. La aguja del manómetro debe estar en lo verde. Si uno ya se usó, no está o está vacío, avísale al mayordomo.\n\nSi empieza un fuego, grita \"¡Fuego!\" y llama al 911. Solo trata de apagarlo si es chico, como un bote de basura, y tienes una salida libre detrás de ti. Si es más grande o hay mucho humo, sal y no regreses.\n\nPara usar el extintor, acuérdate de la palabra en inglés PASS. Pull: jala el seguro. Aim: apunta a la base del fuego, no a las llamas. Squeeze: aprieta la manija. Sweep: barre de lado a lado.\n\nImagínate esto. Alguien tira un cigarro en una caja de pedazos de tablaroca en el tercer piso. Empieza a salir humo. Agarras el extintor de la escalera, usas PASS y se apaga. Luego le avisas al mayordomo para que lo recarguen.\n\nEntonces: mantén limpio, conoce dónde están los extintores y solo apaga fuegos chicos.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Recoge el cartón y la basura todos los días.",
+      "Corta los postes de metal lejos del cartón y la basura.",
+      "Conoce dónde están los extintores. No les pongas nada enfrente.",
+      "PASS: jala el seguro, apunta a la base, aprieta, barre.",
+      "¿Fuego grande o mucho humo? Sal, llama al 911 y no regreses."
+    ],
+    "quiz": [
+      {
+        "question": "¿Qué significa la A de PASS (Aim)?",
+        "options": [
+          "Pedir ayuda",
+          "Apuntar a la base del fuego",
+          "Alarma"
+        ]
+      },
+      {
+        "question": "¿Cuándo debes tratar de apagar un fuego?",
+        "options": [
+          "Cualquier fuego, de cualquier tamaño",
+          "Solo si el GC dice",
+          "Solo si es chico y tienes por dónde salir"
+        ]
+      },
+      {
+        "question": "¿Qué haces con el cartón y la basura?",
+        "options": [
+          "Lo recoges todos los días",
+          "Lo amontonas junto a la escalera",
+          "Lo dejas para el otro oficio"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

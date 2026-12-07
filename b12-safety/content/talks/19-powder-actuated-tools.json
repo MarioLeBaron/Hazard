@@ -1,0 +1,93 @@
+{
+  "number": 19,
+  "slug": "powder-actuated-tools",
+  "category": "Tools",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 1685",
+    "T8 CCR 1690",
+    "T8 CCR 1691"
+  ],
+  "review_notes": [],
+  "quiz_key": [
+    1,
+    2,
+    0
+  ],
+  "en": {
+    "title": "Powder-Actuated Tools",
+    "script": "Today we're talking about powder-actuated tools. They use a powder load, like a blank bullet, to drive pins into concrete and steel. We use them to fasten bottom track.\n\nThese tools work like a gun. Used wrong, a pin can go through a wall, a hand, or a person.\n\nFirst rule in California: you must carry a valid operator card for the tool you use. You get it after training from an instructor the tool maker has approved. No card, no shooting. A person in training can only use one with a qualified instructor right there.\n\nThink about this. A worker pins track near the edge of a slab. The pin is too close to the edge. The concrete breaks off and the pin flies out. Or someone shoots into hard block or tile, and the pin bounces back.\n\nAnother one. Someone shoots into something thin with nothing behind it. The pin comes out the other side, where another crew is working.\n\nSo here's what we do.\n\nCheck the tool before each use, the way the maker says. If it's not right, tag it \"defective\" and turn it in.\n\nWear safety glasses or a face shield, and so does your helper. Wear ear plugs too.\n\nLoad it only right before you fire. If you stop, unload it. Never leave a loaded tool alone.\n\nNever point it at anyone, loaded or empty. Keep your hands and feet away from the front end.\n\nIf it misfires, hold it firm against the work for 30 seconds. Then follow the maker's steps.\n\nUse only the loads and pins made for that tool. Keep each power level in its own box.\n\nPost the powder tool caution sign.\n\nAnd know what's on the other side before you shoot.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Only use a powder tool if you carry a valid operator card for it.",
+      "Wear eye or face protection. Helpers wear it too.",
+      "Load right before you fire. Never leave a loaded tool alone.",
+      "Never point the tool at anyone, loaded or empty.",
+      "Misfire? Hold it against the work 30 seconds, then follow the maker's steps."
+    ],
+    "quiz": [
+      {
+        "question": "Who can use a powder-actuated tool?",
+        "options": [
+          "Anyone on the crew",
+          "A person with a valid operator card for that tool",
+          "Only the foreman"
+        ]
+      },
+      {
+        "question": "The tool misfires. What do you do first?",
+        "options": [
+          "Pull it away and look at the front end",
+          "Hand it to someone else",
+          "Hold it firm against the work for 30 seconds"
+        ]
+      },
+      {
+        "question": "When should you load the tool?",
+        "options": [
+          "Right before you fire",
+          "At the start of the shift",
+          "Before you set it down"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Herramientas de pólvora",
+    "script": "Hoy vamos a hablar de las herramientas de pólvora. Usan una carga de pólvora, como una bala de salva, para meter clavos en concreto y acero. Las usamos para fijar el canal de abajo.\n\nEstas herramientas funcionan como una pistola. Si se usan mal, un clavo puede atravesar una pared, una mano o a una persona.\n\nPrimera regla en California: tienes que traer una tarjeta de operador vigente para la herramienta que usas. Te la dan después de un entrenamiento con un instructor aprobado por el fabricante. Sin tarjeta, no disparas. Alguien que está aprendiendo solo la puede usar con un instructor calificado ahí mismo.\n\nPiensen en esto. Un trabajador está clavando canal cerca de la orilla de la losa. El clavo queda muy pegado a la orilla. El concreto se quiebra y el clavo sale volando. O alguien dispara en block duro o en azulejo, y el clavo rebota.\n\nOtro caso. Alguien dispara en algo delgado que no tiene nada atrás. El clavo sale del otro lado, donde está trabajando otra cuadrilla.\n\nEntonces, esto es lo que hacemos.\n\nRevisa la herramienta antes de cada uso, como dice el fabricante. Si no está bien, ponle una etiqueta de \"defectuosa\" y entrégala.\n\nUsa lentes de seguridad o careta, y tu ayudante también. Usa tapones para los oídos.\n\nCárgala solo justo antes de disparar. Si paras, descárgala. Nunca dejes una herramienta cargada sola.\n\nNunca le apuntes a nadie, cargada o vacía. Mantén las manos y los pies lejos de la punta.\n\nSi no dispara, mantenla firme contra la superficie por 30 segundos. Luego sigue los pasos del fabricante.\n\nUsa solo las cargas y clavos hechos para esa herramienta. Guarda cada nivel de potencia en su propia caja.\n\nPon el letrero de precaución de herramienta de pólvora.\n\nY fíjate qué hay del otro lado antes de disparar.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa la pistola de pólvora solo si traes tarjeta de operador vigente.",
+      "Usa lentes o careta. Tu ayudante también.",
+      "Cárgala justo antes de disparar. Nunca la dejes cargada sola.",
+      "Nunca le apuntes a nadie, cargada o vacía.",
+      "¿No disparó? Mantenla 30 segundos contra la superficie y sigue los pasos del fabricante."
+    ],
+    "quiz": [
+      {
+        "question": "¿Quién puede usar una herramienta de pólvora?",
+        "options": [
+          "Cualquiera de la cuadrilla",
+          "Una persona con tarjeta de operador vigente para esa herramienta",
+          "Solo el mayordomo"
+        ]
+      },
+      {
+        "question": "La herramienta no disparó. ¿Qué haces primero?",
+        "options": [
+          "La retiras y le ves la punta",
+          "Se la pasas a otro",
+          "La mantienes firme contra la superficie por 30 segundos"
+        ]
+      },
+      {
+        "question": "¿Cuándo debes cargar la herramienta?",
+        "options": [
+          "Justo antes de disparar",
+          "Al empezar el turno",
+          "Antes de dejarla en el piso"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

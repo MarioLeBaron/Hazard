@@ -1,0 +1,47 @@
+{
+  "number": 26,
+  "slug": "hazcom-sds",
+  "category": "Health",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 5194", "REVIEW"],
+  "review_notes": [
+    "Script tells workers to ask the foreman where SDSs are kept on each job. Confirm the company's SDS location/method (job box binder, app, GC trailer) and update the script if one standard place exists.",
+    "Script says to label any container you pour a product into. 5194 has a narrow exception for portable containers used right away by the person who filled them. Company rule here is stricter on purpose; confirm.",
+    "Product examples (joint compound, primer, adhesive, spray foam, firestop caulk, cleaners, solvent) are typical. Confirm they match products used on our jobs."
+  ],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Hazard Communication & SDS",
+    "script": "Today we're talking about hazard communication. That's a big name for a simple idea. You have the right to know what's in the products you use.\n\nWe use a lot of products on our jobs. Joint compound, primer, adhesive, spray foam, firestop caulk, cleaners. Some are mild. Some can burn your skin, hurt your eyes, or make you sick if you breathe them. Some can catch fire.\n\nThere are two ways to find out. The label and the SDS.\n\nThe label is on every container. It has the product name and a signal word, like Danger or Warning. It has small pictures in red diamonds that show the hazard. A flame means it can burn. A skull means poison. Read the label before you open it.\n\nSDS stands for safety data sheet. Every product has one. It tells you what's in it, what gear to wear, and what to do if it gets in your eyes or on your skin. Ask your foreman where the SDS sheets are on this job.\n\nHere's a real one. You pour some solvent into a drink cup to clean your tools. Later, someone else grabs that cup. Never put chemicals in food or drink containers. If you pour a product into another container, label it with the name and the hazard.\n\nAnother one. You're using spray adhesive in a small room with no air flow. You get a headache. That's your body telling you something. Get fresh air. Then check the SDS for what gear you need.\n\nSo here's what to do. Read the label before you use a product. Know where the SDS is. Wear the gloves, glasses, or respirator it calls for. Label every container you fill. And if you don't know what something is, don't use it. Ask.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "You have the right to know what's in the products you use.",
+      "Read the label: signal word and red diamond pictures show the hazard.",
+      "Know where the SDS is. It lists the gear and first aid.",
+      "Label every container you fill. Never use food or drink containers.",
+      "Don't know what it is? Don't use it. Ask your foreman."
+    ],
+    "quiz": [
+      { "question": "Where can you find what gear to wear with a product?", "options": ["On the store receipt", "On the label and the SDS", "Ask the delivery driver"] },
+      { "question": "You pour solvent into another container. What must you do?", "options": ["Label it with the name and hazard", "Use a drink cup so it's easy to find", "Nothing, it's only for a short time"] },
+      { "question": "You find a can with no label. What do you do?", "options": ["Smell it to figure it out", "Use it if it looks like primer", "Don't use it and ask your foreman"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Comunicación de peligros y hojas SDS",
+    "script": "Hoy vamos a hablar de la comunicación de peligros. Es un nombre largo para una idea sencilla. Tienes derecho a saber qué tienen los productos que usas.\n\nEn la obra usamos muchos productos. Compuesto o mud, primer, pegamento, espuma en aerosol, sellador contra fuego, limpiadores. Algunos son suaves. Otros te pueden quemar la piel, lastimar los ojos o enfermarte si los respiras. Algunos se pueden prender.\n\nHay dos formas de saberlo. La etiqueta y la hoja SDS.\n\nLa etiqueta viene en cada envase. Trae el nombre del producto y una palabra de advertencia, como Peligro o Atención. Trae dibujitos en rombos rojos que muestran el peligro. Una llama quiere decir que se prende. Una calavera quiere decir veneno. Lee la etiqueta antes de abrirlo.\n\nSDS quiere decir hoja de datos de seguridad. Cada producto tiene una. Te dice qué contiene, qué equipo de protección usar y qué hacer si te cae en los ojos o en la piel. Pregúntale a tu mayordomo dónde están las hojas SDS en esta obra.\n\nUn ejemplo real. Echas solvente en un vaso de refresco para limpiar tus herramientas. Al rato, otra persona agarra ese vaso. Nunca pongas químicos en envases de comida o bebida. Si pasas un producto a otro envase, ponle una etiqueta con el nombre y el peligro.\n\nOtro. Estás usando pegamento en aerosol en un cuarto chiquito sin ventilación. Te empieza a doler la cabeza. Es tu cuerpo avisándote. Sal a tomar aire fresco. Luego revisa la hoja SDS para ver qué equipo necesitas.\n\nEntonces, esto es lo que hay que hacer. Lee la etiqueta antes de usar un producto. Sabe dónde está la hoja SDS. Usa los guantes, lentes de seguridad o respirador que pida. Ponle etiqueta a todo envase que llenes. Y si no sabes qué es algo, no lo uses. Pregunta.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Tienes derecho a saber qué tienen los productos que usas.",
+      "Lee la etiqueta: la palabra de advertencia y los rombos rojos muestran el peligro.",
+      "Sabe dónde está la hoja SDS. Dice qué equipo usar y primeros auxilios.",
+      "Etiqueta todo envase que llenes. Nunca uses envases de comida o bebida.",
+      "¿No sabes qué es? No lo uses. Pregúntale a tu mayordomo."
+    ],
+    "quiz": [
+      { "question": "¿Dónde puedes ver qué equipo usar con un producto?", "options": ["En el recibo de la tienda", "En la etiqueta y la hoja SDS", "Preguntándole al chofer que lo entregó"] },
+      { "question": "Pasas solvente a otro envase. ¿Qué tienes que hacer?", "options": ["Ponerle etiqueta con el nombre y el peligro", "Usar un vaso de refresco para hallarlo fácil", "Nada, es solo por un rato"] },
+      { "question": "Encuentras un bote sin etiqueta. ¿Qué haces?", "options": ["Lo hueles para saber qué es", "Lo usas si parece primer", "No lo usas y le avisas a tu mayordomo"] }
+    ],
+    "video_url": null
+  }
+}

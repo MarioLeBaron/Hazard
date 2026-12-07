@@ -1,0 +1,45 @@
+{
+  "number": 10,
+  "slug": "ladder-safe-use",
+  "category": "Access",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1675", "T8 CCR 3276"],
+  "review_notes": [
+    "Three-point contact, no standing on the top cap or step below it, top 3 rungs of extension ladders, no planks on step ladder top caps, no climbing rear cross-bracing, no moving an occupied ladder, and 'use a scaffold when a ladder isn't safe' checked against T8 CCR 3276(d)(1)(A) and (e)(15)-(16) on dir.ca.gov, Dec 2026. Note: 3276(e)(15)(E) allows standing on the step below the top cap if it is 18 in. below the top cap; the script simplifies to 'follow the label.'"
+  ],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "Ladder Safe Use",
+    "script": "Good morning, everyone. Today we're talking about how to climb and work on a ladder the safe way.\n\nOur last ladder talk was about setup. Today is about what you do once you're on it.\n\nFirst, three points of contact. Face the ladder. Keep two hands and one foot, or two feet and one hand, on it at all times. That means no hands full. Don't climb with a stick of track or a sheet of board in your hands. Use a tool belt, or have someone hand it up.\n\nSecond, stay in the middle. Keep your belt buckle between the rails. Here's a real one. You're on a stepladder, running top track with a screw gun. You need six more inches, so you lean out. That's how ladders tip. Climb down and move the ladder. It takes ten seconds.\n\nThird, know where not to stand. On a stepladder, don't stand on the top cap, the step below it, or the pail shelf. Read the label. It tells you the highest step. On an extension ladder, stay off the top three rungs unless you have a solid handhold.\n\nFourth, no shortcuts. Don't climb the back of a stepladder unless it has steps on both sides. Don't walk or hop the ladder while you're on it. Don't lay a plank across two stepladder tops to make a work deck. And never use a ladder lying flat as a walkway.\n\nIf the work takes both hands, or you keep reaching, a ladder is the wrong tool. Hanging a full lid of ceiling board? Get a baker or a lift instead.\n\nLast thing: slow down. Rushing, wet boots, and being tired cause a lot of falls.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Face the ladder and keep three points of contact at all times.",
+      "Don't climb with materials in your hands. Use a belt or hand-up.",
+      "Keep your belt buckle between the rails. Move the ladder, don't lean.",
+      "Never stand on the top cap, step below it, or pail shelf.",
+      "If the job needs both hands or long reaches, use a scaffold or lift."
+    ],
+    "quiz": [
+      { "question": "What does three points of contact mean?", "options": ["Two feet and your chest on the ladder", "Two hands and one foot, or two feet and one hand", "One hand, one foot, and a tool"] },
+      { "question": "You need six more inches to reach the track. What do you do?", "options": ["Lean out a little", "Stand on the top cap", "Climb down and move the ladder"] },
+      { "question": "Can you lay a plank across two stepladder top caps to work from?", "options": ["No, never", "Yes, if the plank is long", "Yes, for short jobs"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Cómo usar la escalera con seguridad",
+    "script": "Buenos días a todos. Hoy vamos a hablar de cómo subirse y trabajar en una escalera de forma segura.\n\nEn la plática pasada de escaleras vimos cómo ponerla. Hoy hablamos de qué hacer ya que estás arriba.\n\nPrimero, tres puntos de contacto. Ponte de frente a la escalera. Mantén siempre dos manos y un pie, o dos pies y una mano, en la escalera. O sea, nada de manos ocupadas. No te subas con un canal o una hoja de tablaroca en las manos. Usa tu cinturón de herramienta o que alguien te la pase.\n\nSegundo, quédate en medio. La hebilla del cinturón va entre los rieles. Un ejemplo de verdad: estás en la escalera de tijera poniendo canal de arriba con la pistola de tornillos. Te faltan seis pulgadas y te estiras. Así es como se voltea una escalera. Bájate y mueve la escalera. Son diez segundos.\n\nTercero, sabe dónde no pararte. En la escalera de tijera, no te pares en la tapa de arriba, ni en el escalón de abajo de la tapa, ni en la repisa para la cubeta. Lee la etiqueta. Ahí dice cuál es el escalón más alto. En la de extensión, no te pares en los últimos tres peldaños a menos que tengas de dónde agarrarte bien.\n\nCuarto, nada de atajos. No te subas por atrás de la escalera de tijera, a menos que tenga escalones de los dos lados. No camines ni brinques la escalera estando arriba. No pongas un tablón entre dos escaleras de tijera para hacer una plataforma. Y nunca uses una escalera acostada como pasillo.\n\nSi el trabajo necesita las dos manos o te estás estirando a cada rato, la escalera no es la herramienta correcta. ¿Vas a colgar todo un techo de tablaroca? Usa un andamio rodante o una plataforma.\n\nUna última cosa: no te aceleres. Las prisas, las botas mojadas y el cansancio causan muchas caídas.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Ponte de frente y mantén siempre tres puntos de contacto.",
+      "No subas con material en las manos. Usa cinturón o que te lo pasen.",
+      "La hebilla entre los rieles. Mueve la escalera, no te estires.",
+      "Nunca te pares en la tapa, el escalón de abajo ni la repisa.",
+      "Si ocupas las dos manos o estirarte mucho, usa andamio o plataforma."
+    ],
+    "quiz": [
+      { "question": "¿Qué quiere decir tres puntos de contacto?", "options": ["Los dos pies y el pecho en la escalera", "Dos manos y un pie, o dos pies y una mano", "Una mano, un pie y una herramienta"] },
+      { "question": "Te faltan seis pulgadas para llegar al canal. ¿Qué haces?", "options": ["Te estiras un poquito", "Te paras en la tapa", "Te bajas y mueves la escalera"] },
+      { "question": "¿Puedes poner un tablón entre las tapas de dos escaleras de tijera para trabajar?", "options": ["No, nunca", "Sí, si el tablón es largo", "Sí, para trabajos cortos"] }
+    ],
+    "video_url": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "number": 40,
+  "slug": "material-storage-stacking",
+  "category": "Material Handling",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1549", "T8 CCR 3203", "T8 CCR 1509"],
+  "review_notes": [],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Material Storage & Stacking",
+    "script": "Today's topic is storing and stacking material. On our jobs, that means drywall, studs, and track. A stack done wrong can fall on someone, or even overload a floor.\n\nThink about a stocking day. The board truck shows up and the crew stocks every floor. Sheets get leaned on a framed wall to save time. Later, someone bumps the stack. It tips, and the sheets pin a worker's legs. Board is heavy. A tipping stack can crush.\n\nNow think about weight. The crew piles all the board for a whole floor in one spot on a new deck. That spot was not built to hold that much. That can crack the floor, or worse.\n\nSo here's what we do.\n\nStack drywall flat. In California, board can't stand on edge unless it's tied off or secured so it can't tip.\n\nAsk the GC where to put the load and how much the floor can hold. Spread stacks out. Don't pile it all in one spot.\n\nKeep material back from openings. In California, keep it at least 6 feet from a hoistway or an inside floor opening. Near an outside edge where the wall is not taller than the stack, keep it at least 10 feet back. If you can't, it must be barricaded or secured so it can't fall.\n\nStack studs and track neat and level. Use blocks or crosspieces so the pile doesn't slide or roll. Don't stack them so high they get shaky.\n\nKeep walkways, exits, and stairs clear. Don't block electrical panels or fire gear.\n\nPut stacks on flat, solid floor. Not on cords or scraps.\n\nIf a stack looks bad, don't just walk past it. Fix it or tell your foreman.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Stack drywall flat. Never on edge unless it's tied off.",
+      "Ask the GC about floor load limits. Spread stacks out.",
+      "Keep material at least 6 feet from floor openings and hoistways.",
+      "Keep material 10 feet from low outside edges, or barricade it.",
+      "Stack studs and track level with blocks so they can't slide."
+    ],
+    "quiz": [
+      { "question": "How should drywall be stored on our jobs?", "options": ["Leaned on any framed wall", "Standing on edge in the hallway", "Flat, or on edge only if tied off so it can't tip"] },
+      { "question": "Who do you ask about how much weight a floor can hold?", "options": ["The GC", "The board driver", "Nobody, just spread it out"] },
+      { "question": "Where should material go near a floor opening or hoistway?", "options": ["Right next to it so it's easy to grab", "At least 6 feet away, or barricaded", "On top of the opening cover"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Almacenar y apilar material",
+    "script": "Hoy vamos a hablar de cómo guardar y apilar el material. En nuestras obras eso es tablaroca, postes y canales. Una pila mal hecha se le puede caer encima a alguien, o hasta sobrecargar un piso.\n\nPiensen en un día de surtir material. Llega el camión de tablaroca y la cuadrilla surte todos los pisos. Para ahorrar tiempo, recargan las hojas en una pared de postes. Al rato alguien golpea la pila. Se voltea y las hojas le prensan las piernas a un trabajador. La tablaroca pesa mucho. Una pila que se voltea puede aplastar.\n\nAhora piensen en el peso. La cuadrilla pone toda la tablaroca de un piso en un solo lugar sobre una losa nueva. Ese lugar no se hizo para aguantar tanto. Se puede cuartear el piso, o algo peor.\n\nEntonces, esto es lo que hacemos.\n\nApila la tablaroca acostada. En California, las hojas no pueden ir paradas de canto si no están amarradas o aseguradas para que no se volteen.\n\nPregúntale al contratista general dónde poner la carga y cuánto aguanta el piso. Reparte las pilas. No pongas todo en un solo lugar.\n\nMantén el material lejos de los hoyos. En California, debe estar por lo menos a 6 pies de un cubo de elevador o de un hoyo en el piso. Cerca de una orilla exterior donde la pared no es más alta que la pila, déjalo por lo menos a 10 pies. Si no se puede, hay que poner barricada o asegurarlo para que no se caiga.\n\nApila los postes y canales parejos y nivelados. Usa calzas o travesaños para que la pila no se resbale ni ruede. No los apiles tan alto que se tambaleen.\n\nMantén libres los pasillos, las salidas y las escaleras. No tapes los tableros eléctricos ni el equipo contra incendios.\n\nPon las pilas en piso plano y firme. No encima de extensiones ni pedazos.\n\nSi ves una pila mal hecha, no nomás pases de largo. Arréglala o avísale a tu mayordomo.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Apila la tablaroca acostada. Nunca de canto si no está amarrada.",
+      "Pregúntale al contratista general cuánto aguanta el piso. Reparte las pilas.",
+      "Deja el material a 6 pies o más de hoyos y cubos de elevador.",
+      "Deja el material a 10 pies de orillas exteriores bajas, o pon barricada.",
+      "Apila postes y canales nivelados, con calzas para que no se resbalen."
+    ],
+    "quiz": [
+      { "question": "¿Cómo se guarda la tablaroca en nuestras obras?", "options": ["Recargada en cualquier pared de postes", "Parada de canto en el pasillo", "Acostada, o de canto solo si está amarrada para que no se voltee"] },
+      { "question": "¿A quién le preguntas cuánto peso aguanta un piso?", "options": ["Al contratista general", "Al chofer del camión de tablaroca", "A nadie, nomás repártela"] },
+      { "question": "¿Dónde va el material cerca de un hoyo en el piso o un cubo de elevador?", "options": ["Pegado al hoyo para agarrarlo fácil", "Por lo menos a 6 pies, o con barricada", "Encima de la tapa del hoyo"] }
+    ],
+    "video_url": null
+  }
+}

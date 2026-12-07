@@ -1,0 +1,46 @@
+{
+  "number": 13,
+  "slug": "openings-guardrails",
+  "category": "Falls",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1632", "T8 CCR 1620"],
+  "review_notes": [
+    "Checked on dir.ca.gov, Dec 2026: T8 CCR 1632(b)(3) covers must be secured and marked 'Opening--Do Not Remove' and hold 400 lb or twice the load; 1632(h) floor holes need a railing or secured cover; T8 CCR 1620(a)(1)-(2) top rail 42-45 in. with mid-rail halfway; 1620(h) no steel or plastic banding as rails. Toeboard rules (T8 CCR 1621) are referenced by 1632(b)(2) but not covered in the script; add if wanted.",
+    "Script says to use a harness tied to an approved anchor when a rail must come down for loading board. Confirm the company's procedure for temporary rail removal at loading openings (permit, foreman sign-off, etc.)."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Floor/Wall Openings & Guardrails",
+    "script": "Good morning, everyone. Today we're talking about floor and wall openings, and the rails and covers that guard them.\n\nOn our jobs, holes show up all the time. Shafts for the elevator or ducts. Holes cut for pipes. Open stairwells. Window openings with no glass. The open side of a mezzanine. In a building that's still going up, one wrong step can drop you a full floor.\n\nEvery floor hole you could step into needs a guardrail or a cover. A good cover does three things. It is strong enough to hold any weight that could land on it. It is screwed or fastened down so it can't slide or get kicked off. And it is marked \"Opening, Do Not Remove.\"\n\nHere's what not to do. Never lay a scrap of drywall over a hole. It looks like floor, but it breaks the second you step on it. Same with cardboard or a loose piece of plywood.\n\nGuardrails have rules too. The top rail sits forty-two to forty-five inches high, with a mid-rail halfway down. It has to be solid, like wood or steel. Not rope, and not banding strap. Caution tape is a warning, not a rail.\n\nNow the big one. Never take down a rail or a cover just to make your job easier. Say you need to pass board in through a window opening. Talk to your foreman first. Set up other protection, like a harness tied to an approved anchor. When you're done, put the rail back before you walk away.\n\nDon't sit on rails, lean on them, or tie off to them. Don't stack board against them.\n\nIf you find an open hole or a missing rail, block it off or stand guard. Then tell your foreman right away.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Every floor hole needs a guardrail or a secured, marked cover.",
+      "Never cover a hole with a scrap of drywall or cardboard.",
+      "Rails must be solid, 42 to 45 inches high, with a mid-rail.",
+      "Never remove a rail or cover without your foreman's okay.",
+      "Put rails and covers back before you walk away."
+    ],
+    "quiz": [
+      { "question": "What makes a good floor hole cover?", "options": ["A sheet of drywall laid on top", "Any cover, as long as it's painted", "Strong, fastened down, and marked \"Opening, Do Not Remove\""] },
+      { "question": "You need to take down a rail to load board. What comes first?", "options": ["Talk to your foreman and set up other protection", "Take it down fast and put it back later", "Ask a coworker to watch you"] },
+      { "question": "Is caution tape a guardrail?", "options": ["Yes, if it's tight", "No, it is only a warning", "Yes, if there are two rows"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Aberturas en pisos y muros, y barandales",
+    "script": "Buenos días a todos. Hoy vamos a hablar de las aberturas en pisos y muros, y de los barandales y tapas que las protegen.\n\nEn nuestras obras salen hoyos a cada rato. Cubos para el elevador o para ductos. Hoyos para la tubería. Escaleras abiertas. Ventanas sin vidrio. El lado abierto de un mezanine. En un edificio que todavía se está construyendo, un mal paso te puede tirar un piso completo.\n\nTodo hoyo en el piso donde alguien pueda meter el pie necesita barandal o tapa. Una buena tapa hace tres cosas. Es lo bastante fuerte para aguantar cualquier peso que le caiga encima. Está atornillada o bien fija, para que no se resbale ni la patee alguien. Y está marcada \"Opening, Do Not Remove\", o sea, abertura, no quitar.\n\nEsto es lo que no se hace. Nunca pongas un pedazo de tablaroca sobre un hoyo. Parece piso, pero se rompe en cuanto lo pisas. Lo mismo con cartón o con un pedazo de triplay suelto.\n\nLos barandales también tienen reglas. El pasamanos de arriba va de cuarenta y dos a cuarenta y cinco pulgadas de alto, con un barandal de en medio a la mitad. Tiene que ser firme, de madera o de acero. Nada de reata ni de fleje. La cinta de precaución es un aviso, no un barandal.\n\nAhora lo más importante. Nunca quites un barandal o una tapa nomás para que se te haga más fácil el trabajo. Digamos que necesitas meter tablaroca por una ventana. Primero habla con tu mayordomo. Pon otra protección, como un arnés amarrado a un anclaje aprobado. Cuando acabes, vuelve a poner el barandal antes de irte.\n\nNo te sientes en los barandales, no te recargues ni te amarres a ellos. No recargues tablaroca contra ellos.\n\nSi encuentras un hoyo destapado o falta un barandal, bloquéalo o quédate cuidando. Y avísale a tu mayordomo luego luego.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Todo hoyo en el piso lleva barandal o tapa fija y marcada.",
+      "Nunca tapes un hoyo con un pedazo de tablaroca o cartón.",
+      "Barandal firme, de 42 a 45 pulgadas, con barandal de en medio.",
+      "Nunca quites un barandal o tapa sin permiso de tu mayordomo.",
+      "Vuelve a poner barandales y tapas antes de irte."
+    ],
+    "quiz": [
+      { "question": "¿Cómo es una buena tapa para un hoyo en el piso?", "options": ["Una hoja de tablaroca puesta encima", "Cualquier tapa, si está pintada", "Fuerte, bien fija y marcada \"Opening, Do Not Remove\""] },
+      { "question": "Necesitas quitar un barandal para meter tablaroca. ¿Qué haces primero?", "options": ["Hablar con tu mayordomo y poner otra protección", "Quitarlo rápido y ponerlo después", "Pedirle a un compañero que te eche un ojo"] },
+      { "question": "¿La cinta de precaución es un barandal?", "options": ["Sí, si está bien estirada", "No, es solo un aviso", "Sí, si son dos filas"] }
+    ],
+    "video_url": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "number": 21,
+  "slug": "electrical-safety-gfci",
+  "category": "Electrical",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 2405.4", "REVIEW"],
+  "review_notes": [
+    "T8 CCR 2405.4 lets the employer use GFCIs OR an assured equipment grounding conductor program. Script says we use GFCIs on temp power. Confirm that is company policy (and whether GC-supplied spider boxes count).",
+    "Hint 'CSO 1608' was not verified as a GFCI section and is NOT cited. Confirm if any CSO section should be added.",
+    "Script tells workers to push TEST/RESET before plugging in. This is good practice, not a quoted rule. Confirm it matches company procedure."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Electrical Safety & GFCI",
+    "script": "Today we're talking about power tools, shocks, and GFCIs.\n\nPower makes our work fast. But it can kill you, and you won't see it coming. It does not take much current to stop your heart.\n\nOn a job site in California, our temp power has to be protected. We do that with GFCIs. GFCI stands for ground fault circuit interrupter. It watches the power. If power leaks out, like through you, it shuts off fast. Fast enough to save your life.\n\nYou'll find GFCIs in outlets, on spider boxes, and on some cords. Before you plug in, push the test button. The power should cut off. Then push reset. If it won't trip or won't reset, don't use it. Tell your foreman. If it keeps tripping, there's a problem. Never tape it or bypass it.\n\nHere's a real one. You're on a tenant job. The old wall is still up, and you're driving screws into it to set new track. There may be live wires in that wall. Hit one, and the metal can carry the shock to you. Ask before you cut or screw into an old wall. Look for outlets and switches on both sides.\n\nAnother one. It rained last night, and there's water by the roll-up door. Your chop saw cord is lying in the puddle. Water and power don't mix. Move the cord. Keep tools and plugs dry.\n\nSo here's what to do. Test the GFCI before you plug in. Check your tool for a cracked case or a bad cord. Never cut off the ground pin. Keep cords out of water. Stay away from open panels and bare wires. That's the electrician's work, not ours. If a tool shocks you, even a little, stop. Tag it and report it.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Plug into GFCI power. Push test, then reset, before you start.",
+      "If a GFCI won't trip, won't reset, or keeps tripping, report it.",
+      "Never tape, bypass, or remove a GFCI or a ground pin.",
+      "Ask before cutting or screwing into old walls. Live wires may be inside.",
+      "Any shock, even small, means stop, tag the tool, and tell your foreman."
+    ],
+    "quiz": [
+      { "question": "What does a GFCI do?", "options": ["Makes tools run faster", "Keeps cords from tangling", "Shuts off power fast if it leaks, like through you"] },
+      { "question": "The GFCI won't reset. What do you do?", "options": ["Don't use it and tell your foreman", "Tape the button down", "Plug into a regular outlet instead"] },
+      { "question": "A tool gives you a small shock. What now?", "options": ["Keep working if it's small", "Stop, tag the tool, and report it", "Put on thicker gloves"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Seguridad eléctrica y GFCI",
+    "script": "Hoy vamos a hablar de herramientas eléctricas, descargas y GFCI.\n\nLa electricidad nos ayuda a trabajar rápido. Pero te puede matar, y no la ves venir. No se necesita mucha corriente para pararte el corazón.\n\nEn una obra en California, la luz provisional tiene que estar protegida. Eso lo hacemos con los GFCI. Un GFCI es un interruptor de falla a tierra. Está vigilando la corriente. Si la corriente se escapa, por ejemplo a través de tu cuerpo, corta la luz bien rápido. Tan rápido que te puede salvar la vida.\n\nLos GFCI vienen en los contactos, en las cajas de distribución o arañas, y en algunas extensiones. Antes de conectar, aprieta el botón de prueba, el de TEST. Se debe cortar la luz. Luego aprieta RESET. Si no se bota o no se restablece, no lo uses. Avísale a tu mayordomo. Y si se bota a cada rato, algo anda mal. Nunca le pongas cinta ni le hagas puente.\n\nUn ejemplo real. Estás en una remodelación de oficinas. La pared vieja sigue ahí y le estás metiendo tornillos para poner canal nuevo. Adentro puede haber cables con corriente. Si le pegas a uno, el metal te pasa la descarga. Pregunta antes de cortar o atornillar en una pared vieja. Busca contactos y apagadores de los dos lados.\n\nOtro. Anoche llovió y hay agua junto a la puerta de cortina. El cable de la sierra de corte está tirado en el charco. El agua y la electricidad no se llevan. Mueve el cable. Mantén secas las herramientas y las clavijas.\n\nEntonces, esto es lo que hay que hacer. Prueba el GFCI antes de conectar. Revisa que tu herramienta no tenga la carcasa rota ni el cable dañado. Nunca le cortes la pata de tierra. No dejes cables en el agua. No te acerques a paneles abiertos ni a cables pelados. Eso le toca al electricista, no a nosotros. Si una herramienta te da toque, aunque sea poquito, para. Ponle una etiqueta y repórtala.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Conecta a corriente con GFCI. Aprieta TEST y luego RESET antes de empezar.",
+      "Si el GFCI no se bota, no se restablece o se bota seguido, repórtalo.",
+      "Nunca le pongas cinta, puente ni quites el GFCI o la pata de tierra.",
+      "Pregunta antes de cortar o atornillar en paredes viejas. Puede haber cables vivos.",
+      "Cualquier toque, aunque sea chico: para, etiqueta la herramienta y avísale al mayordomo."
+    ],
+    "quiz": [
+      { "question": "¿Qué hace un GFCI?", "options": ["Hace que las herramientas trabajen más rápido", "Evita que se enreden las extensiones", "Corta la luz rápido si la corriente se escapa, como por tu cuerpo"] },
+      { "question": "El GFCI no se restablece. ¿Qué haces?", "options": ["No lo usas y le avisas a tu mayordomo", "Le pones cinta al botón", "Te conectas a un contacto normal"] },
+      { "question": "Una herramienta te da un toquecito. ¿Y ahora?", "options": ["Sigues trabajando si fue poquito", "Paras, la etiquetas y la reportas", "Te pones guantes más gruesos"] }
+    ],
+    "video_url": null
+  }
+}

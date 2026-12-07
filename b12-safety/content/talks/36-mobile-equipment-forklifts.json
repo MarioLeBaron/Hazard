@@ -1,0 +1,48 @@
+{
+  "number": 36,
+  "slug": "mobile-equipment-forklifts",
+  "category": "Equipment",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3668", "T8 CCR 3650", "T8 CCR 1593", "T8 CCR 1592", "T8 CCR 3203", "REVIEW"],
+  "review_notes": [
+    "Confirm that telehandlers / rough-terrain boom forklifts used on our sites fall under T8 CCR 3668 operator training and evaluation (believed yes; verify with a qualified person).",
+    "T8 CCR 3664 (from hint) is 'Operating Rules' (post and enforce operating rules per 3650; tractor instructions). Not cited; decide whether to add.",
+    "Receiving board loads at open floor edges: script says stay back and follow the fall protection plan. Confirm the site fall protection rules and any CSO section to cite.",
+    "Script mentions only the operator, spotter, and no riders. Confirm company rules on who may load/unload with the telehandler and on personnel platforms (not covered)."
+  ],
+  "quiz_key": [0, 2, 1],
+  "en": {
+    "title": "Mobile Equipment & Forklifts",
+    "script": "Today we're talking about forklifts and other mobile equipment. On our jobs, that means board delivery and telehandlers, the big forklifts with a long boom.\n\nHere's the first rule. Only trained and authorized operators drive a forklift. In California, the operator must be trained and checked out on that type of machine. If you are not on the list, don't touch the keys. Not even to move it a few feet.\n\nThink about a board delivery. The truck shows up. A telehandler lifts a full load of board up to the third floor. The load is heavy and high. If the boom tips or the load slides, anyone below can be crushed.\n\nNow think about a tight tenant improvement job. A forklift backs up in the parking lot to drop off studs. The driver can't see behind the load. A worker walks behind it, looking at a phone.\n\nSo here's what we do.\n\nIf you're not the operator, stay clear. Never walk under a raised load or boom. Stay out of the swing area and the path of travel.\n\nMake eye contact with the operator before you get close. Wait for a signal.\n\nNever ride on the forks or the load. Never stand on the forks to reach something.\n\nOperators: check your machine before every shift. Know your load chart. Keep loads low when you drive. Look behind before you back up. Use a spotter in tight spots.\n\nWhen board comes in at a floor edge, stay back until the load is set. Follow the fall protection plan. Then unload.\n\nIf you see someone driving who shouldn't be, or a machine that looks unsafe, tell your foreman right away.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Only trained and authorized operators drive forklifts or telehandlers.",
+      "Never walk under a raised load or boom. Stay out of the swing area.",
+      "Make eye contact with the operator and wait for a signal.",
+      "Never ride on the forks or the load.",
+      "Operators: check the machine every shift and know the load chart."
+    ],
+    "quiz": [
+      { "question": "Who can drive the telehandler on our site?", "options": ["Only trained and authorized operators", "Anyone with a driver's license", "Anyone, if it's just a short move"] },
+      { "question": "A telehandler is lifting board to an upper floor. Where should you be?", "options": ["Right under the load to guide it", "Riding on the forks to help unload", "Clear of the load, the boom, and the swing area"] },
+      { "question": "What should you do before walking near a working forklift?", "options": ["Walk fast so you're not in the way", "Make eye contact and wait for a signal", "Yell and keep walking"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Equipo móvil y montacargas",
+    "script": "Hoy vamos a hablar de los montacargas y otro equipo móvil. En nuestras obras eso quiere decir la entrega de tablaroca y los telehandlers, los montacargas grandes de pluma larga.\n\nLa primera regla: solo los operadores capacitados y autorizados manejan un montacargas. En California, el operador tiene que estar capacitado y evaluado en ese tipo de máquina. Si no estás en la lista, no agarres las llaves. Ni siquiera para moverlo unos cuantos pies.\n\nPiensen en una entrega de tablaroca. Llega el camión. Un telehandler sube una carga completa de hojas al tercer piso. La carga es pesada y va alta. Si la pluma se voltea o la carga se resbala, el que esté abajo puede quedar aplastado.\n\nAhora piensen en una obra de remodelación con poco espacio. Un montacargas va de reversa en el estacionamiento para dejar postes. El operador no ve detrás de la carga. Un trabajador pasa por detrás viendo su celular.\n\nEntonces, esto es lo que hacemos.\n\nSi no eres el operador, mantente lejos. Nunca pases debajo de una carga levantada ni de la pluma. No te metas en el área donde gira ni en el camino de la máquina.\n\nMírale a los ojos al operador antes de acercarte. Espera su señal.\n\nNunca te subas a las uñas ni a la carga. Nunca te pares en las uñas para alcanzar algo.\n\nOperadores: revisen su máquina antes de cada turno. Conozcan su tabla de carga. Lleven la carga baja al manejar. Volteen atrás antes de ir de reversa. Usen un señalero en lugares apretados.\n\nCuando llega la tablaroca a la orilla de un piso, quédate atrás hasta que la carga esté asentada. Sigue el plan de protección contra caídas. Luego descarga.\n\nSi ves a alguien manejando que no debe, o una máquina que se ve insegura, avísale a tu mayordomo luego luego.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Solo operadores capacitados y autorizados manejan montacargas o telehandlers.",
+      "Nunca pases debajo de una carga levantada o de la pluma.",
+      "Mírale a los ojos al operador y espera su señal.",
+      "Nunca te subas a las uñas ni a la carga.",
+      "Operadores: revisen la máquina cada turno y conozcan la tabla de carga."
+    ],
+    "quiz": [
+      { "question": "¿Quién puede manejar el telehandler en nuestra obra?", "options": ["Solo operadores capacitados y autorizados", "Cualquiera con licencia de manejo", "Cualquiera, si es para moverlo poquito"] },
+      { "question": "Un telehandler está subiendo tablaroca a un piso de arriba. ¿Dónde debes estar?", "options": ["Debajo de la carga para guiarla", "Arriba de las uñas para ayudar a descargar", "Lejos de la carga, de la pluma y del área donde gira"] },
+      { "question": "¿Qué haces antes de pasar cerca de un montacargas trabajando?", "options": ["Pasas rápido para no estorbar", "Le miras a los ojos al operador y esperas su señal", "Le gritas y sigues caminando"] }
+    ],
+    "video_url": null
+  }
+}

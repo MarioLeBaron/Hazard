@@ -1,0 +1,48 @@
+{
+  "number": 51,
+  "slug": "stress-mental-health",
+  "category": "Wellness",
+  "version": 1,
+  "cal_osha_refs": ["REVIEW"],
+  "review_notes": [
+    "No specific Cal/OSHA standard for this topic; a qualified person should confirm whether any reference should be listed (e.g., company IIPP/wellness policy).",
+    "Confirm company EAP: script tells crews to ask the foreman or office about an employee assistance program. If there is no EAP, replace that line with the company's actual resource.",
+    "Script says construction has 'one of the highest suicide rates of any line of work' (general claim, no number). Confirm wording against current CDC/CPWR data.",
+    "Script says asking directly about suicide does not put the idea in someone's head, and that 988 is free, 24/7, call or text, with Spanish available. Have a qualified person confirm before rollout."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Stress & Mental Health in Construction",
+    "script": "Today we're going to talk about something we don't talk about enough on the job: stress and mental health.\n\nConstruction is hard. Long days, early starts, time away from family, money worries, pain from old injuries. A lot of us keep it all inside. We think we have to be tough. But stress builds up. And construction has one of the highest suicide rates of any line of work.\n\nHere's what to watch for, in yourself and in your crew. Someone who used to joke around goes quiet. They show up late or miss days. They seem angry, or they drink more. They say things like, 'What's the point?' or 'You'd be better off without me.' They give away tools they love.\n\nSay the person you hang board with every day has been off for weeks. Or a framer who got hurt last year is still in pain and not sleeping. Don't ignore it. At break, pull them aside. Just ask, 'Hey, are you OK? You don't seem like yourself.' Then listen. You don't have to fix it. Just care enough to ask.\n\nIf you're worried they might hurt themselves, it's OK to ask straight out: 'Are you thinking about killing yourself?' Asking does not put the idea in their head. It shows you care.\n\nThen help them get help. Call or text 988. That's the Suicide and Crisis Lifeline. It's free, day or night, and you can get help in Spanish. If someone is in danger right now, call 911 and stay with them.\n\nIf our company has an employee assistance program, your foreman or the office can tell you how to use it. It's private.\n\nAnd if you're the one who is struggling, reach out. Asking for help is not weak. It's what strong people do.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Stress and pain build up. Construction has a high suicide rate.",
+      "Watch for changes: quiet, angry, drinking more, missing work, giving things away.",
+      "Ask, 'Are you OK?' Then listen. You don't have to fix it.",
+      "Call or text 988 any time. Call 911 if someone is in danger now.",
+      "Asking for help is strong, not weak. Reach out to someone you trust."
+    ],
+    "quiz": [
+      { "question": "A coworker seems quiet and not like themselves. What should you do?", "options": ["Leave them alone, it's not your business", "Tell everyone on the crew", "Ask if they're OK and listen"] },
+      { "question": "What number can you call or text for the Suicide and Crisis Lifeline?", "options": ["988", "411", "311"] },
+      { "question": "Does asking someone about suicide put the idea in their head?", "options": ["Yes, so never ask", "No, asking shows you care", "Only if you ask at work"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "El estrés y la salud mental en la construcción",
+    "script": "Hoy vamos a hablar de algo que casi no platicamos en el trabajo: el estrés y la salud mental.\n\nLa construcción es pesada. Días largos, levantarse de madrugada, estar lejos de la familia, preocupaciones de dinero, dolores de lesiones viejas. Muchos nos guardamos todo. Pensamos que tenemos que aguantar. Pero el estrés se va juntando. Y la construcción tiene uno de los niveles de suicidio más altos de todos los oficios.\n\nEsto es lo que hay que notar, en ti y en tu cuadrilla. Alguien que siempre echaba relajo de repente anda callado. Llega tarde o falta. Anda enojado o está tomando más. Dice cosas como “¿Para qué?” o “Estarían mejor sin mí”. Regala herramientas que quiere mucho.\n\nImagínate que tu compañero, con el que cuelgas tablaroca todos los días, anda raro desde hace semanas. O alguien que se lastimó el año pasado sigue con dolor y no puede dormir. No lo ignores. A la hora del descanso, llámalo aparte. Nomás pregúntale: “Oye, ¿estás bien? Te noto diferente”. Y escúchalo. No tienes que arreglarle la vida. Basta con que te importe y le preguntes.\n\nSi te preocupa que se haga daño, está bien preguntarle directo: “¿Estás pensando en quitarte la vida?”. Preguntar no le mete la idea en la cabeza. Le demuestra que te importa.\n\nLuego ayúdalo a buscar ayuda. Llama o manda mensaje de texto al 988. Es la Línea de Prevención del Suicidio y Crisis. Es gratis, de día o de noche, y te pueden atender en español. Si alguien está en peligro en ese momento, llama al 911 y quédate con esa persona.\n\nSi nuestra empresa tiene un programa de asistencia para empleados, tu mayordomo o la oficina te pueden decir cómo usarlo. Es confidencial.\n\nY si tú eres el que la está pasando mal, busca a alguien. Pedir ayuda no es de débiles. Es de valientes.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "El estrés y el dolor se juntan. La construcción tiene mucho suicidio.",
+      "Fíjate en cambios: callado, enojado, tomando más, faltando, regalando sus cosas.",
+      "Pregunta “¿Estás bien?” y escucha. No tienes que arreglar todo.",
+      "Llama o manda texto al 988. Si hay peligro inmediato, llama al 911.",
+      "Pedir ayuda es de valientes. Busca a alguien de confianza."
+    ],
+    "quiz": [
+      { "question": "Un compañero anda callado y no parece el mismo. ¿Qué haces?", "options": ["Lo dejas en paz, no es asunto tuyo", "Les cuentas a todos en la cuadrilla", "Le preguntas si está bien y lo escuchas"] },
+      { "question": "¿A qué número puedes llamar o mandar texto para la Línea de Prevención del Suicidio y Crisis?", "options": ["988", "411", "311"] },
+      { "question": "¿Preguntarle a alguien sobre el suicidio le mete la idea en la cabeza?", "options": ["Sí, así que nunca preguntes", "No, preguntar demuestra que te importa", "Solo si le preguntas en el trabajo"] }
+    ],
+    "video_url": null
+  }
+}

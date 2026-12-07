@@ -1,0 +1,98 @@
+{
+  "number": 33,
+  "slug": "first-aid-bloodborne-pathogens",
+  "category": "Health",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 1512",
+    "T8 CCR 5193",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "1512(b) requires a 'suitable number of appropriately trained persons' to give first aid (employers on a site may pool them). Confirm who is trained on each of our crews, or whether we rely on a GC pool, so foremen can name the person.",
+    "If any employee is designated to give first aid as part of their job, confirm our 5193 exposure control plan covers them (Hepatitis B vaccine offer, post-exposure evaluation, training). Script stays general.",
+    "Confirm company procedure for found needles/sharps (who picks up, sharps container, GC notification) and for blood cleanup (spill kit/disinfectant). Script says don't touch, keep people away, tell the foreman, and ask the foreman how to clean up.",
+    "Confirm first aid kits include disposable gloves (1512(c) table does not list gloves; contents may be set by an employer-authorized physician). Script says gloves are in the kit."
+  ],
+  "quiz_key": [
+    0,
+    2,
+    1
+  ],
+  "en": {
+    "title": "First Aid & Bloodborne Pathogens",
+    "script": "Today we're talking about first aid and staying safe around blood.\n\nCuts happen a lot in our trade. Metal stud edges are sharp. Snips, utility knives, and screw tips can open up a hand fast. So you need to know where the first aid kit is and who on the job is trained in first aid. If you don't know, ask your foreman today. Emergency phone numbers should be posted at the job, too.\n\nFor a small cut, wash it, cover it, and tell your foreman. For a bad injury, call 911 and get the trained person. Don't move someone who fell unless they're in danger where they are.\n\nNow, blood. Some people carry germs in their blood, like hepatitis or HIV. You can't tell by looking. So we treat all blood as if it could make you sick.\n\nIf you help someone who is bleeding, put on gloves first. They should be in the first aid kit. Let the hurt person press on their own cut if they can. When you're done, wash your hands with soap and water, even if you wore gloves. Don't clean up blood with bare hands. Bag bloody gauze and rags. Ask your foreman how to clean the area.\n\nIf someone's blood gets in your eyes, your mouth, or a cut on your skin, wash it right away. Then tell your foreman that same shift. You may need to see a doctor fast.\n\nHere's one more. On a tenant improvement, you pull a ceiling tile and find a used needle. Don't touch it. Don't toss it in the trash. Keep people away and tell your foreman.\n\nSo: know the kit, know who's trained, wear gloves around blood, and report any blood contact.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Know where the first aid kit is and who's trained.",
+      "Treat all blood as if it could make you sick.",
+      "Put on gloves before helping someone who is bleeding.",
+      "Blood in your eyes, mouth, or a cut? Wash it and report it.",
+      "Found a needle? Don't touch it. Tell your foreman."
+    ],
+    "quiz": [
+      {
+        "question": "What should you put on before helping someone who is bleeding?",
+        "options": [
+          "Gloves",
+          "Safety glasses only",
+          "Nothing, just help fast"
+        ]
+      },
+      {
+        "question": "How should you treat someone else's blood?",
+        "options": [
+          "It's safe if they look healthy",
+          "Only worry if there's a lot",
+          "As if it could make you sick"
+        ]
+      },
+      {
+        "question": "You find a used needle above the ceiling. What do you do?",
+        "options": [
+          "Throw it in the dumpster",
+          "Don't touch it, keep people away, tell your foreman",
+          "Push it back up out of sight"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Primeros auxilios y patógenos de la sangre",
+    "script": "Hoy vamos a hablar de primeros auxilios y de cómo cuidarte cuando hay sangre.\n\nEn nuestro oficio las cortadas pasan mucho. Las orillas de los postes de metal están filosas. Las tijeras para lámina, el cúter y las puntas de los tornillos te pueden abrir la mano bien rápido. Por eso tienes que saber dónde está el botiquín y quién en la obra sabe dar primeros auxilios. Si no sabes, pregúntale hoy a tu mayordomo. Los teléfonos de emergencia también deben estar a la vista en la obra.\n\nSi es una cortadita, lávala, tápala y avísale al mayordomo. Si es una lesión fuerte, llama al 911 y busca a la persona capacitada. No muevas a alguien que se cayó, a menos que corra peligro donde está.\n\nAhora, la sangre. Algunas personas traen enfermedades en la sangre, como la hepatitis o el VIH. No se nota a simple vista. Por eso tratamos toda la sangre como si te pudiera enfermar.\n\nSi vas a ayudar a alguien que está sangrando, ponte guantes primero. Deben estar en el botiquín. Si puede, que la persona lastimada se apriete su propia herida. Cuando termines, lávate las manos con agua y jabón, aunque hayas usado guantes. No limpies sangre con las manos sin guantes. Mete en una bolsa las gasas y trapos con sangre. Pregúntale al mayordomo cómo limpiar el área.\n\nSi la sangre de otra persona te cae en los ojos, en la boca o en una cortada, lávate luego luego. Después avísale al mayordomo en el mismo turno. A lo mejor tienes que ver a un doctor rápido.\n\nUna más. En una remodelación quitas una placa del plafón y encuentras una jeringa usada. No la toques. No la tires a la basura. No dejes que nadie se acerque y avísale al mayordomo.\n\nEntonces: conoce el botiquín, sabe quién está capacitado, usa guantes con la sangre y reporta cualquier contacto con sangre.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Sabe dónde está el botiquín y quién sabe dar primeros auxilios.",
+      "Trata toda la sangre como si te pudiera enfermar.",
+      "Ponte guantes antes de ayudar a alguien que está sangrando.",
+      "¿Sangre en ojos, boca o una cortada? Lávate y repórtalo.",
+      "¿Encontraste una jeringa? No la toques. Avísale al mayordomo."
+    ],
+    "quiz": [
+      {
+        "question": "¿Qué te pones antes de ayudar a alguien que está sangrando?",
+        "options": [
+          "Guantes",
+          "Solo lentes de seguridad",
+          "Nada, hay que ayudar rápido"
+        ]
+      },
+      {
+        "question": "¿Cómo debes tratar la sangre de otra persona?",
+        "options": [
+          "No pasa nada si se ve sano",
+          "Solo preocúpate si es mucha",
+          "Como si te pudiera enfermar"
+        ]
+      },
+      {
+        "question": "Encuentras una jeringa usada arriba del plafón. ¿Qué haces?",
+        "options": [
+          "La tiras al contenedor",
+          "No la tocas, no dejas que nadie se acerque y avisas al mayordomo",
+          "La vuelves a esconder arriba"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "number": 22,
+  "slug": "extension-cords",
+  "category": "Electrical",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 2500.8", "T8 CCR 2500.9", "T8 CCR 2405.4", "REVIEW"],
+  "review_notes": [
+    "T8 CCR 2500.8 lists uses not permitted for flexible cords (e.g., through holes in walls, doorways, windows; attached to building surfaces), but 2500.7 allows temporary wiring per LVESO Article 13. Confirm exactly how this applies to construction temp cords before rollout; script says 'protect at doors and pinch points' and 'don't run through holes in walls'.",
+    "T8 CCR 2500.9 allows a hard-service cord No. 12 or larger to be repaired with a splice that keeps the cord's insulation and jacket properties. Script says 'no tape fixes, tag it out' as company policy. Confirm policy (repair by qualified person vs. discard).",
+    "Script says use heavy-duty job-site cords and no daisy-chaining. These are good practice, not quoted rules. Confirm company cord spec (gauge/rating) and wording.",
+    "Daily cord inspection is stated as practice. If the company uses an assured equipment grounding conductor program instead of GFCIs (2405.4), add its inspection/test schedule."
+  ],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "Extension Cords",
+    "script": "Today's topic is extension cords. We use them every day, and we beat them up every day.\n\nCords get run over by carts. They get pinched under board. They get cut on the sharp edges of metal track and studs. A cord with a cut jacket can shock you or start a fire.\n\nHere's one we see a lot. Someone sets a stack of board right on a cord. Nobody notices. The next day, the copper is showing. Then someone grabs it with wet hands. That's a bad day.\n\nAnother one. Someone shuts a door on a cord to keep the dust in. The door crushes the cord again and again. Or a cord gets hung on a nail, or tied to a stud with wire. That can cut right through it.\n\nSo here's what to do.\n\nCheck your cord before you use it, every day. Look for cuts, cracks, bare wire, and loose plugs. Make sure the ground pin is there. No ground pin, no use.\n\nUse heavy-duty cords made for job sites. Thin house cords can't take it. They get hot.\n\nNo tape fixes. A taped cord is a broken cord. Tag it and take it out of service.\n\nKeep cords out of water and away from sharp edges. Protect them at doors and pinch points. Don't run them through holes in walls.\n\nKeep walkways clear. Run cords along the wall or up high, so no one trips. Use plastic hooks or cord holders, not nails or wire.\n\nPlug into GFCI power. Unplug by the plug, not the cord. Don't plug cord into cord into cord. Get one cord that's long enough.\n\nIf a cord feels warm, smells hot, or sparks, stop. Unplug it and tell your foreman.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Check every cord before use, every day. No ground pin, no use.",
+      "Use heavy-duty job-site cords, not thin house cords.",
+      "No tape fixes. Tag damaged cords and take them out of service.",
+      "Keep cords out of water, off sharp edges, and out of walkways.",
+      "Hang cords with plastic hooks, never nails or wire."
+    ],
+    "quiz": [
+      { "question": "Your cord has a cut and bare wire is showing. What do you do?", "options": ["Wrap it with electrical tape", "Tag it and take it out of service", "Use it but be careful"] },
+      { "question": "What is the best way to hang a cord off the floor?", "options": ["Nail it to a stud", "Tie it with tie wire", "Use plastic hooks or cord holders"] },
+      { "question": "The ground pin is missing from the plug. Can you use it?", "options": ["No. No ground pin, no use", "Yes, if it fits the outlet", "Yes, if you plug into a GFCI"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Extensiones eléctricas",
+    "script": "Hoy vamos a hablar de las extensiones. Las usamos todos los días y todos los días las maltratamos.\n\nLas pisan los carritos. Se quedan machucadas debajo de la tablaroca. Se cortan con el filo de los canales y los postes de metal. Una extensión con el forro cortado te puede dar una descarga o empezar un incendio.\n\nEsto lo vemos seguido. Alguien pone una pila de hojas de tablaroca encima de una extensión. Nadie se da cuenta. Al otro día ya se ve el cobre. Luego alguien la agarra con las manos mojadas. Ahí se pone feo.\n\nOtro ejemplo. Alguien cierra la puerta sobre la extensión para que no se salga el polvo. La puerta la aplasta una y otra vez. O cuelgan la extensión de un clavo, o la amarran a un poste con alambre. Eso la puede cortar.\n\nEntonces, esto es lo que hay que hacer.\n\nRevisa tu extensión antes de usarla, todos los días. Busca cortadas, grietas, cable pelado y clavijas flojas. Fíjate que tenga la pata de tierra. Sin pata de tierra, no se usa.\n\nUsa extensiones de uso rudo, hechas para la obra. Las delgaditas de casa no aguantan. Se calientan.\n\nNada de parches con cinta. Una extensión con cinta es una extensión dañada. Ponle una etiqueta y sácala de servicio.\n\nMantén las extensiones fuera del agua y lejos de filos. Protégelas en las puertas y donde se puedan machucar. No las pases por hoyos en las paredes.\n\nDeja libres los pasillos. Pasa las extensiones pegadas a la pared o por arriba, para que nadie se tropiece. Usa ganchos de plástico o soportes, no clavos ni alambre.\n\nConéctate a corriente con GFCI. Desconecta jalando la clavija, no el cable. No conectes una extensión tras otra tras otra. Consigue una que alcance.\n\nSi una extensión se siente caliente, huele a quemado o echa chispas, para. Desconéctala y avísale a tu mayordomo.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Revisa cada extensión diario antes de usarla. Sin pata de tierra, no se usa.",
+      "Usa extensiones de uso rudo para obra, no las delgadas de casa.",
+      "Nada de parches con cinta. Etiqueta las dañadas y sácalas de servicio.",
+      "Mantén las extensiones fuera del agua, lejos de filos y fuera de los pasillos.",
+      "Cuelga las extensiones con ganchos de plástico, nunca con clavos ni alambre."
+    ],
+    "quiz": [
+      { "question": "Tu extensión tiene una cortada y se ve el cable. ¿Qué haces?", "options": ["La envuelves con cinta de aislar", "La etiquetas y la sacas de servicio", "La usas pero con cuidado"] },
+      { "question": "¿Cuál es la mejor forma de colgar una extensión del piso?", "options": ["Clavarla a un poste", "Amarrarla con alambre", "Usar ganchos de plástico o soportes"] },
+      { "question": "A la clavija le falta la pata de tierra. ¿La puedes usar?", "options": ["No. Sin pata de tierra, no se usa", "Sí, si entra en el contacto", "Sí, si la conectas a un GFCI"] }
+    ],
+    "video_url": null
+  }
+}

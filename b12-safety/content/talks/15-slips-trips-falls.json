@@ -1,0 +1,96 @@
+{
+  "number": 15,
+  "slug": "slips-trips-falls",
+  "category": "Falls",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 1513",
+    "T8 CCR 3203",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "T8 CCR 3273 (GISO 'Working Area') was NOT listed: it covers permanent floors, walkways and yards. Reviewer to decide if it should be cited for tenant-improvement work inside finished or occupied buildings.",
+    "Script mentions dark areas but gives no lighting level on purpose. Confirm whether the company wants to reference a specific Cal/OSHA illumination rule."
+  ],
+  "quiz_key": [
+    1,
+    0,
+    2
+  ],
+  "en": {
+    "title": "Slips, Trips & Falls (Same Level)",
+    "script": "Today we're talking about slips, trips, and falls on the same level. No ladder. No lift. Just walking on the floor.\n\nThese are some of the most common ways people get hurt on our jobs. A fall from where you stand can still break a wrist or crack your head.\n\nThink about a normal day. We have scraps of board, cut ends of track, screws, and mud buckets all over the floor. Cords run from every plug. Someone drops a stud end in the hall. You walk by with a sheet, you can't see your feet, and down you go.\n\nHere's another one. The tapers are mixing mud and some spills. Or there's spray on the plastic. That floor is now like ice. Same with sanding dust on smooth concrete. Dust and plastic are slick.\n\nIn an occupied building, it's not just us. A tenant or a nurse might walk past our work. Our mess can hurt them too.\n\nSo here's what we do.\n\nClean as you go. Don't wait for the end of the day. Scraps go in the trash or the bin right away.\n\nKeep halls and stairs clear. No board, tools, or buckets in the path.\n\nRun cords along the wall or up high, not across a hall.\n\nWipe up spilled mud or water right now. If you can't, put up a cone or tape and tell someone.\n\nCarry loads you can see over. If you can't see your feet, get help or use a cart.\n\nWear boots with good tread. Walk, don't run. Watch where you're going, not your phone.\n\nIf a spot is too dark to see the floor, tell your foreman. We'll get more light in there.\n\nA clean site is a safe site.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Clean as you go. Scraps go in the trash right away.",
+      "Keep halls, stairs, and walkways clear of board, tools, and buckets.",
+      "Run cords along walls or overhead, not across walkways.",
+      "Clean up spilled mud or water now, or cone it off.",
+      "Carry only what you can see over. Use a cart or get help."
+    ],
+    "quiz": [
+      {
+        "question": "What should you do with scraps and cut-offs?",
+        "options": [
+          "Leave them until the end of the day",
+          "Put them in the trash right away",
+          "Kick them to the side"
+        ]
+      },
+      {
+        "question": "Mud spilled on the floor. What do you do?",
+        "options": [
+          "Clean it up now, or cone it off and tell someone",
+          "Walk around it",
+          "Let it dry first"
+        ]
+      },
+      {
+        "question": "You're carrying a sheet and can't see your feet. What should you do?",
+        "options": [
+          "Walk faster",
+          "Look over your shoulder",
+          "Get help or use a cart"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Resbalones, tropezones y caídas al mismo nivel",
+    "script": "Hoy vamos a hablar de resbalones, tropezones y caídas al mismo nivel. Sin escalera. Sin plataforma. Nomás caminando por el piso.\n\nEsta es una de las formas más comunes de lastimarse en nuestras obras. Una caída desde donde estás parado te puede quebrar la muñeca o lastimar la cabeza.\n\nPiensen en un día normal. Hay pedazos de tablaroca, recortes de canal, tornillos y cubetas de mezcla por todo el piso. Hay extensiones conectadas en cada contacto. Alguien deja un pedazo de poste en el pasillo. Tú pasas cargando una hoja, no te ves los pies, y al suelo.\n\nOtro caso. Los taperos están batiendo la mezcla y se derrama un poco. O queda rocío de textura sobre el plástico. Ese piso queda como hielo. Lo mismo con el polvo de lijar sobre concreto liso. El polvo y el plástico resbalan mucho.\n\nEn un edificio ocupado no estamos solos. Un inquilino o una enfermera puede pasar junto a nuestra área. Nuestro tiradero también los puede lastimar a ellos.\n\nEntonces, esto es lo que hacemos.\n\nLimpia conforme vas trabajando. No esperes al final del día. Los recortes van directo al bote o al contenedor.\n\nMantén los pasillos y las escaleras despejados. Nada de hojas, herramientas o cubetas en el camino.\n\nPasa las extensiones pegadas a la pared o por arriba, no atravesadas en el pasillo.\n\nLimpia la mezcla o el agua derramada luego luego. Si no puedes, pon un cono o cinta y avísale a alguien.\n\nCarga solo lo que te deje ver por encima. Si no te ves los pies, pide ayuda o usa un carrito.\n\nUsa botas con buena suela. Camina, no corras. Fíjate por dónde vas, no en el celular.\n\nSi un área está tan oscura que no ves el piso, avísale a tu mayordomo. Vamos a poner más luz.\n\nUna obra limpia es una obra segura.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Limpia conforme trabajas. Los recortes van al bote luego luego.",
+      "Mantén pasillos y escaleras libres de hojas, herramientas y cubetas.",
+      "Pasa las extensiones por la pared o por arriba, no por el pasillo.",
+      "Limpia la mezcla o el agua derramada ya, o pon un cono.",
+      "Carga solo lo que te deje ver. Usa un carrito o pide ayuda."
+    ],
+    "quiz": [
+      {
+        "question": "¿Qué haces con los recortes y pedazos?",
+        "options": [
+          "Los dejas hasta el final del día",
+          "Los echas al bote luego luego",
+          "Los avientas a un lado con el pie"
+        ]
+      },
+      {
+        "question": "Se derramó mezcla en el piso. ¿Qué haces?",
+        "options": [
+          "La limpias ya, o pones un cono y avisas",
+          "Le das la vuelta",
+          "Esperas a que se seque"
+        ]
+      },
+      {
+        "question": "Vas cargando una hoja y no te ves los pies. ¿Qué debes hacer?",
+        "options": [
+          "Caminar más rápido",
+          "Voltear por encima del hombro",
+          "Pedir ayuda o usar un carrito"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

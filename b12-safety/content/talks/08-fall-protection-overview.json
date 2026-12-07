@@ -1,0 +1,46 @@
+{
+  "number": 8,
+  "slug": "fall-protection-overview",
+  "category": "Falls",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1669", "T8 CCR 1670"],
+  "review_notes": [
+    "7½ ft trigger and harness rules (inspect before each use, no tie-off to guardrails, rescue, remove after a fall) checked against T8 CCR 1670(a), (b)(12), (b)(14), (b)(15), (b)(17), (h) on dir.ca.gov, Dec 2026. Many GCs require tie-off at 6 ft; confirm company/GC policy matches the script line \"Some GCs set a lower height.\"",
+    "Confirm the company has a written fall rescue plan the foreman can explain, since the script tells crews one exists."
+  ],
+  "quiz_key": [0, 1, 2],
+  "en": {
+    "title": "Fall Protection Overview",
+    "script": "Good morning, everyone. Today we're talking about fall protection.\n\nFalls are one of the top killers in construction. And you don't have to fall far to get hurt bad. A fall off a ladder or a baker can break your back or crack your head.\n\nIn California, the basic rule for building work is this. If you could fall more than seven and a half feet, you need protection. That can be a guardrail, a cover, or a harness. Some GCs set a lower height. On those jobs, we follow their rule.\n\nThink about where this comes up for us. Framing a soffit next to an open stairwell. Hanging board on the top floor by an open edge, or by a window with no glass yet. Working out of a boom lift. Those are all fall zones.\n\nHere's the order we use. First, guardrails and covers. They keep everyone safe, and you don't have to do a thing. Second, a harness, a lanyard, and a strong anchor. That's for when rails can't go up.\n\nIf you wear a harness, do this. Check it before each use. Look for cuts, burns, frayed straps, and bent hooks. Fit it snug. The back D-ring sits between your shoulder blades. Tie off to an anchor your foreman has okayed. Never tie off to a guardrail, a pipe, or a light. If a harness ever stops a fall, take it out of use. Don't wear it again.\n\nWe also need a rescue plan. A person hanging in a harness needs help fast. Know who to call and how we get them down.\n\nOne more thing. If you see an open edge with no rail, or a hole with no cover, stop. Don't walk past it. Tell your foreman right away.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "You need fall protection if you could fall more than 7½ feet.",
+      "Guardrails and covers come first. A harness is the backup.",
+      "Check your harness before each use. Pull damaged gear out of service.",
+      "Tie off only to anchors your foreman okays. Never to a guardrail.",
+      "See an open edge or open hole? Stop and tell your foreman."
+    ],
+    "quiz": [
+      { "question": "What should you do before you put on a harness?", "options": ["Check it for cuts, burns, and bent hooks", "Nothing, if it looks new", "Spray it with water"] },
+      { "question": "In California construction, you need fall protection when you could fall more than…", "options": ["3 feet", "7½ feet", "20 feet"] },
+      { "question": "What can you tie your lanyard off to?", "options": ["A guardrail", "A water pipe", "An anchor your foreman has okayed"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Protección contra caídas: lo básico",
+    "script": "Buenos días a todos. Hoy vamos a hablar de la protección contra caídas.\n\nLas caídas son de las primeras causas de muerte en la construcción. Y no tienes que caer de muy alto para lastimarte feo. Una caída de una escalera o de un andamio rodante te puede quebrar la espalda o abrir la cabeza.\n\nEn California, la regla básica en la construcción es esta: si te puedes caer más de siete pies y medio, necesitas protección. Puede ser un barandal, una tapa o un arnés. Algunos contratistas generales piden una altura más baja. En esas obras, seguimos su regla.\n\nPiensen dónde nos pasa esto. Armando un plafón junto al cubo de una escalera abierta. Colgando tablaroca en el último piso, cerca de una orilla abierta o de una ventana que todavía no tiene vidrio. Trabajando desde una plataforma de pluma. Todas esas son zonas de caída.\n\nEste es el orden que usamos. Primero, barandales y tapas. Protegen a todos y tú no tienes que hacer nada. Segundo, arnés, línea de vida y un anclaje fuerte. Eso es para cuando no se pueden poner barandales.\n\nSi usas arnés, haz esto. Revísalo antes de cada uso. Busca cortadas, quemaduras, correas deshilachadas y ganchos doblados. Ajústalo bien. El anillo D de la espalda va entre los omóplatos. Amárrate solo a un anclaje que aprobó tu mayordomo. Nunca te amarres a un barandal, a un tubo o a una lámpara. Si un arnés ya detuvo una caída, sácalo de servicio. No lo vuelvas a usar.\n\nTambién necesitamos un plan de rescate. Alguien colgado de un arnés necesita ayuda rápido. Sepan a quién llamar y cómo lo vamos a bajar.\n\nY algo más. Si ves una orilla abierta sin barandal o un hoyo sin tapa, párate. No pases de largo. Avísale a tu mayordomo luego luego.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Necesitas protección si te puedes caer más de 7½ pies.",
+      "Primero barandales y tapas. El arnés es el respaldo.",
+      "Revisa tu arnés antes de cada uso. Saca de servicio el equipo dañado.",
+      "Amárrate solo a anclajes que aprueba tu mayordomo. Nunca a un barandal.",
+      "¿Ves una orilla o un hoyo abierto? Párate y avísale a tu mayordomo."
+    ],
+    "quiz": [
+      { "question": "¿Qué debes hacer antes de ponerte el arnés?", "options": ["Revisarlo por cortadas, quemaduras y ganchos doblados", "Nada, si se ve nuevo", "Mojarlo con agua"] },
+      { "question": "En la construcción en California, necesitas protección cuando te puedes caer más de…", "options": ["3 pies", "7½ pies", "20 pies"] },
+      { "question": "¿A qué puedes amarrar tu línea de vida?", "options": ["A un barandal", "A un tubo de agua", "A un anclaje que aprobó tu mayordomo"] }
+    ],
+    "video_url": null
+  }
+}

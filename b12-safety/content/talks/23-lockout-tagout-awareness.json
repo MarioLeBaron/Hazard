@@ -1,0 +1,47 @@
+{
+  "number": 23,
+  "slug": "lockout-tagout-awareness",
+  "category": "Electrical",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3314", "REVIEW"],
+  "review_notes": [
+    "T8 CCR 3314 is a General Industry Safety Order. Confirm how it applies on construction sites and whether a Low-Voltage Electrical Safety Order on de-energizing/lockout of circuits should also be cited for breaker lockouts.",
+    "Script says only the person who applied a lock removes it, and that a special process exists if that person is gone. Confirm the exact 3314 removal provision and the GC/electrical sub's procedure on our jobs.",
+    "Script says our crews do little lockout themselves. Confirm this is true, and whether any of our own equipment (e.g., saw blade changes, mixers) needs a company energy-control procedure beyond unplugging."
+  ],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Lockout/Tagout Awareness",
+    "script": "Today we're talking about lockout/tagout. For us, it comes down to one rule. Never remove someone else's lock or tag.\n\nLockout means a worker shuts off a machine or a circuit and puts a lock on it. Tagout means a tag that says danger, do not operate. It's how a person keeps the power off while their hands are inside something. That lock is protecting their life.\n\nWe don't do a lot of lockout ourselves. But we work next to trades who do. Electricians, HVAC techs, the elevator crew. Here's how it shows up for us.\n\nSay you're on a tenant job. You need power for your screw gun. The breaker at the panel has a lock and a tag on it. Don't cut the lock. Don't flip a different breaker to get around it. An electrician may be working on that circuit right now, up in the ceiling where you can't see them.\n\nAnother one. You're on a scissor lift, setting track near a fan unit in the ceiling. The unit is locked out while a tech fixes it. Don't touch the switch. Don't try to start it to see if it works.\n\nSo here's what to do. If you see a lock or a tag, leave it alone. Don't remove it, cut it, or work around it. Don't try to start anything that's locked or tagged. If it's in your way, tell your foreman. Your foreman will find the person who put it there.\n\nOnly the person who put on the lock takes it off. If that person has gone home, there's a set process for that, and it's not our call.\n\nAnd if your work ever means you need to lock out equipment, you have to be trained first. Ask before you start.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Never remove, cut, or work around someone else's lock or tag.",
+      "Never try to start equipment that is locked or tagged out.",
+      "If a lock is in your way, tell your foreman.",
+      "Only the person who put on the lock takes it off.",
+      "Get trained before you ever lock out equipment yourself."
+    ],
+    "quiz": [
+      { "question": "The breaker you need has a lock and tag on it. What do you do?", "options": ["Cut the lock if you're in a hurry", "Leave it and tell your foreman", "Use a different breaker to get power"] },
+      { "question": "Who can take off a lock?", "options": ["Only the person who put it on", "Anyone on the crew", "Whoever needs the power"] },
+      { "question": "A fan unit is tagged 'Do Not Operate.' Can you test it?", "options": ["Yes, just for a second", "Yes, if the tech is on break", "No, never start tagged equipment"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Bloqueo y etiquetado (Lockout/Tagout): lo básico",
+    "script": "Hoy vamos a hablar del bloqueo y etiquetado, lo que en inglés llaman lockout/tagout. Para nosotros se resume en una regla. Nunca quites el candado ni la etiqueta de otra persona.\n\nBloqueo quiere decir que un trabajador apaga una máquina o un circuito y le pone un candado. Etiquetado quiere decir una tarjeta que dice peligro, no operar. Así una persona se asegura de que la corriente siga apagada mientras tiene las manos adentro de algo. Ese candado le está cuidando la vida.\n\nNosotros casi no hacemos bloqueos. Pero trabajamos junto a oficios que sí. Electricistas, técnicos del aire acondicionado, los de los elevadores. Así es como nos toca a nosotros.\n\nImagínate que estás en una remodelación de oficinas. Necesitas corriente para tu pistola de tornillos. El breaker en el panel tiene un candado y una etiqueta. No cortes el candado. No subas otro breaker para darle la vuelta. Puede que un electricista esté trabajando en ese circuito ahorita mismo, arriba en el techo donde no lo ves.\n\nOtro ejemplo. Estás en una plataforma de tijera poniendo canal cerca de un ventilador en el techo. El equipo está bloqueado porque un técnico lo está arreglando. No toques el interruptor. No lo prendas para ver si ya funciona.\n\nEntonces, esto es lo que hay que hacer. Si ves un candado o una etiqueta, déjalo en paz. No lo quites, no lo cortes y no le busques la vuelta. No trates de prender nada que esté bloqueado o etiquetado. Si te estorba, avísale a tu mayordomo. El mayordomo va a buscar a la persona que lo puso.\n\nSolo la persona que puso el candado lo puede quitar. Si esa persona ya se fue a su casa, hay un proceso especial para eso, y no nos toca decidirlo.\n\nY si algún día tu trabajo requiere bloquear un equipo, primero tienes que recibir capacitación. Pregunta antes de empezar.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Nunca quites, cortes ni le des la vuelta al candado o etiqueta de otro.",
+      "Nunca trates de prender un equipo bloqueado o etiquetado.",
+      "Si un candado te estorba, avísale a tu mayordomo.",
+      "Solo la persona que puso el candado lo puede quitar.",
+      "Recibe capacitación antes de bloquear un equipo tú mismo."
+    ],
+    "quiz": [
+      { "question": "El breaker que necesitas tiene candado y etiqueta. ¿Qué haces?", "options": ["Cortas el candado si tienes prisa", "Lo dejas y le avisas a tu mayordomo", "Usas otro breaker para tener corriente"] },
+      { "question": "¿Quién puede quitar un candado?", "options": ["Solo la persona que lo puso", "Cualquiera de la cuadrilla", "El que necesite la corriente"] },
+      { "question": "Un ventilador tiene una etiqueta de 'No operar'. ¿Lo puedes probar?", "options": ["Sí, nomás un segundo", "Sí, si el técnico está en su descanso", "No, nunca prendas un equipo etiquetado"] }
+    ],
+    "video_url": null
+  }
+}

@@ -1,6 +1,6 @@
 # B12 Safety — Plan + Data Model (v0.1, for approval)
 
-> Status: **DRAFT — waiting for approval. No app code written yet.**
+> Status: **APPROVED v0.2 (2026-12-07)** — D4 changed (no crew quiz), D6 changed (per-week video download + safety manager sends weekly). Phase 1 in progress.
 > Purpose: phone-first toolbox-talk sign-off app that **supplements** foreman-led meetings under Cal/OSHA T8 CCR 1509(e). It does not replace them.
 
 ---
@@ -12,10 +12,10 @@
 | D1 | Where the code lives | New folder `b12-safety/` in this repo (Vercel "Root Directory" = `b12-safety`) | Repo already holds an unrelated breathing script. Clean split, nothing deleted. A separate repo is also fine. |
 | D2 | Phone + 4-digit PIN login | Custom login route: PIN checked server-side (bcrypt hash) → Supabase session minted server-side. **Lockout: 5 bad tries = 15 min lock.** No SMS. | Supabase has no native PIN login; SMS OTP costs money + needs Twilio. A 4-digit PIN (10,000 combos) is only safe with lockout. |
 | D3 | What counts for 1509(e) "days since last talk" | **Only foreman-led Crew Sign Mode meetings.** Individual phone sign-offs = training record, but do NOT reset the crew's 10-day clock. | 1509(e) requires *supervisory* employees to conduct the meeting. Self-study on a phone isn't that. |
-| D4 | Quiz in Crew Sign Mode | **Required per person, but short:** each worker answers 3 taps on the tablet before signing (~30–45 sec/person). Toggle in admin settings to make it optional. | Your spec says 3/3 gates signing. In a 12-person crew that adds ~8 min. Toggle lets you decide per reality. |
+| D4 | Quiz in Crew Sign Mode | ✅ **APPROVED: OFF.** No quiz in Crew Sign Mode. Quiz (3/3) only in individual phone flow. | Keeps meetings fast. Foreman leads discussion instead. |
 | D5 | Identity check in Crew Sign Mode | Worker taps their name → signs. **Optional PIN** (admin toggle, needs signal). Record stores `identity_method`. | Offline PIN check would require caching PIN hashes on the tablet — 4-digit hashes crack in seconds. Paper sign-in sheets have no ID check either. |
-| D6 | Video hosting | MP4 (720p, ~15 MB / 2 min) in Supabase Storage. **Only the current week's video is cached offline**, and only on Wi-Fi. Script/key points/quiz for all assigned talks always cached. | YouTube can't be cached offline. 52 videos x2 langs = ~1.5 GB — too much for a phone. |
-| D7 | Weekly assignment | Company-wide talk each week (auto rotation 1→52), admin can override **per crew** with a reason. | Simple default; override handles "we're on stilts this week". |
+| D6 | Video hosting + weekly send | ✅ **APPROVED w/ change:** one separate MP4 per talk per language (720p, ~15 MB) in Supabase Storage. Device only ever holds **that week's** video. Auto-download on Wi-Fi + **"Download this week's video" button that works on cell data** (shows size first). Old week's video auto-removed. **Safety Manager presses "Send this week's talk"** — employees only see a talk after it's sent. | Small downloads, works without Wi-Fi, safety manager controls the weekly release. |
+| D7 | Weekly assignment | ✅ Company-wide talk each week (auto rotation 1→52 **proposes**), safety manager can override **per crew** with a reason, then **sends**. | Simple default; override handles "we're on stilts this week". |
 | D8 | Video scripts language | EN + ES (both) | Crews are bilingual; Canva needs both. |
 | D9 | Demos | Phase demos run against a real Supabase project + Vercel preview. **I need you to create the free Supabase + Vercel accounts** (README walks you through it) and give me the project URL + keys via the secure credential form. Until then: local demo + screenshots. | No way to show a real working demo without a database. |
 | D10 | Timezone | All "working day" math in `America/Los_Angeles`. | Avoids UTC midnight bugs (a Friday 5 pm talk showing as Saturday). |
@@ -79,7 +79,6 @@ Single company (no multi-tenant). All IDs = UUID. Timestamps = `timestamptz`.
 | timezone | text | default `America/Los_Angeles` |
 | logo_path | text | storage path |
 | rotation_start_week | date | Monday that maps to talk #1 |
-| crew_quiz_required | bool | D4 toggle, default true |
 | crew_pin_required | bool | D5 toggle, default false |
 | overdue_amber_days / overdue_red_days | int | default 8 / 10 (red = **>10**) |
 | drive_folder_id | text | Google Drive target folder |
@@ -152,7 +151,7 @@ Single company (no multi-tenant). All IDs = UUID. Timestamps = `timestamptz`.
 | published_at | timestamptz | |
 | created_by | uuid | |
 
-`TalkContent` = `{ title, script (~280 words), key_points[5], quiz[3]{ question, options[4] }, video_url }`
+`TalkContent` = `{ title, script (~280 words), key_points[5], quiz[3]{ question, options[3] }, video_url }` — 3 options per question = bigger buttons, easier with gloves.
 
 **talk_assignments** (rotation + overrides, append-only)
 | column | type | notes |
@@ -166,6 +165,16 @@ Single company (no multi-tenant). All IDs = UUID. Timestamps = `timestamptz`.
 | created_by | uuid null | null = cron |
 | created_at | timestamptz | |
 | | | Effective talk = latest override for crew, else latest company-wide row |
+
+**weekly_releases** (Safety Manager "Send this week's talk"; append-only)
+| column | type | notes |
+|---|---|---|
+| id | uuid PK | |
+| week_start | date unique | Monday |
+| sent_by | uuid FK profiles | admin/safety manager |
+| sent_at | timestamptz | |
+| note_en / note_es | text null | optional message to crews |
+| | | Employees see a week's talk only if a release row exists for that week (enforced in RLS on talk_assignments) |
 
 **meetings** (foreman-led toolbox meeting — this is what resets the 1509(e) clock; append-only)
 | column | type | notes |
@@ -240,7 +249,7 @@ Correction = new row with `corrects_signature_id` + `correction_note` (trigger r
 ### 4.4 Quiz gating — enforced client AND server
 
 - Client: Sign button disabled until 3/3; wrong answers show the right one, retry allowed.
-- Server: `BEFORE INSERT` trigger recalculates `quiz_score` from `talk_versions.quiz_key`. Rejects if score < 3 for `individual`, or for `crew` when `crew_quiz_required = true`. Guests in crew mode follow the same rule.
+- Server: `BEFORE INSERT` trigger recalculates `quiz_score` from `talk_versions.quiz_key`. Rejects `individual` signatures with score < 3. `crew` signatures carry no quiz (D4) — `quiz_answers`/`quiz_score` must be null.
 
 ### 4.5 RLS matrix
 
@@ -248,7 +257,8 @@ Correction = new row with `corrects_signature_id` + `correction_note` (trigger r
 |---|---|---|---|
 | profiles | own row (read); update own `preferred_language` only | read members of crews they lead | all |
 | auth_pins | none | none | none (server route only) |
-| crews / jobsites | read own crew + its jobsite | read crews they lead + active jobsites | all |
+| crews | read own crew | read crews they lead | all |
+| jobsites | read active (names/addresses only) | read active | all |
 | talks / talk_versions | read active | read active | all + insert versions |
 | talk_assignments | read | read | read + insert |
 | meetings | read meetings they signed in | insert (own `foreman_id`), read own crews' | all |
@@ -279,11 +289,12 @@ Examples (tested): talk Fri → next Mon = 1; talk Mon → Mon two weeks later =
 | Role | Screen | Flow |
 |---|---|---|
 | All | Login | Phone keypad → 4-digit PIN keypad → home. Language toggle on login page. |
-| Employee | Home | "This week's talk" card + history list (✔ signed / ● due) |
+| Employee | Home | "This week's talk" card (only after Safety Manager sends it) + "Download video" button w/ size + history list (✔ signed / ● due) |
 | Employee | Talk | Video **or** Read script → Key points (5) → Quiz (3/3, retry) → Signature pad → Confirmation (green screen + time + "saved offline / uploaded") |
-| Foreman | Crew Sign Mode | Pick talk (defaults to this week) + jobsite → present to crew (video/script/key points, big text) → "What's one hazard today?" note → roster: tap name → (quiz) → sign → next. "+ Add person not listed" (name only, flagged). → Finish → meeting summary. Works fully offline. |
+| Foreman | Crew Sign Mode | Pick talk (defaults to this week) + jobsite → present to crew (video/script/key points, big text) → "What's one hazard today?" note → roster: tap name → sign → next (no quiz, D4). "+ Add person not listed" (name only, flagged). → Finish → meeting summary. Works fully offline. |
 | Admin | Dashboard | Crew cards: days since last meeting (color), % signed this week; overdue employees list; quiz pass rate (first-try %); guest-signature count |
-| Admin | Manage | Employees (add, reset PIN, deactivate), crews, jobsites, holidays, talk override for week |
+| Admin | Weekly Send | Mon cron proposes next talk → Safety Manager reviews/overrides per crew → **"Send this week's talk"** → copy-ready WhatsApp message (EN/ES) with app link |
+| Admin | Manage | Employees (add, reset PIN, deactivate), crews, jobsites, holidays |
 | Admin | Reports | Per-meeting PDF sign-in sheet, weekly CSV + PDF, "Send to Google Drive" |
 | All | Hazard report (stub) | Photo + note + location → admin inbox |
 
@@ -326,11 +337,11 @@ Volume heads-up: ~52 × 2 langs × (script + points + quiz + video script) ≈ 7
 |---|---|
 | Jobsites | "Fresno Medical Office – TI" · "Clovis Elementary – Modernization" |
 | Crews | Crew A (Framing) → Jobsite 1 · Crew B (Board & Tape) → Jobsite 2 |
-| Foreman | 1 (leads both crews) — phone `+15550000101`, PIN `1111` |
-| Admin | 1 — phone `+15550000100`, PIN `0000` |
+| Foreman | 1 (leads both crews) — phone `(559) 555-0101`, PIN `1111` |
+| Admin | 1 — phone `(559) 555-0100`, PIN `0000` |
 | Employees | 6 (3 per crew, mix EN/ES preference), PINs `2001`–`2006` |
-| History | ~3 weeks of meetings/signatures so the dashboard shows green, amber AND red |
-| Holidays | 2026–2027 US federal + CA (César Chávez Day flagged REVIEW — not a paid holiday for all employers) |
+| History | ~3 weeks of meetings/signatures: Crew A green, Crew B red (2 crews can't show all 3 colours at once; amber is covered by unit tests) |
+| Holidays | Common construction set Dec 2026–Dec 2027 (New Year, Memorial, July 4 obs., Labor, Thanksgiving + Fri, Christmas). **Replace with your real list.** |
 
 All seed phones use the reserved `555-0100` range. Seed script refuses to run on production unless `--force`.
 

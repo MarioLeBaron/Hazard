@@ -1,0 +1,45 @@
+{
+  "number": 9,
+  "slug": "ladder-selection-setup",
+  "category": "Access",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1675", "T8 CCR 3276"],
+  "review_notes": [
+    "4-to-1 angle, 3 ft extension above the landing, duty-rating label, fly section on top with rung locks, non-conductive ladders near live electrical, and doorway barricade rules checked against T8 CCR 3276(d) and (e) on dir.ca.gov, Dec 2026. Confirm whether company policy requires fiberglass ladders only."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Ladder Selection & Setup",
+    "script": "Good morning, everyone. Today we're talking about picking the right ladder and setting it up right.\n\nMost ladder falls start before anyone climbs. Wrong ladder. Bad footing. Bad angle.\n\nStart with the right ladder for the job. Too short, and you end up on the top cap. Too tall, and it's hard to set up in a tight room. Read the sticker on the side. It shows the duty rating. That rating has to hold you, plus your tools, plus what you carry. And if there is any chance of live wires, use a fiberglass ladder, not metal.\n\nNext, look it over. Check for cracked rails, bent or loose rungs, worn feet, and spreaders that won't lock. If it's bad, tag it \"Do Not Use\" and tell your foreman. Don't fix it with tape or wire.\n\nNow set it up. Put the feet on firm, flat ground. No buckets, boxes, or stacks of board under the feet. For a stepladder, open it all the way and lock the spreaders. Never lean a folded stepladder on a wall.\n\nFor an extension ladder, use the four-to-one rule. For every four feet up, the base goes one foot out. If you are climbing onto a deck or a mezzanine, the ladder must stick up three feet past the edge. Make sure the top section is in front and the rung locks are set. Tie it off or have it held.\n\nWatch where you put it. Say we're doing a tenant improvement in an open office. A stepladder in a doorway can get hit by a door or a cart. Set up a barricade, or have someone guard the door. Keep the top and bottom clear of scrap and cords.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Pick a ladder tall enough so you never stand on the top cap.",
+      "Check the duty rating. It must hold you, your tools, and materials.",
+      "Use fiberglass ladders near live electrical. Never metal.",
+      "Inspect before use. Tag bad ladders \"Do Not Use\" and tell your foreman.",
+      "Extension ladders: four up, one out, and three feet past the landing."
+    ],
+    "quiz": [
+      { "question": "What should the ladder's duty rating hold?", "options": ["Just your body weight", "Only your tools", "You, your tools, and your materials"] },
+      { "question": "You find a ladder with a cracked rail. What do you do?", "options": ["Tag it \"Do Not Use\" and tell your foreman", "Wrap it with tape and use it", "Use it one last time, carefully"] },
+      { "question": "How do you set the angle of an extension ladder?", "options": ["As steep as you can", "One foot out for every four feet up", "Two feet out for every foot up"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Cómo escoger y poner la escalera",
+    "script": "Buenos días a todos. Hoy vamos a hablar de cómo escoger la escalera correcta y cómo ponerla bien.\n\nLa mayoría de las caídas de escalera empiezan antes de que alguien se suba. La escalera equivocada. Mal apoyo. Mal ángulo.\n\nEmpieza con la escalera correcta para el trabajo. Si es muy corta, terminas parado en la tapa de arriba. Si es muy alta, cuesta ponerla en un cuarto chico. Lee la etiqueta del lado. Ahí dice la capacidad de carga. Esa capacidad tiene que aguantarte a ti, más tu herramienta, más lo que cargas. Y si hay cualquier riesgo de cables con corriente, usa una escalera de fibra de vidrio, no de metal.\n\nDespués, revísala. Busca rieles rajados, peldaños doblados o flojos, patas gastadas y separadores que no traban. Si está mala, ponle una etiqueta de \"No usar\" y avísale a tu mayordomo. No la compongas con cinta ni con alambre.\n\nAhora, a ponerla. Las patas van en piso firme y parejo. Nada de cubetas, cajas ni pilas de tablaroca abajo de las patas. La escalera de tijera se abre completa y con los separadores trabados. Nunca recargues una escalera de tijera cerrada contra la pared.\n\nPara la escalera de extensión, usa la regla de cuatro a uno. Por cada cuatro pies de alto, la base va un pie hacia afuera. Si te vas a subir a una losa o a un mezanine, la escalera tiene que pasar tres pies arriba de la orilla. Revisa que la sección de arriba quede por delante y que los seguros estén puestos. Amárrala o que alguien la detenga.\n\nFíjate dónde la pones. Digamos que estamos en una remodelación de oficinas. Una escalera en una puerta la puede golpear la puerta o un carrito. Pon una barricada o que alguien cuide la puerta. Mantén limpio arriba y abajo, sin pedacería ni extensiones.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Escoge una escalera alta para que nunca te pares en la tapa.",
+      "Revisa la capacidad. Debe aguantarte a ti, tu herramienta y material.",
+      "Cerca de electricidad con corriente, usa fibra de vidrio. Nunca metal.",
+      "Revísala antes de usarla. Etiqueta las malas con \"No usar\" y avisa.",
+      "Escalera de extensión: cuatro arriba, uno afuera, tres pies sobre la orilla."
+    ],
+    "quiz": [
+      { "question": "¿Qué tiene que aguantar la capacidad de carga de la escalera?", "options": ["Solo tu peso", "Solo tu herramienta", "A ti, tu herramienta y tu material"] },
+      { "question": "Encuentras una escalera con un riel rajado. ¿Qué haces?", "options": ["Le pones \"No usar\" y le avisas a tu mayordomo", "La amarras con cinta y la usas", "La usas una última vez con cuidado"] },
+      { "question": "¿Cómo pones el ángulo de una escalera de extensión?", "options": ["Lo más parada que se pueda", "Un pie afuera por cada cuatro de alto", "Dos pies afuera por cada pie de alto"] }
+    ],
+    "video_url": null
+  }
+}

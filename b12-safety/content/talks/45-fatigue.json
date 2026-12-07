@@ -1,0 +1,47 @@
+{
+  "number": 45,
+  "slug": "fatigue",
+  "category": "Wellness",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "REVIEW"],
+  "review_notes": [
+    "No specific Cal/OSHA fatigue standard identified; refs are general IIPP (3203/1509). Safety person to confirm.",
+    "Script says being awake too long can affect you a lot like being drunk. This is a general research finding stated without numbers; confirm the safety manager is comfortable with it.",
+    "Confirm company policy on shift length, overtime, and how workers can report fatigue or be moved to other work without penalty."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Fatigue",
+    "script": "Today we're talking about fatigue. Being tired is a hazard, just like a missing guardrail.\n\nOur days start early. Some of us drive an hour or more to the job, work a long day, then drive home. Add overtime, a second job, or a new baby at home, and you're running on empty.\n\nWhen you're tired, your brain slows down. You react late. You miss things. You make choices you normally wouldn't. Being awake too long can hit you a lot like being drunk.\n\nHere's how it shows up on our jobs. Late in a long day, a framer gets lazy with the chop saw and reaches in before the blade stops. Or a taper on stilts, worn out at the end of overtime, catches a foot on a cord and goes down. And the big one: the drive home after a long week, eyes closing at a red light.\n\nSo here's what to do. Sleep is part of the job. Try to get a full night, every night. Put the phone away before bed. Eat real food and drink water during the day. Use your breaks to actually rest.\n\nWatch for warning signs. Yawning a lot. Heavy eyes. Missing steps. Reading the same line on the plans over and over. If that's you, tell your foreman. We can move you to safer work for a while, or swap who does the high work.\n\nOn the road, if you start to nod off, pull over somewhere safe and rest. Loud music and an open window don't fix it. Carpool and trade off driving when you can.\n\nAnd foremen, if you see someone dragging, check on them. Being tired isn't weak. Acting like you're fine when you're not is the real risk.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Being tired is a hazard. It slows your reactions and judgment.",
+      "Treat sleep as part of the job. Aim for a full night.",
+      "Watch for signs: yawning, heavy eyes, missing steps.",
+      "Tell your foreman when you're worn out. We can switch your task.",
+      "Nodding off while driving? Pull over somewhere safe and rest."
+    ],
+    "quiz": [
+      { "question": "You keep nodding off while driving home. What should you do?", "options": ["Turn the radio up loud", "Open the window and keep going", "Pull over somewhere safe and rest"] },
+      { "question": "Which is a warning sign of fatigue?", "options": ["Heavy eyes and missing steps", "Feeling hungry at lunch", "Sweating in the sun"] },
+      { "question": "You're worn out late in a shift on stilts. What should you do?", "options": ["Push through to finish", "Tell your foreman and switch to safer work", "Work faster to get done"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "El cansancio",
+    "script": "Hoy vamos a hablar del cansancio. Andar cansado es un peligro, igual que un barandal que falta.\n\nNuestros días empiezan temprano. Algunos manejamos una hora o más para llegar a la obra, trabajamos un día largo y luego manejamos de regreso. Súmale horas extra, un segundo trabajo o un bebé recién nacido en la casa, y andas con el tanque vacío.\n\nCuando estás cansado, tu cerebro va más lento. Reaccionas tarde. No ves las cosas. Tomas decisiones que normalmente no tomarías. Pasar demasiadas horas sin dormir te puede pegar casi como si anduvieras borracho.\n\nAsí se ve en nuestras obras. Al final de un día largo, un framero se descuida con la sierra de corte y mete la mano antes de que pare el disco. O un tapero en zancos, ya rendido después de las horas extra, se atora el pie en una extensión y se cae. Y lo más peligroso: el camino a casa después de una semana pesada, con los ojos cerrándose en el semáforo.\n\nEntonces, esto es lo que hay que hacer. Dormir es parte del trabajo. Trata de dormir la noche completa, todas las noches. Deja el celular antes de acostarte. Come bien y toma agua durante el día. Usa tus descansos para descansar de verdad.\n\nFíjate en las señales. Bostezas mucho. Se te cierran los ojos. Te saltas pasos. Lees la misma línea del plano una y otra vez. Si eres tú, avísale a tu mayordomo. Te podemos pasar a un trabajo más seguro un rato, o cambiar quién hace el trabajo en alto.\n\nEn la carretera, si empiezas a cabecear, oríllate en un lugar seguro y descansa. La música fuerte y la ventana abierta no lo arreglan. Compartan el viaje y túrnense para manejar cuando se pueda.\n\nY mayordomos, si ven a alguien arrastrando los pies, pregúntenle cómo está. Estar cansado no es ser débil. Hacerte el fuerte cuando no puedes es el verdadero riesgo.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "El cansancio es un peligro. Te hace reaccionar lento y decidir mal.",
+      "Dormir es parte del trabajo. Trata de dormir la noche completa.",
+      "Fíjate en las señales: bostezos, ojos pesados, saltarte pasos.",
+      "Avísale a tu mayordomo si andas rendido. Te podemos cambiar de tarea.",
+      "¿Cabeceas manejando? Oríllate en un lugar seguro y descansa."
+    ],
+    "quiz": [
+      { "question": "Vas cabeceando mientras manejas a casa. ¿Qué haces?", "options": ["Le subes al radio", "Abres la ventana y sigues", "Te orillas en un lugar seguro y descansas"] },
+      { "question": "¿Cuál es una señal de cansancio?", "options": ["Ojos pesados y saltarte pasos", "Tener hambre a la hora del lonche", "Sudar en el sol"] },
+      { "question": "Andas rendido al final del turno en zancos. ¿Qué haces?", "options": ["Le sigues hasta terminar", "Le avisas a tu mayordomo y te cambias a un trabajo más seguro", "Trabajas más rápido para acabar"] }
+    ],
+    "video_url": null
+  }
+}

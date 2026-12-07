@@ -1,0 +1,43 @@
+{
+  "number": 5,
+  "slug": "hearing-protection",
+  "category": "PPE",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1521", "T8 CCR 5095", "T8 CCR 5096"],
+  "review_notes": [],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Hearing Protection",
+    "script": "Today we're talking about protecting your hearing.\n\nLoud noise hurts your ears a little bit at a time. It doesn't hurt like a cut. You don't see it. But day after day, it adds up. And once your hearing is gone, it does not come back. No doctor can fix it.\n\nThink about the noise on our jobs. The chop saw cutting metal studs. The hammer drill going into concrete. The powder-actuated tool going off. Demo on a tenant improvement job. A whole crew running screw guns in a small room. It's a lot.\n\nHere's a simple test. If you have to shout to talk to someone standing close to you, it's too loud. Put your hearing protection in.\n\nHere's a warning sign. If your ears ring after work, or the TV sounds quiet at home, that's damage. It's your ears telling you something.\n\nSo here's what to do.\n\nWear ear plugs or ear muffs when it's loud. Not after the noise starts. Before.\n\nPut foam plugs in the right way. Roll the plug thin. Reach over your head and pull your ear up and back. Slide the plug in. Hold it a few seconds while it grows. If it's sticking way out, it's not in right.\n\nKeep plugs on you. Keep a few in your pocket or your hard hat.\n\nIf you're the one running the loud tool, think about the people around you. Give them a heads up so they can protect their ears too.\n\nAnd if your ears ring or feel full after work, tell your foreman. We'll look at the noise and what we can change.\n\nIn California, the company has to give you hearing protection when the noise is too high. So use it. It's free, and your hearing isn't.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Noise damage adds up over time. Lost hearing never comes back.",
+      "If you have to shout to someone close by, it's too loud.",
+      "Put plugs in before the noise starts, not after.",
+      "Roll foam plugs thin, pull your ear up and back, slide in.",
+      "Ringing ears after work? Tell your foreman."
+    ],
+    "quiz": [
+      { "question": "How can you tell it's too loud?", "options": ["Your ears hurt right away", "You have to shout to someone close to you", "The tool is bigger than a screw gun"] },
+      { "question": "When should you put in ear plugs?", "options": ["Before the loud work starts", "After your ears start ringing", "Only at the end of the day"] },
+      { "question": "Can hearing lost from noise come back?", "options": ["Yes, after a weekend off", "Yes, with ear drops", "No, it is gone for good"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Protección de los oídos",
+    "script": "Hoy vamos a hablar de cómo cuidar los oídos.\n\nEl ruido fuerte te daña los oídos poquito a poquito. No duele como una cortada. No se ve. Pero día tras día se va sumando. Y cuando pierdes el oído, ya no regresa. Ningún doctor lo puede arreglar.\n\nPiensen en el ruido de nuestras obras. La sierra de corte cortando postes de metal. El rotomartillo en el concreto. La pistola de pólvora disparando. La demolición en una remodelación. Toda una cuadrilla con pistolas de tornillos en un cuarto chico. Es muchísimo ruido.\n\nUna prueba fácil. Si le tienes que gritar a alguien que está cerca de ti para que te oiga, hay demasiado ruido. Ponte tu protección.\n\nUna señal de alerta. Si te zumban los oídos después del trabajo, o en la casa le tienes que subir a la tele, eso ya es daño. Son tus oídos avisándote.\n\nEntonces, esto es lo que hay que hacer.\n\nUsa tapones u orejeras cuando haya mucho ruido. No después de que empiece. Antes.\n\nPonte bien los tapones de espuma. Enrolla el tapón bien delgadito. Pasa la mano por encima de la cabeza y jálate la oreja hacia arriba y hacia atrás. Mete el tapón. Detenlo unos segundos mientras se expande. Si se ve muy salido, no está bien puesto.\n\nTraite tapones siempre. Guarda unos en la bolsa o en el casco.\n\nSi tú eres el que usa la herramienta ruidosa, piensa en los que están cerca. Avísales para que también se protejan.\n\nY si te zumban los oídos o los sientes tapados después del trabajo, avísale a tu mayordomo. Vamos a revisar el ruido y qué podemos cambiar.\n\nEn California, la compañía te tiene que dar protección para los oídos cuando hay demasiado ruido. Así que úsala. Los tapones son gratis, tu oído no.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "El daño por ruido se va sumando. El oído perdido no regresa.",
+      "Si le tienes que gritar a alguien cerca, hay demasiado ruido.",
+      "Ponte los tapones antes de que empiece el ruido, no después.",
+      "Enrolla el tapón, jala la oreja hacia arriba y atrás, y mételo.",
+      "¿Te zumban los oídos después del trabajo? Avísale a tu mayordomo."
+    ],
+    "quiz": [
+      { "question": "¿Cómo sabes que hay demasiado ruido?", "options": ["Te duelen los oídos luego luego", "Le tienes que gritar a alguien que está cerca", "La herramienta es más grande que una pistola de tornillos"] },
+      { "question": "¿Cuándo te debes poner los tapones?", "options": ["Antes de que empiece el trabajo ruidoso", "Cuando ya te zumban los oídos", "Solo al final del día"] },
+      { "question": "¿El oído que pierdes por el ruido puede regresar?", "options": ["Sí, después de un fin de semana de descanso", "Sí, con gotas para los oídos", "No, se pierde para siempre"] }
+    ],
+    "video_url": null
+  }
+}

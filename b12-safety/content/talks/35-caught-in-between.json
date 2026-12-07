@@ -1,0 +1,47 @@
+{
+  "number": 35,
+  "slug": "caught-in-between",
+  "category": "Material Handling",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "T8 CCR 1549", "REVIEW"],
+  "review_notes": [
+    "Rotating tools (mud mixer paddles, drills): no specific Cal/OSHA section cited for loose clothing/jewelry near rotating parts. Confirm the right section (if any) for construction before adding.",
+    "Scissor lift pinch/crush points: aerial device rules not cited. Confirm whether to add the applicable Cal/OSHA aerial device section.",
+    "T8 CCR 1549(d) (drywall not stacked on edge unless secured) supports the board-stack part only; verify no better caught-between citation for carts and pinch points."
+  ],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "Caught-In / Between",
+    "script": "Today's topic is caught-in and caught-between hazards. That's when part of your body gets pinched, crushed, or pulled into something.\n\nOn a drywall job, this happens more than you think. Here are some ways.\n\nBoard carts. A loaded cart is heavy and hard to stop. Say you push a cart of 12-foot board down a hall. It rolls faster than you want. Your hand is on the end, and the cart pins it on a door frame. That can break bones.\n\nBoard stacks. A stack of board leaning on a wall can tip. If it falls on your legs, you're stuck under hundreds of pounds. Never stand between a leaning stack and the wall.\n\nSpinning tools. A mud mixer on a drill spins fast. A loose sleeve, a rag, or a hoodie string can wrap up in a second. It pulls your hand in before you can let go. Same with a drill bit.\n\nPinch points. Your fingers get caught between a stud and the track. Between a scissor lift rail and the ceiling. Between two sheets of board when you set one down.\n\nSo here's what we do.\n\nPush carts slowly. Keep your hands on the handle, not the ends. Get help on turns and in tight halls.\n\nStack board flat when you can. If it has to stand, tie it off so it can't tip.\n\nBefore you use a mixer or drill, roll up or tie back loose sleeves. Tuck in strings. Take off rings and chains. Hold the drill with both hands. Let it stop before you set it down.\n\nOn a scissor lift, keep your hands inside the rails. Look up as you go up.\n\nLook for the pinch point before you move anything. Ask yourself, where could my hand get caught?\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Push board carts slowly. Hands on the handle, not the ends.",
+      "Never stand between a leaning board stack and the wall.",
+      "Tie back sleeves and strings. Remove rings before using a mixer or drill.",
+      "On a scissor lift, keep hands inside the rails and look up.",
+      "Find the pinch point before you move anything."
+    ],
+    "quiz": [
+      { "question": "Where should your hands be when pushing a loaded board cart?", "options": ["On the front end of the board", "On the handle", "On the side, near the wall"] },
+      { "question": "What should you do before using a mud mixer on a drill?", "options": ["Put on a hoodie so you stay warm", "Hold it with one hand so you can move", "Tie back loose sleeves and take off rings"] },
+      { "question": "A stack of board is leaning on a wall. What should you never do?", "options": ["Stand between the stack and the wall", "Tell your foreman about it", "Walk around it"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Atrapado o prensado",
+    "script": "Hoy vamos a hablar de quedar atrapado o prensado. Es cuando una parte de tu cuerpo queda apretada, aplastada o jalada por algo.\n\nEn una obra de tablaroca esto pasa más de lo que crees. Aquí van unos ejemplos.\n\nLos carritos de tablaroca. Un carrito cargado pesa mucho y cuesta trabajo pararlo. Imagínate que empujas un carrito con hojas de 12 pies por un pasillo. Agarra más vuelo del que quieres. Traes la mano en la punta y el carrito te la prensa contra el marco de una puerta. Te puede quebrar los huesos.\n\nLas pilas de tablaroca. Una pila recargada en la pared se puede voltear. Si te cae en las piernas, quedas atrapado bajo cientos de libras. Nunca te pongas entre una pila recargada y la pared.\n\nLas herramientas que giran. El batidor de mezcla en el taladro gira muy rápido. Una manga suelta, un trapo o el cordón de la sudadera se enredan en un segundo. Te jala la mano antes de que la puedas soltar. Lo mismo pasa con una broca.\n\nLos puntos de prensado. Los dedos se te atoran entre el poste y la canal. Entre el barandal de la plataforma de tijera y el techo. Entre dos hojas de tablaroca cuando bajas una.\n\nEntonces, esto es lo que hacemos.\n\nEmpuja los carritos despacio. Las manos en el agarradero, no en las puntas. Pide ayuda en las vueltas y en pasillos angostos.\n\nApila la tablaroca acostada cuando se pueda. Si tiene que ir parada, amárrala para que no se voltee.\n\nAntes de usar el batidor o el taladro, arremángate o amarra las mangas sueltas. Mete los cordones. Quítate anillos y cadenas. Agarra el taladro con las dos manos. Deja que se pare antes de soltarlo.\n\nEn la plataforma de tijera, las manos adentro del barandal. Mira para arriba cuando subas.\n\nAntes de mover algo, busca el punto de prensado. Pregúntate: ¿dónde se me puede atorar la mano?\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Empuja los carritos despacio. Manos en el agarradero, no en las puntas.",
+      "Nunca te pongas entre una pila de tablaroca recargada y la pared.",
+      "Amarra mangas y cordones. Quítate anillos antes de usar batidor o taladro.",
+      "En la plataforma de tijera, manos adentro del barandal y mira arriba.",
+      "Busca el punto de prensado antes de mover cualquier cosa."
+    ],
+    "quiz": [
+      { "question": "¿Dónde deben ir tus manos al empujar un carrito cargado de tablaroca?", "options": ["En la punta de las hojas", "En el agarradero", "A un lado, junto a la pared"] },
+      { "question": "¿Qué debes hacer antes de usar el batidor de mezcla en el taladro?", "options": ["Ponerte la sudadera para no tener frío", "Agarrarlo con una mano para moverte mejor", "Amarrar las mangas sueltas y quitarte los anillos"] },
+      { "question": "Una pila de tablaroca está recargada en la pared. ¿Qué nunca debes hacer?", "options": ["Ponerte entre la pila y la pared", "Avisarle a tu mayordomo", "Rodearla"] }
+    ],
+    "video_url": null
+  }
+}

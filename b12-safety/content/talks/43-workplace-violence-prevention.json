@@ -1,0 +1,47 @@
+{
+  "number": 43,
+  "slug": "workplace-violence-prevention",
+  "category": "Program",
+  "version": 1,
+  "cal_osha_refs": ["CA Labor Code 6401.9", "T8 CCR 3203", "T8 CCR 1509", "REVIEW"],
+  "review_notes": [
+    "Confirm the company's written Workplace Violence Prevention Plan exists, where copies are kept (trailer/office), and who the reporting contacts are, so the script's 'ask your foreman to see it' is accurate.",
+    "Confirm the company is not in a Labor Code 6401.9 exemption (unlikely for a construction employer) and that annual WVPP training and the violent incident log are in place, as the script states.",
+    "Script says California law protects workers who report. Confirm wording with the safety manager (6401.9 plan must address non-retaliation; also Labor Code 6310)."
+  ],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Workplace Violence Prevention",
+    "script": "Today we're talking about workplace violence and how we stop it before it starts.\n\nWorkplace violence is more than a fight. It's any threat, shove, hit, or use of a weapon at work. It can come from a stranger, a client, a coworker, or someone's ex who shows up at the job.\n\nSince 2024, most employers in California must have a written Workplace Violence Prevention Plan. We have one. It says how to report, how we respond, and how we keep you safe. We also keep a log of every violent incident, and we train you on the plan every year. Ask your foreman to see it.\n\nHere are two jobsite examples. Say we're doing a tenant improvement in an occupied office. A tenant gets mad about the noise. They start yelling and get in your face. Don't argue back. Step away, stay calm, and get your foreman or the GC's super. Let them handle it.\n\nOr two people on the crew argue over a missing screw gun. It gets loud. One says, I'll see you in the parking lot. That's a threat. Report it, even if they say later it was a joke.\n\nHere's what we do. Report threats, fights, and strange people on site to your foreman right away. Walk away from a fight. Don't try to be the hero. If someone has a weapon or someone is hurt, get to a safe place and call 911. Know your exits and where the crew meets.\n\nIf you have a restraining order, or you're scared someone may show up at work, tell your foreman or the office. We'll keep it private and help make a plan.\n\nNo one gets in trouble for reporting. That's our rule, and California law protects you too.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Violence includes threats, shoving, hitting, and weapons, not just fights.",
+      "We have a written Workplace Violence Prevention Plan. Ask to see it.",
+      "Report threats and strange people on site to your foreman right away.",
+      "Walk away from fights. If there's a weapon, get safe and call 911.",
+      "Tell us about restraining orders. You won't get in trouble for reporting."
+    ],
+    "quiz": [
+      { "question": "A tenant starts yelling at you about the noise. What should you do?", "options": ["Yell back so they leave", "Stay calm, step away, and get your foreman", "Ignore them and keep working"] },
+      { "question": "A coworker says, I'll see you in the parking lot. What is that?", "options": ["A threat you should report", "Just a joke, so forget it", "None of your business"] },
+      { "question": "Someone on site has a weapon. What do you do first?", "options": ["Try to take it away", "Finish your task", "Get to a safe place and call 911"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Prevención de violencia en el trabajo",
+    "script": "Hoy vamos a hablar de la violencia en el trabajo y de cómo pararla antes de que empiece.\n\nLa violencia en el trabajo es más que un pleito. Es cualquier amenaza, empujón, golpe o uso de un arma en el trabajo. Puede venir de un desconocido, de un cliente, de un compañero o de la ex pareja de alguien que se aparece en la obra.\n\nDesde 2024, la mayoría de los patrones en California tienen que tener un Plan de Prevención de Violencia en el Trabajo por escrito. Nosotros lo tenemos. Ahí dice cómo reportar, cómo respondemos y cómo te protegemos. También llevamos un registro de cada incidente violento y te capacitamos en el plan cada año. Pídele a tu mayordomo que te lo enseñe.\n\nAquí van dos ejemplos de obra. Imagínate que estamos haciendo una remodelación en una oficina con gente trabajando. Un inquilino se enoja por el ruido. Empieza a gritar y se te pone enfrente. No le contestes. Hazte para atrás, mantén la calma y busca a tu mayordomo o al superintendente del contratista general. Que ellos se encarguen.\n\nO dos de la cuadrilla se pelean por una pistola de tornillos que se perdió. Se pone feo. Uno dice: \"Al rato nos vemos en el estacionamiento.\" Eso es una amenaza. Repórtala, aunque luego digan que era broma.\n\nEsto es lo que hacemos. Reporten amenazas, pleitos y gente extraña en la obra a su mayordomo luego luego. Aléjate de un pleito. No te hagas el héroe. Si alguien trae un arma o hay alguien herido, vete a un lugar seguro y llama al 911. Conoce las salidas y el punto de reunión de la cuadrilla.\n\nSi tienes una orden de restricción, o te da miedo que alguien llegue al trabajo, avísale a tu mayordomo o a la oficina. Lo mantenemos en privado y te ayudamos a hacer un plan.\n\nNadie se mete en problemas por reportar. Es nuestra regla, y la ley de California también te protege.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "La violencia incluye amenazas, empujones, golpes y armas, no solo pleitos.",
+      "Tenemos un Plan de Prevención de Violencia por escrito. Pídelo.",
+      "Reporta amenazas y gente extraña en la obra a tu mayordomo luego luego.",
+      "Aléjate de los pleitos. Si hay un arma, ponte a salvo y llama al 911.",
+      "Avísanos de órdenes de restricción. Nadie se mete en problemas por reportar."
+    ],
+    "quiz": [
+      { "question": "Un inquilino te empieza a gritar por el ruido. ¿Qué haces?", "options": ["Le gritas para que se vaya", "Mantienes la calma, te haces para atrás y buscas a tu mayordomo", "Lo ignoras y sigues trabajando"] },
+      { "question": "Un compañero dice: \"Al rato nos vemos en el estacionamiento.\" ¿Qué es eso?", "options": ["Una amenaza que debes reportar", "Pura broma, olvídalo", "No es asunto tuyo"] },
+      { "question": "Alguien en la obra trae un arma. ¿Qué haces primero?", "options": ["Tratas de quitársela", "Terminas tu trabajo", "Te vas a un lugar seguro y llamas al 911"] }
+    ],
+    "video_url": null
+  }
+}

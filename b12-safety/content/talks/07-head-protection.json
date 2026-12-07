@@ -1,0 +1,46 @@
+{
+  "number": 7,
+  "slug": "head-protection",
+  "category": "PPE",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3381", "T8 CCR 1514", "REVIEW"],
+  "review_notes": [
+    "Confirm company/GC policy matches script: hard hats worn at all times on site; whether Type II helmets or chin straps are required (e.g. on scissor lifts or when GC requires).",
+    "Script says wear the hard hat backward only if the label allows it. Confirm this matches the company's issued hard hats."
+  ],
+  "quiz_key": [0, 2, 1],
+  "en": {
+    "title": "Head Protection",
+    "script": "Today we're talking about your hard hat.\n\nYour head is the one thing on you that you can't fix or replace. A hit to the head can change your life in a second.\n\nOn our jobs, things fall. A worker on a scissor lift drops a screw gun. A piece of track slides off a baker scaffold. A box of screws gets kicked off a deck edge. And it's not just falling stuff. In a ceiling full of ducts, pipe, and hanger wire, it's easy to stand up into something hard.\n\nHere's an example. You're hanging board on a wall. Above you, someone is setting track on the ceiling from a lift. A short piece slips out of their hand. It falls right on you. With a hard hat, you get a scare. Without it, you get a trip to the hospital.\n\nSo here's what to do.\n\nWear your hard hat the whole time on site. Not just when the GC walks by.\n\nAdjust the suspension so it fits snug. It shouldn't fall off when you bend over.\n\nCheck it every day. Look for cracks, dents, or a shell that's faded and chalky. Check the straps inside too. If anything looks bad, swap it out.\n\nIf your hard hat takes a hard hit, replace it, even if it looks fine. It did its job once. It may not do it again.\n\nDon't drill holes in it. Don't paint it. Don't carry stuff inside it. Only use stickers your company allows.\n\nWear it with the brim forward, unless the label says it's OK to wear it backward.\n\nLook up before you walk under work. Stay out from under lifts and scaffolds when people are working above.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Wear your hard hat the whole time on site.",
+      "Adjust the suspension so it fits snug and stays on.",
+      "Check it daily for cracks, dents, and worn straps.",
+      "Replace it after any hard hit, even if it looks fine.",
+      "Stay out from under lifts and scaffolds when people work above."
+    ],
+    "quiz": [
+      { "question": "Your hard hat took a hard hit but looks fine. What do you do?", "options": ["Replace it", "Keep using it", "Tape over the spot"] },
+      { "question": "What should you check on your hard hat every day?", "options": ["Only the color", "Only the stickers", "Cracks, dents, and the straps inside"] },
+      { "question": "Someone is working on a scissor lift above your area. What do you do?", "options": ["Work faster under it", "Stay out from under it", "Take your hard hat off so you can look up"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Protección de la cabeza",
+    "script": "Hoy vamos a hablar del casco.\n\nLa cabeza es lo único que no se puede arreglar ni cambiar. Un golpe en la cabeza te puede cambiar la vida en un segundo.\n\nEn nuestras obras se caen cosas. A un compañero en la plataforma de tijera se le cae la pistola de tornillos. Un pedazo de canal se resbala del andamio rodante. Alguien patea una caja de tornillos desde la orilla de un piso. Y no nomás son cosas que caen. En un techo lleno de ductos, tubos y alambre de colgar, es muy fácil pararte y pegarte con algo duro.\n\nUn ejemplo. Estás colgando tablaroca en una pared. Arriba de ti, alguien está poniendo canal en el techo desde una plataforma. Se le resbala un pedazo de la mano. Te cae encima. Con casco, nomás te llevas un susto. Sin casco, terminas en el hospital.\n\nEntonces, esto es lo que hay que hacer.\n\nUsa tu casco todo el tiempo en la obra. No nomás cuando pasa el contratista general.\n\nAjusta la suspensión para que te quede firme. No se te debe caer cuando te agachas.\n\nRevísalo todos los días. Busca rajaduras, abolladuras o un casco descolorido y como gis. Revisa también las correas de adentro. Si algo se ve mal, cámbialo.\n\nSi tu casco recibe un golpe fuerte, cámbialo, aunque se vea bien. Ya hizo su trabajo una vez. A lo mejor no lo vuelve a hacer.\n\nNo le hagas hoyos. No lo pintes. No cargues cosas adentro. Solo ponle las calcomanías que permite la compañía.\n\nÚsalo con la visera hacia adelante, a menos que la etiqueta diga que se puede usar al revés.\n\nVoltea hacia arriba antes de pasar debajo de un trabajo. No te metas debajo de plataformas ni andamios cuando hay gente trabajando arriba.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa tu casco todo el tiempo en la obra.",
+      "Ajusta la suspensión para que quede firme y no se caiga.",
+      "Revísalo diario: rajaduras, abolladuras y correas gastadas.",
+      "Cámbialo después de cualquier golpe fuerte, aunque se vea bien.",
+      "No te metas debajo de plataformas o andamios con gente trabajando arriba."
+    ],
+    "quiz": [
+      { "question": "Tu casco recibió un golpe fuerte pero se ve bien. ¿Qué haces?", "options": ["Lo cambias", "Lo sigues usando", "Le pones cinta en el golpe"] },
+      { "question": "¿Qué le debes revisar a tu casco todos los días?", "options": ["Nomás el color", "Nomás las calcomanías", "Rajaduras, abolladuras y las correas de adentro"] },
+      { "question": "Alguien está trabajando en una plataforma de tijera arriba de tu área. ¿Qué haces?", "options": ["Trabajas más rápido debajo", "No te metes debajo", "Te quitas el casco para ver hacia arriba"] }
+    ],
+    "video_url": null
+  }
+}

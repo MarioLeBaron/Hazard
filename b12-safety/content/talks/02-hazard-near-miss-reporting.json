@@ -1,0 +1,43 @@
+{
+  "number": 2,
+  "slug": "hazard-near-miss-reporting",
+  "category": "Program",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "Labor Code 6310"],
+  "review_notes": [],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Hazard & Near-Miss Reporting",
+    "script": "Today we're talking about how to report hazards and near misses.\n\nA hazard is anything that could hurt someone. A near miss is when something almost hurt someone, but this time nobody got hurt. We want to hear about both.\n\nHere's one example. You're on the third floor of a tenant improvement job. You see a guardrail missing at an open shaft. Nobody is near it right now. Don't just walk past it. Stay back, warn the people near you, and tell your foreman right away.\n\nHere's another. The crew is loading board off the cart. A stack starts to tip, and a worker jumps out of the way just in time. Nobody got hurt. That's a near miss. Next time it could land on someone's legs. So we report it. We talk about why it tipped. Then we fix how we stack it.\n\nA near miss is a free warning. Most bad injuries had close calls before them that nobody talked about. If we listen to the close calls, we can stop the injury.\n\nSo here's what to do. If you can fix it safely, fix it. Pick up the cord in the walkway. Close the gate on the baker. If you can't fix it, keep people away and tell your foreman. Say what it is and where it is. If your foreman isn't around, tell the safety manager.\n\nNow the big one. In California, it's against the law to punish you for reporting a safety problem. That's our rule too. You won't lose hours. You won't get a bad job as payback. You can also go to Cal/OSHA, and you are protected for that too.\n\nWe would much rather hear about ten small problems than deal with one big injury.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Report hazards and near misses. Both are warnings.",
+      "If you can fix it safely, fix it right away.",
+      "If you can't fix it, keep people back and tell your foreman.",
+      "Say what the hazard is and exactly where it is.",
+      "It's against the law to punish you for reporting a safety problem."
+    ],
+    "quiz": [
+      { "question": "A stack of board almost falls on someone, but nobody is hurt. What should you do?", "options": ["Nothing, nobody got hurt", "Wait and see if it happens again", "Report it as a near miss"] },
+      { "question": "You see a missing guardrail and can't fix it safely. What do you do?", "options": ["Keep people back and tell your foreman", "Tape a note to it and keep working", "Tell someone at lunch"] },
+      { "question": "Can you get in trouble for reporting a safety problem?", "options": ["Yes, if it slows down the job", "No, it's against the law to punish you", "Only if you report it to Cal/OSHA"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Cómo reportar peligros y casi accidentes",
+    "script": "Hoy vamos a hablar de cómo reportar peligros y casi accidentes.\n\nUn peligro es cualquier cosa que puede lastimar a alguien. Un casi accidente es cuando algo por poco lastima a alguien, pero esta vez nadie salió herido. Queremos saber de los dos.\n\nUn ejemplo. Estás en el tercer piso de una remodelación de oficinas. Ves que falta un barandal en un hueco abierto. Ahorita no hay nadie cerca. No nomás pases de largo. Quédate lejos, avísales a los que están cerca y dile a tu mayordomo luego luego.\n\nOtro ejemplo. La cuadrilla está bajando tablaroca del carrito. Una pila se empieza a ladear y un compañero se quita justo a tiempo. Nadie se lastimó. Eso es un casi accidente. La próxima vez le puede caer en las piernas a alguien. Así que lo reportamos. Platicamos por qué se ladeó. Y cambiamos cómo la estibamos.\n\nUn casi accidente es un aviso gratis. Casi todas las lesiones graves tuvieron sustos antes que nadie reportó. Si hacemos caso a esos sustos, podemos evitar la lesión.\n\nEntonces, esto es lo que hay que hacer. Si lo puedes arreglar sin peligro, arréglalo. Levanta la extensión del pasillo. Cierra la puerta del andamio rodante. Si no lo puedes arreglar, mantén a la gente lejos y avísale a tu mayordomo. Di qué es y dónde está. Si tu mayordomo no anda por ahí, avísale al encargado de seguridad.\n\nAhora lo más importante. En California es contra la ley castigarte por reportar un problema de seguridad. Y también es nuestra regla. No te van a quitar horas. No te van a mandar a un trabajo peor como venganza. También puedes ir a Cal/OSHA, y ahí también estás protegido.\n\nPreferimos mil veces saber de diez problemitas que lidiar con una lesión grave.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Reporta peligros y casi accidentes. Los dos son avisos.",
+      "Si lo puedes arreglar sin peligro, arréglalo luego luego.",
+      "Si no lo puedes arreglar, mantén a la gente lejos y avisa al mayordomo.",
+      "Di qué es el peligro y exactamente dónde está.",
+      "Es contra la ley castigarte por reportar un problema de seguridad."
+    ],
+    "quiz": [
+      { "question": "Una pila de tablaroca casi le cae a alguien, pero nadie se lastima. ¿Qué haces?", "options": ["Nada, nadie se lastimó", "Esperar a ver si vuelve a pasar", "Reportarlo como casi accidente"] },
+      { "question": "Ves que falta un barandal y no lo puedes arreglar sin peligro. ¿Qué haces?", "options": ["Mantener a la gente lejos y avisar al mayordomo", "Pegarle una nota y seguir trabajando", "Contarle a alguien en el lonche"] },
+      { "question": "¿Te pueden castigar por reportar un problema de seguridad?", "options": ["Sí, si atrasa el trabajo", "No, es contra la ley castigarte", "Solo si lo reportas a Cal/OSHA"] }
+    ],
+    "video_url": null
+  }
+}

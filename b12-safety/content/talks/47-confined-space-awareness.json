@@ -1,0 +1,43 @@
+{
+  "number": 47,
+  "slug": "confined-space-awareness",
+  "category": "Environment",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1950", "T8 CCR 1953"],
+  "review_notes": [],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Confined Space Awareness",
+    "script": "Today we're talking about confined spaces. This is an awareness talk. The main rule is simple: if you are not trained and cleared, you do not go in.\n\nA confined space is a space big enough for you to climb into. But it has a hard way in or out. And it was not built for people to work in all day. Think crawl spaces under a floor. Utility vaults. Pits. Tanks. Some tight attics and ceiling plenums can count too.\n\nSome of these are permit spaces. That means there is something inside that can kill you. Bad air you can't see or smell. Not enough oxygen. Gas or fumes. Walls or stuff that can trap you. Live wires or moving parts.\n\nHere is how this hits our trade. Say you're running track in a tenant improvement. You need to get a stud or a wire past a low crawl space. It looks fine. You just want to pop in for one minute. Don't. Bad air can knock you out in seconds.\n\nOr say the GC has a vault or pit with a sign on the hatch. You need to drop a box of screws down there. Stop. That sign is there for a reason. Ask first.\n\nHere's the worst part. When someone goes down in a space, the next person often jumps in to help. Then two people don't come out. Do not go in after them. Call for help, call 911, and stay out.\n\nSo here is what you do. Look for signs on hatches, lids, and doors. If a space is tight and hard to get out of, treat it like a confined space. Ask your foreman before you go in. Only trained and authorized people enter permit spaces, with air testing and a plan.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "If you're not trained and authorized, stay out of confined spaces.",
+      "Crawl spaces, vaults, pits, and tight plenums can be confined spaces.",
+      "Bad air can knock you out fast. You can't always see or smell it.",
+      "Never go in after a coworker who went down. Call for help.",
+      "Read signs on hatches and ask your foreman before you enter."
+    ],
+    "quiz": [
+      { "question": "A coworker passes out inside a crawl space. What do you do?", "options": ["Jump in and pull them out", "Stay out, call for help and 911", "Wait to see if they wake up"] },
+      { "question": "Who can enter a permit confined space?", "options": ["Only trained and authorized people", "Anyone with a flashlight", "Anyone who will be quick"] },
+      { "question": "Why is the air in a confined space dangerous?", "options": ["It is always too cold", "It smells bad, so you will know", "It can be bad even if you can't see or smell it"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Alerta con los espacios confinados",
+    "script": "Hoy vamos a hablar de los espacios confinados. Es una plática para que estén alertas. La regla principal es sencilla: si no tienes la capacitación y la autorización, no te metes.\n\nUn espacio confinado es un lugar donde sí cabes y te puedes meter. Pero es difícil entrar o salir. Y no está hecho para que la gente trabaje ahí todo el día. Piensen en los huecos debajo del piso, las bóvedas de servicios, los pozos y los tanques. Algunos áticos apretados y espacios arriba del plafón también pueden contar.\n\nAlgunos de estos lugares requieren permiso. Eso quiere decir que adentro hay algo que te puede matar. Aire malo que no ves ni hueles. Falta de oxígeno. Gases o humos. Paredes o material que te pueden atrapar. Cables con corriente o partes que se mueven.\n\n¿Cómo nos toca esto a nosotros? Imagínate que estás poniendo canales en una remodelación de oficinas. Necesitas pasar un poste o un cable por un hueco bajito debajo del piso. Se ve bien. Nomás quieres meterte un minuto. No lo hagas. El aire malo te puede tumbar en segundos.\n\nO digamos que el contratista general tiene una bóveda o un pozo con un letrero en la tapa. Tienes que bajar una caja de tornillos. Párate. Ese letrero está ahí por algo. Pregunta primero.\n\nY lo peor es esto: cuando alguien se desmaya adentro, el compañero muchas veces se avienta a ayudarlo. Y luego son dos los que no salen. No te metas por él. Pide ayuda, marca al 911 y quédate afuera.\n\nEntonces, esto es lo que haces. Busca letreros en tapas, escotillas y puertas. Si un lugar está apretado y es difícil salir, trátalo como espacio confinado. Pregúntale a tu mayordomo antes de entrar. Solo la gente capacitada y autorizada entra a los espacios que requieren permiso, con prueba de aire y con un plan.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Si no tienes capacitación y autorización, no entres a espacios confinados.",
+      "Huecos bajo el piso, bóvedas, pozos y plafones apretados pueden ser espacios confinados.",
+      "El aire malo te tumba rápido. No siempre lo ves ni lo hueles.",
+      "Nunca te metas por un compañero que se desmayó. Pide ayuda.",
+      "Lee los letreros en las tapas y pregúntale a tu mayordomo antes de entrar."
+    ],
+    "quiz": [
+      { "question": "Un compañero se desmaya dentro de un hueco debajo del piso. ¿Qué haces?", "options": ["Te metes y lo sacas", "Te quedas afuera, pides ayuda y marcas al 911", "Esperas a ver si despierta"] },
+      { "question": "¿Quién puede entrar a un espacio confinado que requiere permiso?", "options": ["Solo la gente capacitada y autorizada", "Cualquiera que traiga linterna", "Cualquiera que se apure"] },
+      { "question": "¿Por qué es peligroso el aire en un espacio confinado?", "options": ["Porque siempre hace mucho frío", "Porque huele feo y te das cuenta", "Porque puede estar malo aunque no lo veas ni lo huelas"] }
+    ],
+    "video_url": null
+  }
+}

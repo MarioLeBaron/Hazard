@@ -1,0 +1,49 @@
+{
+  "number": 42,
+  "slug": "driving-vehicle-safety",
+  "category": "Equipment",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "CA Vehicle Code 23123.5", "CA Vehicle Code 27315", "REVIEW"],
+  "review_notes": [
+    "Vehicle Code 23123.5 (no holding/operating a handheld phone while driving) and 27315 (seatbelts) are DMV law, not Cal/OSHA. Confirm the app should list them under cal_osha_refs.",
+    "Backing: script states company practice (spotter, stop if spotter out of sight). Verify whether T8 CCR 1592 (warning methods / backing haulage vehicles) applies to company pickups and trucks on our jobsites before citing it.",
+    "Load securement and flagging long overhanging loads: script speaks generally. Verify CA Vehicle Code requirements (e.g., flag/overhang rules, load securement) before adding any specific distance or flag rule.",
+    "Phone use: script says pull over for calls (stricter than law, which allows hands-free). Confirm this matches company phone policy.",
+    "Riding in the truck bed: script states it as a company rule. CA law also restricts this; verify the section before citing."
+  ],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "Driving & Vehicle Safety",
+    "script": "Today we're talking about driving. For a lot of us, the riskiest part of the day isn't the lift or the saw. It's the drive to the job.\n\nStart before you leave. Walk around the truck. Look at the tires, lights, and mirrors. If something is wrong, tell your foreman. Don't drive a truck that isn't safe.\n\nEveryone wears a seatbelt. Driver and riders. Every trip, even a short one. That's California law, and it's our rule.\n\nPut the phone down. In California, you can't hold your phone and use it while you drive. Not to text, not to call, not to check the map. Set the map before you go. Our rule is simple: if you need the phone, pull over somewhere safe. A text can wait.\n\nBacking up is where a lot of crashes happen. Job sites are tight. There are people, carts, and stacks of board behind you that you can't see. Use a spotter when you can. The spotter stays where you can see them in your mirror. If you lose sight of the spotter, stop. No spotter? Get out and look first. When you park, back in, so you can pull out forward later.\n\nNow loads. Say you're hauling long studs and track on the rack. You hit the brakes hard, and that bundle slides forward into the cab. Or a sheet of board flies out of the bed on the freeway and hits the car behind you. Strap every load. Use enough straps, in good shape, pulled tight. Flag long loads that hang off the back. Check the straps again after a few miles. And no one rides in the bed. Ever.\n\nDrive like your crew is counting on you, because they are. Slow down, leave space, and never drive tired or impaired.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Walk around the truck before you drive. Report problems to your foreman.",
+      "Everyone wears a seatbelt, every trip, even short ones.",
+      "Never hold your phone while driving. Pull over to call or text.",
+      "Back up with a spotter. Stop if you can't see them.",
+      "Strap every load tight, flag long loads, and recheck the straps."
+    ],
+    "quiz": [
+      { "question": "Who must wear a seatbelt in a company truck?", "options": ["Only the driver", "Everyone, every trip", "Only on the freeway"] },
+      { "question": "Your spotter goes out of sight while you're backing. What do you do?", "options": ["Keep going slowly", "Honk and keep backing", "Stop until you see them again"] },
+      { "question": "You need to make a call while driving. What should you do?", "options": ["Pull over somewhere safe first", "Hold the phone low", "Send a text instead"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Manejo y seguridad con vehículos",
+    "script": "Hoy vamos a hablar de manejar. Para muchos de nosotros, lo más peligroso del día no es la plataforma ni la sierra. Es el camino a la obra.\n\nEmpieza antes de salir. Dale una vuelta a la troca. Revisa las llantas, las luces y los espejos. Si algo está mal, avísale a tu mayordomo. No manejes una troca que no esté segura.\n\nTodos se ponen el cinturón. El que maneja y los que van de pasajeros. En cada viaje, aunque sea cortito. Es la ley en California y es nuestra regla.\n\nDeja el celular. En California no puedes manejar con el celular en la mano y usándolo. Ni para mandar mensajes, ni para llamar, ni para ver el mapa. Pon el mapa antes de arrancar. Nuestra regla es sencilla: si necesitas el celular, oríllate en un lugar seguro. El mensaje puede esperar.\n\nCuando das reversa es cuando pasan muchos choques. Las obras son apretadas. Atrás hay gente, carritos y montones de tablaroca que no ves. Usa a alguien que te guíe siempre que se pueda. Esa persona se queda donde la veas en el espejo. Si dejas de verla, te paras. ¿No hay quien te guíe? Bájate y mira primero. Cuando te estaciones, métete en reversa para que luego salgas de frente.\n\nAhora las cargas. Imagínate que llevas postes y canales largos en el rack. Frenas duro y el bonche se va para adelante hasta la cabina. O una hoja de tablaroca sale volando de la caja en el freeway y le pega al carro de atrás. Amarra toda carga. Usa suficientes correas, en buen estado y bien apretadas. Pon bandera a las cargas largas que salen por atrás. Revisa las correas otra vez después de unas millas. Y nadie se sube a la caja de la troca. Nunca.\n\nManeja como si tu cuadrilla dependiera de ti, porque así es. Baja la velocidad, deja espacio y nunca manejes cansado ni bajo la influencia.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Dale una vuelta a la troca antes de manejar. Reporta cualquier falla.",
+      "Todos usan el cinturón, en cada viaje, aunque sea cortito.",
+      "Nunca manejes con el celular en la mano. Oríllate para llamar.",
+      "Da reversa con alguien que te guíe. Párate si no lo ves.",
+      "Amarra bien toda carga, pon bandera a lo largo y revisa las correas."
+    ],
+    "quiz": [
+      { "question": "¿Quién tiene que usar el cinturón en la troca de la compañía?", "options": ["Solo el que maneja", "Todos, en cada viaje", "Solo en el freeway"] },
+      { "question": "Vas en reversa y dejas de ver a quien te guía. ¿Qué haces?", "options": ["Sigues despacito", "Tocas el claxon y sigues", "Te paras hasta volver a verlo"] },
+      { "question": "Necesitas hacer una llamada mientras manejas. ¿Qué haces?", "options": ["Te orillas primero en un lugar seguro", "Agarras el celular abajito", "Mejor mandas un mensaje"] }
+    ],
+    "video_url": null
+  }
+}

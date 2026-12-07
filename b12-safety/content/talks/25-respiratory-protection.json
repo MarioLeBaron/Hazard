@@ -1,0 +1,48 @@
+{
+  "number": 25,
+  "slug": "respiratory-protection",
+  "category": "PPE",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 5144", "REVIEW"],
+  "review_notes": [
+    "Script says the company will give out dust masks for voluntary use. Confirm company policy and that the 5144 Appendix D handout (EN/ES) is available on site.",
+    "Script covers voluntary use of disposable dust masks only. If workers voluntarily use elastomeric (rubber) respirators, 5144 adds medical evaluation and cleaning/storage duties. Confirm whether this happens on our jobs.",
+    "Script names the respirator program steps (medical evaluation, fit test, training, yearly fit test, clean shave at the seal). Confirm the company has a written respiratory protection program and a program administrator, required when respirators are required.",
+    "Script says fit test again after a big weight change or dental work. Confirm wording matches 5144 fit-test triggers."
+  ],
+  "quiz_key": [2, 1, 0],
+  "en": {
+    "title": "Respiratory Protection",
+    "script": "Today we're talking about respirators. A respirator protects your lungs from dust and fumes you can't always see.\n\nThere are two kinds of respirator use. Required, and voluntary.\n\nRequired use is when the job or our plan says you must wear one. Like when we cut or drill concrete and the silica plan calls for it. Before you wear a required respirator, three things must happen. First, a medical check, to make sure your body can handle it. Second, a fit test, to make sure that model and size seal on your face. Third, training. Fit tests happen every year. You'll also get a new one if your face changes, like a big weight change or dental work.\n\nA tight mask only works if it seals to your skin. That means a clean shave where the mask touches your face. A beard lets dust leak right in.\n\nVoluntary use is different. Say you're sanding mud and you want a dust mask, even though it's not required. That's fine. Ask, and we'll get you one. Before you use it, read the handout on voluntary use. It tells you how to use it and what it can't do.\n\nHere's what to do every time. Check your mask before you put it on. Look for cracks, torn straps, or dirty filters. Do a seal check. Breathe in, and the mask should pull in a little. Breathe out, and no air should leak at the edges. Change filters when they get dirty or hard to breathe through. Store your mask clean, in a bag, out of the dust.\n\nNever share a mask. Never wear a type you were not fit tested for.\n\nIf it gets hard to breathe or you feel dizzy, leave the area. Tell your foreman.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Required respirator? Get a medical check, fit test, and training first.",
+      "Get fit tested every year, and after big face or weight changes.",
+      "Shave where the mask seals. Beards let dust leak in.",
+      "Do a seal check every time you put it on.",
+      "Voluntary dust mask? Read the voluntary use handout first."
+    ],
+    "quiz": [
+      { "question": "What must happen before you wear a required respirator?", "options": ["Nothing, just put it on", "Buy your own at the store", "Medical check, fit test, and training"] },
+      { "question": "Why do you need a clean shave for a tight respirator?", "options": ["It looks better", "Hair breaks the seal and lets dust in", "It keeps the mask from smelling"] },
+      { "question": "You want a dust mask for sanding, but it's not required. What do you do?", "options": ["Ask for one and read the voluntary use handout", "You are not allowed to wear one", "Borrow a coworker's used mask"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Protección respiratoria",
+    "script": "Hoy vamos a hablar de los respiradores. Un respirador protege tus pulmones del polvo y los vapores que no siempre se ven.\n\nHay dos tipos de uso del respirador. Obligatorio y voluntario.\n\nEl uso obligatorio es cuando el trabajo o nuestro plan dice que tienes que usarlo. Por ejemplo, cuando cortamos o taladramos concreto y el plan de sílice lo pide. Antes de usar un respirador obligatorio tienen que pasar tres cosas. Primero, una revisión médica, para ver que tu cuerpo lo aguanta. Segundo, una prueba de ajuste, para ver que ese modelo y ese tamaño sellen bien en tu cara. Tercero, capacitación. La prueba de ajuste se hace cada año. También te hacen otra si te cambia la cara, como si subes o bajas mucho de peso o te arreglan los dientes.\n\nUn respirador ajustado solo funciona si sella contra la piel. Eso quiere decir rasurado donde la mascarilla toca la cara. Con barba, el polvo se mete por las orillas.\n\nEl uso voluntario es diferente. Digamos que estás lijando mud y quieres una mascarilla contra el polvo, aunque no sea obligatoria. Está bien. Pídela y te la conseguimos. Antes de usarla, lee la hoja de uso voluntario. Ahí te explica cómo usarla y qué no puede hacer.\n\nEsto es lo que hay que hacer cada vez. Revisa la mascarilla antes de ponértela. Busca grietas, correas rotas o filtros sucios. Haz la prueba de sellado. Aspira, y la mascarilla se debe hundir un poco. Sopla, y no se debe salir aire por las orillas. Cambia los filtros cuando estén sucios o cueste respirar. Guárdala limpia, en una bolsa, lejos del polvo.\n\nNunca prestes tu mascarilla. Nunca uses un tipo para el que no te hicieron la prueba de ajuste.\n\nSi te cuesta respirar o te mareas, sal del área. Avísale a tu mayordomo.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "¿Respirador obligatorio? Primero revisión médica, prueba de ajuste y capacitación.",
+      "Hazte la prueba de ajuste cada año y si te cambia la cara.",
+      "Rasúrate donde sella la mascarilla. Con barba se mete el polvo.",
+      "Haz la prueba de sellado cada vez que te la pongas.",
+      "¿Mascarilla voluntaria? Primero lee la hoja de uso voluntario."
+    ],
+    "quiz": [
+      { "question": "¿Qué tiene que pasar antes de usar un respirador obligatorio?", "options": ["Nada, nomás te lo pones", "Comprarte uno en la tienda", "Revisión médica, prueba de ajuste y capacitación"] },
+      { "question": "¿Por qué necesitas estar rasurado para un respirador ajustado?", "options": ["Se ve mejor", "El pelo rompe el sello y deja pasar el polvo", "Para que no huela la mascarilla"] },
+      { "question": "Quieres una mascarilla para lijar, pero no es obligatoria. ¿Qué haces?", "options": ["La pides y lees la hoja de uso voluntario", "No se permite usarla", "Le pides prestada la usada a un compañero"] }
+    ],
+    "video_url": null
+  }
+}

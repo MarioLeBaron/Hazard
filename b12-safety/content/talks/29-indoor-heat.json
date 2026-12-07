@@ -1,0 +1,97 @@
+{
+  "number": 29,
+  "slug": "indoor-heat",
+  "category": "Heat",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3396",
+    "T8 CCR 3395",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "Script simplifies 3396(a)(2)/(e): control measures are also required at 82°F (not 87°F) where workers wear clothing that restricts heat removal or work in high radiant heat areas. Confirm none of our tasks fit (e.g., disposable coveralls) or add a line.",
+    "Whether a partly closed-in building counts as 'indoor' (3396 definition: overhead covering AND enclosed on entire perimeter) or outdoor (3395) is a site-by-site call. Confirm who makes it and that the script line 'walls not closed in = outdoor rules' matches company practice.",
+    "3396(e) requires measuring and recording temperature/heat index when 87°F conditions are suspected. Confirm who on our jobs does this (us or the GC) and what thermometer/heat index tool we use."
+  ],
+  "quiz_key": [
+    2,
+    0,
+    1
+  ],
+  "en": {
+    "title": "Indoor Heat Illness",
+    "script": "Today we're talking about heat inside buildings.\n\nIt's easy to think heat is just an outdoor problem. It's not. A building with no AC can get hotter inside than out. Attics, top floors, and closed-up rooms trap heat. California has a rule for indoor heat, too.\n\nThe rule kicks in when it's 82 degrees or more inside where we work. Then you get the same basics as outside. Fresh, cool water, close by. A cool-down area where you can rest any time you need it. We try to keep that area under 82 degrees.\n\nWhen it hits 87 degrees inside, or the heat index does, we have to do more. We take readings and write them down. We bring in fans or coolers, open the building up, or move work to cooler hours. We may trade off tasks or slow the pace. And new workers in that heat get watched closely for their first two weeks.\n\nHere's an example. We're hanging board on the top floor of a new building. The windows are in and the roof is on, but the AC isn't running yet. By two o'clock it's an oven up there. Another one: running track in an attic or above a hard lid. Hot air rises and sits right there with you.\n\nIndoor heat sneaks up on you because there's no sun beating down. But the signs are the same. Headache, dizzy, cramps, sick to your stomach, mixed up. Tell your foreman right away. Get the person to the cool-down area. If it's bad, call 911.\n\nOne more thing. If the walls aren't closed in yet, the outdoor heat rules apply instead. Either way, you're covered.\n\nSo: drink water, take breaks, and speak up when it's too hot inside.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Indoor heat rules start at 82°F where you work.",
+      "Use the cool-down area any time you feel too hot.",
+      "At 87°F or higher, we add fans, cooling, or schedule changes.",
+      "Attics and closed top floors trap heat. Check on each other.",
+      "Same warning signs as outdoor heat. Tell your foreman right away."
+    ],
+    "quiz": [
+      {
+        "question": "At what indoor temperature does the indoor heat rule start?",
+        "options": [
+          "70°F",
+          "100°F",
+          "82°F"
+        ]
+      },
+      {
+        "question": "Where can heat build up fastest on our jobs?",
+        "options": [
+          "Attics and closed-up top floors",
+          "The parking lot at 7 a.m.",
+          "A room with the AC running"
+        ]
+      },
+      {
+        "question": "You feel dizzy hanging board on a hot top floor. What do you do?",
+        "options": [
+          "Keep working until break",
+          "Tell your foreman and go to the cool-down area",
+          "Drink an energy drink"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Calor bajo techo",
+    "script": "Hoy vamos a hablar del calor dentro de los edificios.\n\nEs fácil pensar que el calor es nomás cosa de afuera. Pero no. Un edificio sin aire acondicionado puede estar más caliente adentro que afuera. Los áticos, los pisos de arriba y los cuartos cerrados encierran el calor. En California también hay una regla para el calor bajo techo.\n\nLa regla aplica cuando hace 82 grados o más adentro, donde estamos trabajando. Entonces tienes lo mismo básico que afuera. Agua fresca y limpia, cerca. Un área para refrescarte donde puedes descansar cuando lo necesites. Tratamos de mantener esa área abajo de 82 grados.\n\nCuando llega a 87 grados adentro, o el índice de calor llega a 87, tenemos que hacer más. Medimos la temperatura y la apuntamos. Traemos ventiladores o enfriadores, abrimos el edificio o movemos el trabajo a horas más frescas. A veces nos turnamos las tareas o bajamos el ritmo. Y a los nuevos que trabajan con ese calor los vigilamos de cerca sus primeras dos semanas.\n\nUn ejemplo. Estamos colgando tablaroca en el último piso de un edificio nuevo. Ya tiene ventanas y techo, pero el aire acondicionado todavía no funciona. A las dos de la tarde aquello es un horno. Otro: poner canales en un ático o arriba de un plafón cerrado. El aire caliente sube y se queda ahí contigo.\n\nEl calor bajo techo te agarra desprevenido porque no tienes el sol encima. Pero las señales son las mismas. Dolor de cabeza, mareo, calambres, ganas de vomitar, confusión. Avísale al mayordomo luego luego. Lleva a la persona al área para refrescarse. Si está grave, llama al 911.\n\nUna cosa más. Si las paredes todavía no están cerradas, aplican las reglas de calor de afuera. De una forma o de otra, estás protegido.\n\nEntonces: toma agua, descansa y habla cuando haga demasiado calor adentro.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Las reglas de calor bajo techo empiezan a 82°F donde trabajas.",
+      "Usa el área para refrescarte cuando sientas mucho calor.",
+      "A 87°F o más, ponemos ventiladores, enfriadores o cambiamos horarios.",
+      "Los áticos y pisos de arriba cerrados encierran el calor. Cuídense.",
+      "Las señales son las mismas que afuera. Avisa al mayordomo luego luego."
+    ],
+    "quiz": [
+      {
+        "question": "¿A qué temperatura adentro empieza la regla de calor bajo techo?",
+        "options": [
+          "70°F",
+          "100°F",
+          "82°F"
+        ]
+      },
+      {
+        "question": "¿Dónde se junta el calor más rápido en nuestras obras?",
+        "options": [
+          "En áticos y pisos de arriba cerrados",
+          "En el estacionamiento a las 7 de la mañana",
+          "En un cuarto con el aire prendido"
+        ]
+      },
+      {
+        "question": "Te mareas colgando tablaroca en un piso de arriba muy caliente. ¿Qué haces?",
+        "options": [
+          "Sigues trabajando hasta el descanso",
+          "Avisas al mayordomo y vas al área para refrescarte",
+          "Te tomas una bebida energética"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

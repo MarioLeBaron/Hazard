@@ -1,0 +1,48 @@
+{
+  "number": 12,
+  "slug": "scissor-lifts-mewps",
+  "category": "Equipment",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3636", "T8 CCR 3646", "T8 CCR 3648", "REVIEW"],
+  "review_notes": [
+    "GISO Article 24 (T8 CCR 3636-3648, Elevating Work Platforms and Aerial Devices) checked on dir.ca.gov, Dec 2026: 3646 covers scissor-type elevating work platforms (inspect before use, no standing on rails or using ladders/planks, load limits, training by a qualified person); 3648(o) requires boom/aerial device occupants to be secured with a harness and lanyard; 3648(d) bans tying off to adjacent structures. Confirm these GISO sections are the right citations for construction-site use (no separate CSO article found).",
+    "ANSI A92.22/A92.24 (MEWP safe use and training) is the industry standard but is not cited as a Cal/OSHA rule. Confirm company training and familiarization meet ANSI A92 and the rental company's requirements.",
+    "Script says guardrails are the fall protection in a scissor lift and to tie off only if the maker, GC, or company requires it. Confirm company policy on harness use in scissor lifts.",
+    "Script mentions an emergency stop and manual stored on the lift; confirm that matches the lifts the company uses."
+  ],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "Scissor Lifts & MEWPs",
+    "script": "Good morning, everyone. Today we're talking about scissor lifts and boom lifts. The industry calls them MEWPs.\n\nWe use scissor lifts to hang lids, run top track, and set hangers. They are safer than ladders. But they can tip, and they can crush you.\n\nFirst rule: only run a lift if you are trained on it and your foreman says okay. Every model is a little different. Read the manual that stays on the lift.\n\nBefore you go up, check it. Walk around it. Look for leaks, bad tires, and broken rails. Test the controls, the brakes, and the emergency stop. Make sure the gate or chain shuts. If anything is wrong, tag it out and tell your foreman.\n\nThen check the area. Look down for holes, floor openings, slopes, ramps, and loose scrap. Look up for beams, ducts, sprinkler pipe, and lights. Here's a real danger. You raise the deck while you look at your work. Your head or chest gets pinned on a beam. Watch overhead each time you go up.\n\nUp top, do this. Keep both feet on the deck. Never stand or sit on the rails. Never put a ladder, bucket, or box on the deck to get higher. Need more reach? Lower it, move closer, and go back up. Keep the gate shut.\n\nKnow the weight limit. It's on the label. Say you load a stack of board, two people, and tools. That adds up fast. Stay under the limit.\n\nIn a scissor lift, the guardrails are your fall protection. If the maker, the GC, or our company says to tie off, use the anchor point on the deck. In a boom lift, always wear a harness and clip to the anchor in the basket. Never tie off to the building.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Only run a lift you're trained on and your foreman has okayed.",
+      "Inspect the lift and test the controls before every use.",
+      "Look down for holes and look up for beams before raising.",
+      "Feet on the deck. No standing on rails. No ladders on the deck.",
+      "In a boom lift, always wear a harness clipped to the basket."
+    ],
+    "quiz": [
+      { "question": "You need a little more reach in a scissor lift. What do you do?", "options": ["Stand on the mid-rail", "Lower it, move it closer, and raise it again", "Set a bucket on the deck and stand on it"] },
+      { "question": "Before you raise the lift, what should you look for overhead?", "options": ["Nothing, the lift will stop itself", "Only the lights", "Beams, ducts, pipe, and anything that can pin you"] },
+      { "question": "In a boom lift, where do you clip your lanyard?", "options": ["To the anchor point in the basket", "To a beam on the building", "You don't need to clip in"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Plataformas de tijera y de pluma (MEWP)",
+    "script": "Buenos días a todos. Hoy vamos a hablar de las plataformas de tijera y las de pluma. En la industria les dicen MEWP.\n\nUsamos la plataforma de tijera para colgar techos, poner canal de arriba y colgar alambres. Son más seguras que una escalera. Pero se pueden voltear y te pueden aplastar.\n\nPrimera regla: solo maneja una plataforma si te capacitaron en ella y tu mayordomo te da permiso. Cada modelo es un poco diferente. Lee el manual que se queda en la máquina.\n\nAntes de subir, revísala. Dale la vuelta completa. Busca fugas, llantas dañadas y barandales rotos. Prueba los controles, los frenos y el paro de emergencia. Revisa que la puerta o la cadena cierre. Si algo está mal, sácala de servicio y avísale a tu mayordomo.\n\nDespués revisa el área. Mira hacia abajo: hoyos, aberturas en el piso, desniveles, rampas y pedacería suelta. Mira hacia arriba: vigas, ductos, tubería de rociadores y lámparas. Este es un peligro de verdad: subes la plataforma viendo tu trabajo y la cabeza o el pecho te quedan prensados contra una viga. Fíjate arriba cada vez que subas.\n\nYa arriba, haz esto. Los dos pies en la plataforma. Nunca te pares ni te sientes en los barandales. Nunca pongas una escalera, una cubeta o una caja arriba para alcanzar más. ¿Te falta? Bájala, acércala y vuelve a subir. Mantén la puerta cerrada.\n\nConoce el límite de peso. Está en la etiqueta. Digamos que subes una pila de tablaroca, a dos personas y la herramienta. Eso suma rápido. No pases del límite.\n\nEn la plataforma de tijera, los barandales son tu protección contra caídas. Si el fabricante, el contratista general o nuestra compañía pide amarrarse, usa el punto de anclaje de la plataforma. En la de pluma, siempre usa arnés y engánchate al anclaje de la canasta. Nunca te amarres al edificio.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Solo maneja una plataforma si te capacitaron y tu mayordomo te autorizó.",
+      "Revisa la plataforma y prueba los controles antes de cada uso.",
+      "Antes de subir, mira abajo por hoyos y arriba por vigas.",
+      "Pies en la plataforma. Nada de pararse en barandales ni escaleras arriba.",
+      "En la de pluma, siempre arnés enganchado a la canasta."
+    ],
+    "quiz": [
+      { "question": "Te falta un poco para alcanzar en la plataforma de tijera. ¿Qué haces?", "options": ["Te paras en el barandal de en medio", "La bajas, la acercas y la vuelves a subir", "Pones una cubeta arriba y te paras en ella"] },
+      { "question": "Antes de subir la plataforma, ¿qué debes revisar arriba?", "options": ["Nada, la máquina se para sola", "Solo las lámparas", "Vigas, ductos, tubería y todo lo que te pueda prensar"] },
+      { "question": "En la plataforma de pluma, ¿dónde enganchas tu línea de vida?", "options": ["Al punto de anclaje de la canasta", "A una viga del edificio", "No hace falta engancharse"] }
+    ],
+    "video_url": null
+  }
+}

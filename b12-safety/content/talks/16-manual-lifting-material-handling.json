@@ -1,0 +1,96 @@
+{
+  "number": 16,
+  "slug": "manual-lifting-material-handling",
+  "category": "Material Handling",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3203",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "Cal/OSHA has no specific weight limit or lifting standard for construction. Talk relies on the IIPP (3203) duty to train on hazards. Reviewer to confirm no other section should be cited.",
+    "T8 CCR 5110 (Repetitive Motion Injuries) was NOT cited: it only applies after RMIs diagnosed in more than one employee doing identical work within 12 months. Confirm whether it has been triggered for any crew.",
+    "Script says a 12-foot sheet of 5/8 board can weigh more than 100 pounds. Check against the data sheets for the board we actually buy (weights vary by brand and type)."
+  ],
+  "quiz_key": [
+    2,
+    0,
+    1
+  ],
+  "en": {
+    "title": "Manual Lifting & Material Handling",
+    "script": "Today we're talking about lifting and moving material by hand. In our trade, that's a big part of the job.\n\nDrywall is heavy. A 12-foot sheet of 5/8 board can weigh more than 100 pounds. Add bundles of studs, boxes of screws, and buckets of mud, and you lift a lot by lunch. Bad lifts lead to back strains, hernias, and smashed fingers.\n\nLet's look at two real cases. One person grabs a sheet off the stack alone, twists to turn it, and feels a pop in the low back. Another crew carries board up a stairwell, and one person slips. The board drops and pins a hand against the wall.\n\nBoth of these could have been stopped with a plan.\n\nSo here's what we do.\n\nPlan the lift first. How heavy is it? Where is it going? Is the path clear?\n\nUse the tools we have. Drywall carts, panel carriers, and dollies. Have board stocked close to where it gets hung. If the GC has a hoist or a lift, use it.\n\nTeam lift big sheets. Two people, one on each end. Pick one person to call it: lift, walk, set down.\n\nLift with your legs, not your back. Get close to the load. Bend your knees. Keep your back straight. Hold it close to your body.\n\nDon't twist. Turn with your feet.\n\nWear gloves for grip. Watch your fingers when you set board on the stack or lean it on the wall.\n\nStack board flat, or lean it so it can't tip over on someone.\n\nAnd if a load is too heavy, say so. Nobody gets in trouble for asking for help. That beats a hurt back.\n\nIf you feel pain after a lift, tell your foreman the same shift.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Plan the lift: weight, path, and where it's going.",
+      "Use drywall carts, panel carriers, and dollies whenever you can.",
+      "Team lift big sheets. One person calls the lift.",
+      "Bend your knees, keep the load close, and turn with your feet.",
+      "Too heavy? Say so and get help. Report any pain the same shift."
+    ],
+    "quiz": [
+      {
+        "question": "What is the best way to move a 12-foot sheet of board?",
+        "options": [
+          "Carry it alone on your shoulder",
+          "Drag it across the floor",
+          "Team lift it or use a cart"
+        ]
+      },
+      {
+        "question": "When you lift, you should...",
+        "options": [
+          "Bend your knees and keep the load close",
+          "Bend at the waist and twist",
+          "Hold the load far from your body"
+        ]
+      },
+      {
+        "question": "A load is too heavy for you. What do you do?",
+        "options": [
+          "Lift it fast to get it over with",
+          "Say so and get help or a cart",
+          "Wait until no one is looking"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Cómo levantar y mover material a mano",
+    "script": "Hoy vamos a hablar de cómo levantar y mover material a mano. En nuestro oficio, eso es gran parte del trabajo.\n\nLa tablaroca pesa. Una hoja de 12 pies de 5/8 puede pesar más de 100 libras. Súmale los atados de postes, las cajas de tornillos y las cubetas de mezcla, y para la hora de la comida ya levantaste un montón. Levantar mal causa torceduras de espalda, hernias y dedos machucados.\n\nVamos a ver dos casos reales. Una persona agarra una hoja de la pila solita, se tuerce para voltearla y siente un tronido en la parte baja de la espalda. Otra cuadrilla sube tablaroca por la escalera y uno se resbala. La hoja se cae y le prensa la mano contra la pared.\n\nLas dos cosas se pudieron evitar con un plan.\n\nEntonces, esto es lo que hacemos.\n\nPrimero planea cómo vas a levantar. ¿Cuánto pesa? ¿A dónde va? ¿Está libre el camino?\n\nUsa lo que tenemos. Carritos para tablaroca, cargadores de hojas y diablitos. Que la tablaroca quede cerca de donde se va a colgar. Si el contratista general tiene montacargas o elevador, úsalo.\n\nLas hojas grandes se cargan entre dos. Uno de cada lado. Uno solo da las órdenes: arriba, caminando, abajo.\n\nLevanta con las piernas, no con la espalda. Pégate a la carga. Dobla las rodillas. Espalda derecha. Carga pegada al cuerpo.\n\nNo te tuerzas. Voltea con los pies.\n\nUsa guantes para agarrar bien. Cuida tus dedos cuando bajas la hoja en la pila o la recargas en la pared.\n\nAcomoda la tablaroca acostada, o recargada de modo que no se le caiga encima a nadie.\n\nY si algo pesa demasiado, dilo. Nadie se mete en problemas por pedir ayuda. Es mejor que una espalda lastimada.\n\nSi sientes dolor después de levantar algo, avísale a tu mayordomo en el mismo turno.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Planea antes de levantar: el peso, el camino y a dónde va.",
+      "Usa carritos para tablaroca, cargadores de hojas y diablitos siempre que puedas.",
+      "Las hojas grandes se cargan entre dos. Uno da las órdenes.",
+      "Dobla las rodillas, carga pegada al cuerpo y voltea con los pies.",
+      "¿Pesa demasiado? Dilo y pide ayuda. Reporta el dolor en el mismo turno."
+    ],
+    "quiz": [
+      {
+        "question": "¿Cuál es la mejor forma de mover una hoja de 12 pies?",
+        "options": [
+          "Cargarla solo en el hombro",
+          "Arrastrarla por el piso",
+          "Cargarla entre dos o usar un carrito"
+        ]
+      },
+      {
+        "question": "Cuando levantas algo, debes...",
+        "options": [
+          "Doblar las rodillas y pegarte la carga",
+          "Doblarte de la cintura y torcerte",
+          "Cargarlo lejos del cuerpo"
+        ]
+      },
+      {
+        "question": "Algo pesa demasiado para ti. ¿Qué haces?",
+        "options": [
+          "Lo levantas rápido para acabar pronto",
+          "Lo dices y pides ayuda o un carrito",
+          "Esperas a que nadie te vea"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

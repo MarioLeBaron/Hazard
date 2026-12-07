@@ -1,0 +1,97 @@
+{
+  "number": 31,
+  "slug": "hot-work",
+  "category": "Fire",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 4848",
+    "T8 CCR 1920",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "T8 CCR 4848 (GISO, Article 88) requires a fire prevention and suppression procedure for welding/cutting based on ANSI Z49.1-94 and NFPA 51B-2009, incorporated by reference. Confirm how Cal/OSHA applies this GISO section on construction sites and whether any CSO section should be cited instead or in addition.",
+    "Fire watch duration and clearance distances are NOT stated in the script on purpose. NFPA 51B-2009 (the edition 4848 cites) uses a 30-minute post-work fire watch and 35-ft combustible clearance; newer NFPA 51B editions and many GC programs require longer (e.g., 60 minutes). Confirm the GC/company numbers before adding any.",
+    "Confirm company policy wording: 'we never do hot work without a GC hot work permit,' and whether abrasive cutting of steel (grinders, chop saws on metal studs) counts as hot work on our jobs. Script tells crews to ask the foreman."
+  ],
+  "quiz_key": [
+    0,
+    2,
+    1
+  ],
+  "en": {
+    "title": "Hot Work",
+    "script": "Today we're talking about hot work. That means welding, torch cutting, brazing, or anything that throws sparks or uses open flame.\n\nWe don't do much hot work ourselves. But other trades do it right next to us. The steel crew welds deck. The plumber solders copper with a torch. And sparks fly a lot farther than you think. They can drop through a floor opening or roll into a wall cavity.\n\nHere's our rule: we never do hot work without a hot work permit from the GC. No permit, no hot work. If you're not sure your job counts, like grinding steel, ask your foreman first.\n\nWhen hot work is going on, there's a fire watch. That's a person with a fire extinguisher whose only job is to watch for fire. They stay during the work and for a while after, because things can smolder and catch later.\n\nWhat can you do? Move your stuff away. Board, cardboard, plastic wrap, and insulation should not be near the sparks. If you can't move it, ask for a welding blanket to cover it. Don't walk through a hot work area. Don't move screens or blankets another trade set up. And never look at a welding arc. It can burn your eyes, even from across the room.\n\nPicture this. We're framing a soffit right under where the steel crew is welding. Sparks drop onto a stack of board with the plastic wrap still on. It starts to smoke. Yell, get the fire watch, and tell your foreman.\n\nOr the welders show up on a floor where our cardboard and scraps are piled up. Clean it up or move it before they start.\n\nSo: no permit, no hot work. Keep things that burn away from sparks. And respect the fire watch.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "No hot work without a permit from the GC. Ask first.",
+      "Move or cover board, cardboard, and plastic near sparks.",
+      "A fire watch stays during hot work and after it ends.",
+      "Never look at a welding arc.",
+      "Stay out of hot work areas. Leave screens and blankets in place."
+    ],
+    "quiz": [
+      {
+        "question": "Can we do hot work without a GC permit?",
+        "options": [
+          "No, never",
+          "Yes, if it's quick",
+          "Yes, after 3 p.m."
+        ]
+      },
+      {
+        "question": "What is a fire watch?",
+        "options": [
+          "A smoke alarm",
+          "A clock for breaks",
+          "A person who watches for fire during and after hot work"
+        ]
+      },
+      {
+        "question": "Welders are working above our board stack. What do you do?",
+        "options": [
+          "Nothing, it's their job",
+          "Move or cover the board and tell your foreman",
+          "Spray it with water"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Trabajo en caliente",
+    "script": "Hoy vamos a hablar del trabajo en caliente. Eso es soldar, cortar con soplete, soldar con latón, o cualquier cosa que avienta chispas o usa flama.\n\nNosotros casi no hacemos trabajo en caliente. Pero otros oficios lo hacen junto a nosotros. Los del acero sueldan la losacero. El plomero suelda tubo de cobre con soplete. Y las chispas llegan mucho más lejos de lo que crees. Pueden caer por un hueco en el piso o meterse dentro de una pared.\n\nNuestra regla es esta: nunca hacemos trabajo en caliente sin un permiso de trabajo en caliente del GC. Sin permiso, no hay trabajo en caliente. Si no estás seguro si tu trabajo cuenta, como esmerilar acero, pregúntale primero al mayordomo.\n\nCuando hay trabajo en caliente, hay un vigilante de incendios. Es una persona con un extintor y su único trabajo es cuidar que no haya fuego. Se queda mientras se trabaja y un rato después, porque las cosas pueden quedarse ardiendo por dentro y prenderse más tarde.\n\n¿Qué puedes hacer tú? Quita tus cosas. La tablaroca, el cartón, el plástico y el aislamiento no deben estar cerca de las chispas. Si no las puedes mover, pide una manta para soldar para cubrirlas. No pases por el área de trabajo en caliente. No muevas las mamparas ni las mantas que puso otro oficio. Y nunca veas el arco de la soldadura. Te puede quemar los ojos, aunque estés lejos.\n\nImagínate esto. Estamos armando un plafón justo debajo de donde los del acero están soldando. Caen chispas sobre un montón de tablaroca que todavía tiene el plástico. Empieza a salir humo. Grita, llama al vigilante y avísale al mayordomo.\n\nO llegan los soldadores a un piso donde tenemos cartón y basura amontonados. Límpialo o muévelo antes de que empiecen.\n\nEntonces: sin permiso, no hay trabajo en caliente. Mantén lo que se quema lejos de las chispas. Y respeta al vigilante de incendios.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Sin permiso del GC, no hay trabajo en caliente. Pregunta primero.",
+      "Quita o cubre tablaroca, cartón y plástico cerca de las chispas.",
+      "El vigilante de incendios se queda durante y después del trabajo.",
+      "Nunca veas el arco de la soldadura.",
+      "No pases por el área. No muevas mamparas ni mantas."
+    ],
+    "quiz": [
+      {
+        "question": "¿Podemos hacer trabajo en caliente sin permiso del GC?",
+        "options": [
+          "No, nunca",
+          "Sí, si es rápido",
+          "Sí, después de las 3 de la tarde"
+        ]
+      },
+      {
+        "question": "¿Qué es un vigilante de incendios?",
+        "options": [
+          "Una alarma de humo",
+          "Un reloj para los descansos",
+          "Una persona que cuida que no haya fuego durante y después del trabajo en caliente"
+        ]
+      },
+      {
+        "question": "Están soldando arriba de nuestro montón de tablaroca. ¿Qué haces?",
+        "options": [
+          "Nada, es su trabajo",
+          "Mueves o cubres la tablaroca y avisas al mayordomo",
+          "Le echas agua"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

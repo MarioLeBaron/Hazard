@@ -1,0 +1,48 @@
+{
+  "number": 49,
+  "slug": "cranes-rigging-awareness",
+  "category": "Material Handling",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 5002", "T8 CCR 4999", "T8 CCR 5001", "T8 CCR 5001.3", "REVIEW"],
+  "review_notes": [
+    "Confirm T8 CCR 5002 (Overhead Loads, GISO) is the best cite for 'never under a suspended load' on construction crane/boom-truck lifts; consider adding other GISO Group 13 crane sections that apply.",
+    "Tag lines: no general Cal/OSHA crane tag-line requirement was confirmed; script presents them as good practice 'if your crew is told to'. Confirm company/GC policy.",
+    "Script says 'If you see danger, yell stop.' Confirm Cal/OSHA rule on who may give an emergency stop signal and match the GC's lift plan.",
+    "Confirm board-loading practice: supplier's boom-truck operator vs. GC crane, who acts as rigger/signal person, and fall protection at loading openings."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Overhead Loads, Cranes & Rigging Awareness",
+    "script": "Today we're talking about overhead loads, cranes, and rigging. On high-rise jobs, our board often comes up by crane or boom truck. Loading day is one of the riskiest days on the job.\n\nThe number one rule: never stand or walk under a suspended load. Not for a second. Slings can slip. Straps can break. A bundle of board can shift and slide out. If it falls, you can't catch it, and you can't outrun it.\n\nHere's a common one. The boom truck is setting carts of board into a loading opening on the fifth floor. You're on the floor to receive it. Stay back until the load is set down and steady. Don't reach out or lean out of the opening to grab it. That's a fall hazard too. Stay behind the guardrail or tied off, the way your foreman set it up.\n\nAnother one. You're at ground level, and the crane is swinging bundles of steel studs over the walkway. Your path to the trailer goes right under it. Wait, or go around. Watch for the barricades and stay out of the swing area.\n\nOnly qualified people rig loads and give signals to the operator. If you are not trained as a rigger or signal person, don't hook up loads and don't wave the operator around. If you see danger, yell stop and tell the signal person.\n\nTag lines help control a load, so it doesn't spin or swing into people. Use them if your crew is told to. Never wrap a tag line around your hand or body.\n\nSo here's what you do. Stay out from under loads. Stay out of the swing area. Let the riggers and signal person do their jobs. Wait for the load to land before you touch it.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Never stand or walk under a suspended load.",
+      "Stay out of the crane's swing area and behind barricades.",
+      "Receiving board? Wait until the load is set down and steady.",
+      "Only qualified riggers rig loads. Only qualified signal persons give signals.",
+      "Never wrap a tag line around your hand or body."
+    ],
+    "quiz": [
+      { "question": "When is it OK to walk under a suspended load?", "options": ["When it's moving slowly", "When you wear a hard hat", "Never"] },
+      { "question": "Board is coming up to your floor by boom truck. What do you do?", "options": ["Stay back until the load is set and steady", "Lean out the opening to grab it", "Stand under it to guide it in"] },
+      { "question": "Who should hook up loads and signal the operator?", "options": ["Whoever is closest", "Only qualified riggers and signal persons", "The newest worker"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Alerta con cargas suspendidas, grúas y aparejos",
+    "script": "Hoy vamos a hablar de cargas suspendidas, grúas y aparejos. En los edificios altos, muchas veces la tablaroca sube con grúa o con camión pluma. El día que se carga material es de los más peligrosos de la obra.\n\nLa regla número uno: nunca te pares ni camines debajo de una carga suspendida. Ni un segundo. Las eslingas se pueden resbalar. Las correas se pueden romper. Un bulto de hojas se puede mover y salirse. Si se cae, no lo vas a detener y no vas a alcanzar a correr.\n\nUn caso muy común. El camión pluma está metiendo carritos de tablaroca por una abertura en el quinto piso. Tú estás adentro para recibirlos. Quédate atrás hasta que la carga esté abajo y quieta. No te estires ni te asomes por la abertura para agarrarla. Ahí también te puedes caer. Quédate detrás del barandal o amarrado con tu arnés, como lo indicó tu mayordomo.\n\nOtro caso. Estás abajo, y la grúa va pasando bultos de postes de metal por encima del pasillo. Tu camino a la oficina de la obra pasa justo por debajo. Espérate o rodea. Fíjate en las barricadas y no te metas al área donde gira la grúa.\n\nSolo la gente calificada amarra las cargas y le da señales al operador. Si no tienes capacitación como aparejador o señalero, no enganches cargas ni le hagas señas al operador. Si ves peligro, grita alto y avísale al señalero.\n\nLas cuerdas guía ayudan a controlar la carga para que no gire ni le pegue a nadie. Úsalas si a tu cuadrilla le dicen que las use. Nunca te enredes una cuerda guía en la mano ni en el cuerpo.\n\nEntonces, esto es lo que haces. No te pongas debajo de las cargas. No te metas al área de giro. Deja que el aparejador y el señalero hagan su trabajo. Espera a que la carga baje antes de tocarla.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Nunca te pares ni camines debajo de una carga suspendida.",
+      "No te metas al área de giro de la grúa. Respeta las barricadas.",
+      "¿Vas a recibir tablaroca? Espera a que la carga esté abajo y quieta.",
+      "Solo aparejadores calificados amarran cargas. Solo señaleros calificados dan señales.",
+      "Nunca te enredes la cuerda guía en la mano ni en el cuerpo."
+    ],
+    "quiz": [
+      { "question": "¿Cuándo puedes pasar debajo de una carga suspendida?", "options": ["Cuando se mueve despacio", "Cuando traes casco", "Nunca"] },
+      { "question": "Va subiendo tablaroca a tu piso con camión pluma. ¿Qué haces?", "options": ["Te quedas atrás hasta que la carga esté abajo y quieta", "Te asomas por la abertura para agarrarla", "Te pones debajo para guiarla"] },
+      { "question": "¿Quién debe enganchar las cargas y darle señales al operador?", "options": ["El que esté más cerca", "Solo aparejadores y señaleros calificados", "El trabajador más nuevo"] }
+    ],
+    "video_url": null
+  }
+}

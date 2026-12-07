@@ -1,0 +1,47 @@
+{
+  "number": 6,
+  "slug": "hand-protection-cuts",
+  "category": "PPE",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3384", "T8 CCR 1514", "REVIEW"],
+  "review_notes": [
+    "T8 CCR 3384(a) exception (no cut gloves when risk is 'infrequent and superficial') depends on the 3380(f) hazard assessment, which 3380(f)(8) says does not apply to Construction Safety Orders work. Safety manager to confirm how the company applies 3384 on construction sites.",
+    "Confirm company glove policy matches script: cut-resistant gloves when handling studs, track and sheet metal; which glove model/cut level to issue.",
+    "Script tells workers to follow the tool manual on gloves around spinning tools (3384(b) entanglement rule). Confirm company rule for gloves on drills, chop saws and screw guns."
+  ],
+  "quiz_key": [2, 1, 0],
+  "en": {
+    "title": "Hand Protection & Cuts",
+    "script": "Today we're talking about protecting your hands from cuts.\n\nYour hands do everything on this job. And in our trade, cuts happen a lot.\n\nThink about what you touch all day. Metal studs and track have sharp edges. A fresh cut end is like a blade. Utility knives cut board all day long. Corner bead and sheet metal can slice you. Even a bundle of track can cut you if you grab it wrong.\n\nHere's one example. You're scoring board with a utility knife. Your other hand holds the T-square, right in the path of the blade. The blade jumps off the edge and goes into your hand. Now you need stitches.\n\nHere's another. You grab a bundle of track with bare hands to carry it. The bundle shifts. The edge slides right across your palm.\n\nSo here's what to do.\n\nWear cut-resistant gloves when you handle studs, track, and sheet metal. Ask your foreman which gloves are right for the task.\n\nKeep your knife sharp. Change the blade often. A dull blade takes more force, and that's when it slips.\n\nCut away from your body. Keep your free hand behind the blade, never in front of it.\n\nClose or retract the blade every time you set the knife down. Never put an open knife in your pocket or pouch.\n\nPut used blades in a blade bank or a closed can. Not loose in the trash where someone can grab them.\n\nBe careful with gloves around spinning tools. A loose glove can get caught and pull your hand in. Follow the tool manual, and ask your foreman if you're not sure.\n\nAnd if you get cut, even a small one, clean it, cover it, and tell your foreman. Small cuts can get infected.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Wear cut-resistant gloves when handling studs, track, and sheet metal.",
+      "Change knife blades often. Dull blades slip.",
+      "Cut away from your body. Keep your free hand behind the blade.",
+      "Retract the blade every time. Put old blades in a closed container.",
+      "Report every cut, even small ones. Clean it and cover it."
+    ],
+    "quiz": [
+      { "question": "Why is a dull utility knife blade dangerous?", "options": ["It cuts too deep", "It makes too much dust", "It takes more force, so it slips"] },
+      { "question": "Where should your free hand be when you cut board?", "options": ["In front of the blade, holding the board", "Behind the blade, out of its path", "It doesn't matter"] },
+      { "question": "What should you do with used blades?", "options": ["Put them in a blade bank or closed container", "Throw them loose in the trash", "Leave them on the floor to pick up later"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Protección de las manos y cortadas",
+    "script": "Hoy vamos a hablar de cómo proteger las manos de las cortadas.\n\nCon las manos hacemos todo en este trabajo. Y en nuestro oficio, las cortadas pasan muy seguido.\n\nPiensen en lo que agarran todo el día. Los postes y canales de metal tienen orillas filosas. Una punta recién cortada es como una navaja. Con el cúter cortamos tablaroca todo el día. El esquinero y la lámina te pueden rebanar. Hasta un bulto de canales te puede cortar si lo agarras mal.\n\nUn ejemplo. Estás marcando tablaroca con el cúter. Con la otra mano detienes la escuadra T, justo en el camino de la navaja. La navaja se sale de la orilla y se te mete en la mano. Ahora necesitas puntadas.\n\nOtro ejemplo. Agarras un bulto de canales sin guantes para cargarlo. El bulto se mueve. La orilla se te desliza por la palma de la mano.\n\nEntonces, esto es lo que hay que hacer.\n\nUsa guantes contra cortadas cuando manejes postes, canales y lámina. Pregúntale a tu mayordomo qué guantes son los correctos para el trabajo.\n\nMantén filoso tu cúter. Cambia la navaja seguido. Una navaja sin filo necesita más fuerza, y ahí es cuando se resbala.\n\nCorta hacia afuera, lejos de tu cuerpo. Pon la mano libre detrás de la navaja, nunca enfrente.\n\nCierra o mete la navaja cada vez que sueltes el cúter. Nunca te eches un cúter abierto en la bolsa o en el cinturón.\n\nTira las navajas usadas en un bote para navajas o en un recipiente cerrado. No sueltas en la basura donde alguien las pueda agarrar.\n\nCuidado con los guantes cerca de herramientas que giran. Un guante flojo se puede atorar y jalarte la mano. Sigue el manual de la herramienta y pregúntale a tu mayordomo si tienes dudas.\n\nY si te cortas, aunque sea poquito, límpiala, tápala y avísale a tu mayordomo. Una cortadita se puede infectar.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa guantes contra cortadas al manejar postes, canales y lámina.",
+      "Cambia la navaja del cúter seguido. La navaja sin filo se resbala.",
+      "Corta lejos de tu cuerpo. La mano libre va detrás de la navaja.",
+      "Mete la navaja siempre. Tira las usadas en un recipiente cerrado.",
+      "Reporta toda cortada, aunque sea chiquita. Límpiala y tápala."
+    ],
+    "quiz": [
+      { "question": "¿Por qué es peligrosa una navaja sin filo?", "options": ["Corta muy hondo", "Hace mucho polvo", "Necesita más fuerza y se resbala"] },
+      { "question": "¿Dónde debe ir tu mano libre cuando cortas tablaroca?", "options": ["Enfrente de la navaja, deteniendo la hoja", "Detrás de la navaja, fuera de su camino", "No importa"] },
+      { "question": "¿Qué haces con las navajas usadas?", "options": ["Las tiras en un bote para navajas o recipiente cerrado", "Las tiras sueltas en la basura", "Las dejas en el piso para levantarlas después"] }
+    ],
+    "video_url": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "number": 38,
+  "slug": "utility-knife-safety",
+  "category": "Tools",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "T8 CCR 1699", "T8 CCR 1514", "T8 CCR 3384", "REVIEW"],
+  "review_notes": [
+    "Script tells crews to use retractable or self-retracting knives and cut-resistant gloves. These are best practice, not a specific Cal/OSHA knife rule. Confirm company policy and which knife and glove cut level the company supplies.",
+    "Blade disposal (blade bank / closed container) is presented as our rule. Confirm company policy and that containers are provided on site."
+  ],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Utility Knife Safety",
+    "script": "Today's topic is the utility knife. It's the tool we use most on a drywall job. It's also a big cause of cuts in our trade.\n\nHere's a real one. A hanger is scoring a sheet of board on the floor. To finish the cut, they pull the knife toward their leg. The blade slips off the edge and goes into the thigh. That can cut deep, fast.\n\nAnother one. Someone finishes a cut and drops the knife in a pocket with the blade still out. Later they reach in for a screw. Now they need stitches.\n\nAnd dull blades. A dull blade needs more force. More force means more slips.\n\nSo here's what we do.\n\nAlways cut away from your body. Keep your other hand, your legs, and your belly out of the path of the blade. Think: if this slips, where does it go?\n\nUse a sharp blade. Change it as soon as it drags or tears the paper. Blades are cheap. Stitches are not.\n\nUse a retractable or self-retracting knife. Pull the blade back every time you set it down. Never put an open knife in your pocket or tool belt.\n\nWear cut-resistant gloves when you cut. They won't stop everything, but they help a lot.\n\nScore your board on a flat, steady surface or against the wall. Don't hold it on your knee.\n\nPut old blades in a blade bank or a closed container. Never toss them loose in the trash. Someone has to carry that trash out.\n\nDon't use a knife as a screwdriver or pry bar. The blade can snap.\n\nAnd if you do get cut, tell your foreman right away, even if it's small.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Always cut away from your body. Keep hands and legs out of the path.",
+      "Change dull blades right away. Dull blades slip.",
+      "Retract the blade every time. Never pocket an open knife.",
+      "Wear cut-resistant gloves when cutting.",
+      "Put old blades in a blade bank or closed container."
+    ],
+    "quiz": [
+      { "question": "Which way should you pull a utility knife?", "options": ["Toward your body for more control", "Away from your body", "Toward your leg if the board is on the floor"] },
+      { "question": "When should you change your blade?", "options": ["As soon as it drags or tears the paper", "Once a week", "Only when it breaks"] },
+      { "question": "What do you do with an old blade?", "options": ["Toss it in the trash can", "Leave it on the floor for cleanup", "Put it in a blade bank or closed container"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Seguridad con el cúter",
+    "script": "Hoy vamos a hablar del cúter. Es la herramienta que más usamos en la tablaroca. Y también es una de las causas más comunes de cortadas en nuestro oficio.\n\nUn caso real. Un instalador está marcando una hoja de tablaroca en el piso. Para terminar el corte, jala el cúter hacia su pierna. La navaja se sale de la orilla y se le entierra en el muslo. Eso puede cortar hondo y rápido.\n\nOtro caso. Alguien termina un corte y se mete el cúter a la bolsa con la navaja afuera. Al rato mete la mano para sacar un tornillo. Ya necesita puntadas.\n\nY las navajas sin filo. Una navaja sin filo necesita más fuerza. Más fuerza quiere decir más resbalones.\n\nEntonces, esto es lo que hacemos.\n\nSiempre corta hacia afuera, lejos de tu cuerpo. Mantén la otra mano, las piernas y la panza fuera del camino de la navaja. Piensa: si se resbala, ¿a dónde va?\n\nUsa navaja con filo. Cámbiala en cuanto empiece a arrastrar o a romper el papel. Las navajas son baratas. Las puntadas no.\n\nUsa un cúter retráctil o de retracción automática. Mete la navaja cada vez que lo sueltes. Nunca te metas un cúter abierto en la bolsa ni en el cinturón.\n\nUsa guantes contra cortadas cuando cortes. No paran todo, pero ayudan mucho.\n\nMarca la hoja en una superficie plana y firme, o contra la pared. No la detengas en la rodilla.\n\nTira las navajas viejas en un contenedor para navajas o en un bote cerrado. Nunca las avientes sueltas a la basura. Alguien tiene que sacar esa basura.\n\nNo uses el cúter como desarmador ni para hacer palanca. La navaja se puede quebrar.\n\nY si te cortas, avísale a tu mayordomo luego luego, aunque sea poquito.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Siempre corta lejos de tu cuerpo. Manos y piernas fuera del camino.",
+      "Cambia la navaja sin filo luego luego. Las navajas sin filo se resbalan.",
+      "Mete la navaja cada vez. Nunca guardes un cúter abierto.",
+      "Usa guantes contra cortadas cuando cortes.",
+      "Tira las navajas viejas en un contenedor para navajas o bote cerrado."
+    ],
+    "quiz": [
+      { "question": "¿Hacia dónde debes jalar el cúter?", "options": ["Hacia tu cuerpo para tener más control", "Lejos de tu cuerpo", "Hacia tu pierna si la hoja está en el piso"] },
+      { "question": "¿Cuándo debes cambiar la navaja?", "options": ["En cuanto empiece a arrastrar o romper el papel", "Una vez por semana", "Solo cuando se quiebre"] },
+      { "question": "¿Qué haces con una navaja vieja?", "options": ["La tiras al bote de basura", "La dejas en el piso para que la recojan", "La pones en un contenedor para navajas o bote cerrado"] }
+    ],
+    "video_url": null
+  }
+}

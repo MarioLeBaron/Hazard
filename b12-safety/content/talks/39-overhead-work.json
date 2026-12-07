@@ -1,0 +1,47 @@
+{
+  "number": 39,
+  "slug": "overhead-work",
+  "category": "PPE",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "T8 CCR 1699", "T8 CCR 1514", "T8 CCR 3381", "T8 CCR 3382", "REVIEW"],
+  "review_notes": [
+    "Barricading or flagging off the area below overhead work: no specific Cal/OSHA section cited. Confirm the right section (if any) and the company's preferred method (cones, caution tape, signs).",
+    "Neck/shoulder strain advice (panel lift, breaks, stretching) is general ergonomics, not a specific California construction rule. Confirm it matches company practice.",
+    "Script says add goggles or a face shield for heavy dust or overhead sanding. Confirm eye protection choice with the company PPE hazard assessment."
+  ],
+  "quiz_key": [0, 2, 1],
+  "en": {
+    "title": "Overhead Work",
+    "script": "Today we're talking about overhead work. On our jobs, that means hanging ceiling board, framing soffits, and taping and sanding up high.\n\nOverhead work has three big hazards. Stuff falling in your eyes. Strain on your neck and shoulders. And people working below you.\n\nFirst, your eyes. You're driving screws into a ceiling. Dust, paper bits, and screws come down right in your face. One chip can scratch your eye for good. Wear safety glasses every time you look up. If there's a lot of dust or sanding, add goggles or a face shield.\n\nSecond, your body. Holding a sheet over your head and looking up all day wears out your neck and shoulders. Use a panel lift to hold ceiling board. Don't hold a sheet up with your head. Work from a lift or a baker so the work is close, not at arm's length. Take short breaks. Drop your arms and roll your shoulders.\n\nThird, people below. Say two crews are in the same room. One crew is on a baker, framing a soffit. The other crew is on the floor right below them. A piece of track slips and falls. Someone gets hurt.\n\nSo here's what we do.\n\nWear your hard hat and safety glasses, always.\n\nBefore you work overhead, block off the area below. Use cones, tape, or a barricade. Put up a sign if you need to.\n\nNever work right under another crew. If someone is above you, move or wait.\n\nKeep tools and screws in a pouch, not loose on the platform.\n\nDon't drop scraps or tools down. Lower them. If something does fall, yell a warning.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Wear safety glasses and a hard hat every time you work overhead.",
+      "Block off the area below with cones, tape, or a barricade.",
+      "Never work right under another crew. Move or wait.",
+      "Use a panel lift for ceiling board. Don't hold sheets with your head.",
+      "Keep tools and screws in a pouch. Lower things, don't drop them."
+    ],
+    "quiz": [
+      { "question": "What should you do before working overhead?", "options": ["Block off the area below", "Ask the crew below to work faster", "Take off your safety glasses so you can see better"] },
+      { "question": "Another crew is working on a baker right above you. What do you do?", "options": ["Keep working and look up now and then", "Put on a hat and stay there", "Move or wait until they're done"] },
+      { "question": "What helps protect your neck when hanging ceiling board?", "options": ["Holding the sheet up with your head", "Using a panel lift and taking short breaks", "Working faster to finish sooner"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Trabajo por encima de la cabeza",
+    "script": "Hoy vamos a hablar del trabajo por encima de la cabeza. En nuestras obras eso es colgar tablaroca en el techo, armar plafones y encintar y lijar arriba.\n\nEste trabajo tiene tres peligros grandes. Cosas que te caen en los ojos. El esfuerzo en el cuello y los hombros. Y la gente que trabaja abajo de ti.\n\nPrimero, los ojos. Estás metiendo tornillos en el techo. El polvo, los pedacitos de papel y los tornillos te caen directo en la cara. Una astilla te puede rayar el ojo para siempre. Usa lentes de seguridad cada vez que mires para arriba. Si hay mucho polvo o estás lijando, ponte gafas cerradas o careta.\n\nSegundo, tu cuerpo. Detener una hoja arriba de la cabeza y mirar para arriba todo el día te acaba el cuello y los hombros. Usa un elevador de paneles para detener la tablaroca del techo. No detengas la hoja con la cabeza. Trabaja desde una plataforma o un andamio rodante para que el trabajo quede cerca, no con los brazos estirados. Toma descansos cortos. Baja los brazos y mueve los hombros.\n\nTercero, la gente de abajo. Imagínate dos cuadrillas en el mismo cuarto. Una está en el andamio rodante armando un plafón. La otra está en el piso justo abajo. Se resbala un pedazo de canal y se cae. Alguien sale lastimado.\n\nEntonces, esto es lo que hacemos.\n\nUsa tu casco y tus lentes de seguridad siempre.\n\nAntes de trabajar arriba, acordona el área de abajo. Usa conos, cinta o una barricada. Pon un letrero si hace falta.\n\nNunca trabajes justo abajo de otra cuadrilla. Si alguien está arriba de ti, muévete o espera.\n\nGuarda las herramientas y los tornillos en la bolsa, no sueltos en la plataforma.\n\nNo avientes pedazos ni herramientas para abajo. Bájalos. Si algo se cae, grita para avisar.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa lentes de seguridad y casco cada vez que trabajes arriba.",
+      "Acordona el área de abajo con conos, cinta o barricada.",
+      "Nunca trabajes justo abajo de otra cuadrilla. Muévete o espera.",
+      "Usa elevador de paneles para el techo. No detengas hojas con la cabeza.",
+      "Herramientas y tornillos en la bolsa. Baja las cosas, no las avientes."
+    ],
+    "quiz": [
+      { "question": "¿Qué debes hacer antes de trabajar arriba?", "options": ["Acordonar el área de abajo", "Pedirle a la cuadrilla de abajo que se apure", "Quitarte los lentes para ver mejor"] },
+      { "question": "Otra cuadrilla está en un andamio rodante justo arriba de ti. ¿Qué haces?", "options": ["Sigues trabajando y de vez en cuando miras arriba", "Te pones una gorra y te quedas ahí", "Te mueves o esperas a que terminen"] },
+      { "question": "¿Qué ayuda a cuidar tu cuello al colgar tablaroca en el techo?", "options": ["Detener la hoja con la cabeza", "Usar un elevador de paneles y tomar descansos cortos", "Trabajar más rápido para terminar antes"] }
+    ],
+    "video_url": null
+  }
+}

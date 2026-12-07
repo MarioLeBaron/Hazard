@@ -1,0 +1,43 @@
+{
+  "number": 50,
+  "slug": "pre-task-planning-jha",
+  "category": "Program",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509"],
+  "review_notes": [],
+  "quiz_key": [0, 1, 2],
+  "en": {
+    "title": "Pre-Task Planning / JHA",
+    "script": "Today we're talking about pre-task planning. Some people call it a JHA, a job hazard analysis. It's a few minutes before work where we stop and think. What are we doing? What can hurt us? How do we stop it?\n\nIn California, every company has to find and fix hazards. That's part of our safety program. A pre-task plan is how we do that on the job, every day, for the work in front of us.\n\nHere's how it works. First, list the steps of the job. Second, for each step, ask what could go wrong. Third, decide how we'll control it. Then everyone on the crew goes over it and signs it.\n\nLet's try one. Today we're hanging lid from a scissor lift. Steps: set up the lift, load board, raise, hang, screw off. Hazards: the lift tipping at a ramp or a hole in the floor. Getting pinched against the deck or a beam. Board falling on someone below. Controls: check the path first. Rails up, gate closed. Tape off the area below. Keep hands and head clear when you raise.\n\nAnother one. Cutting studs with a chop saw in an occupied building. Hazards: noise, flying bits, cords across the hall, people walking by. Controls: eye and ear protection, guard in place, cords taped down or run up high, and a cut station set back from foot traffic.\n\nMake it real. Don't just copy yesterday's form. If the job changes after lunch, the plan changes too. Stop and update it. New hazard, new control.\n\nAnd speak up. The newest person on the crew might see what the rest of us missed. Your foreman wants to hear it.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Plan every task before you start: steps, hazards, and controls.",
+      "Plan for today's real work. Don't copy yesterday's form.",
+      "When the job changes, stop and update the plan.",
+      "Everyone on the crew goes over the plan and signs it.",
+      "Speak up. Anyone can spot a hazard others missed."
+    ],
+    "quiz": [
+      { "question": "What are the three parts of a pre-task plan?", "options": ["Steps, hazards, and controls", "Time, cost, and tools", "Names, dates, and signatures"] },
+      { "question": "The job changes after lunch. What do you do with the plan?", "options": ["Keep using the morning plan", "Stop and update it", "Throw it away"] },
+      { "question": "Who should point out hazards during planning?", "options": ["Only the foreman", "Only the safety manager", "Everyone, even the newest worker"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Planeación antes de la tarea / Análisis de riesgos (JHA)",
+    "script": "Hoy vamos a hablar de la planeación antes de empezar una tarea. Algunos le dicen JHA, que es un análisis de los peligros del trabajo. Son unos minutos antes de trabajar para pararnos a pensar. ¿Qué vamos a hacer? ¿Qué nos puede lastimar? ¿Cómo lo evitamos?\n\nEn California, toda empresa tiene que encontrar y corregir los peligros. Eso es parte de nuestro programa de seguridad. El plan antes de la tarea es la manera de hacerlo en la obra, todos los días, para el trabajo que tenemos enfrente.\n\nAsí funciona. Primero, apunta los pasos del trabajo. Segundo, en cada paso, pregúntate qué puede salir mal. Tercero, decide cómo lo vamos a controlar. Luego toda la cuadrilla lo repasa y lo firma.\n\nVamos a hacer uno. Hoy vamos a colgar techo desde una plataforma de tijera. Pasos: preparar la plataforma, cargar las hojas, subir, colgar y atornillar. Peligros: que la plataforma se voltee en una rampa o en un hoyo del piso. Quedar prensado contra la losa o una viga. Que se caiga una hoja encima de alguien abajo. Controles: revisar el camino primero. Barandales puestos y la puerta cerrada. Acordonar el área de abajo. Cuidar las manos y la cabeza al subir.\n\nOtro ejemplo. Cortar postes con la sierra de corte en un edificio donde hay gente trabajando. Peligros: ruido, pedacitos que vuelan, extensiones atravesadas en el pasillo, gente que pasa. Controles: lentes de seguridad y tapones para los oídos, la guarda puesta, las extensiones pegadas al piso o colgadas arriba, y un lugar para cortar lejos de donde pasa la gente.\n\nQue sea de a de veras. No copies la hoja de ayer. Si el trabajo cambia después de la comida, el plan también cambia. Párate y actualízalo. Peligro nuevo, control nuevo.\n\nY hablen. El más nuevo de la cuadrilla puede ver lo que a los demás se nos pasó. Tu mayordomo quiere escucharlo.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Planea cada tarea antes de empezar: pasos, peligros y controles.",
+      "Planea el trabajo real de hoy. No copies la hoja de ayer.",
+      "Si el trabajo cambia, párate y actualiza el plan.",
+      "Toda la cuadrilla repasa el plan y lo firma.",
+      "Habla. Cualquiera puede ver un peligro que a otros se les pasó."
+    ],
+    "quiz": [
+      { "question": "¿Cuáles son las tres partes de un plan antes de la tarea?", "options": ["Pasos, peligros y controles", "Tiempo, costo y herramientas", "Nombres, fechas y firmas"] },
+      { "question": "El trabajo cambia después de la comida. ¿Qué haces con el plan?", "options": ["Sigues usando el plan de la mañana", "Te paras y lo actualizas", "Lo tiras a la basura"] },
+      { "question": "¿Quién debe señalar los peligros durante la planeación?", "options": ["Solo el mayordomo", "Solo el encargado de seguridad", "Todos, hasta el más nuevo"] }
+    ],
+    "video_url": null
+  }
+}

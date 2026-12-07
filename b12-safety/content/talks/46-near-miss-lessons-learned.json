@@ -1,0 +1,43 @@
+{
+  "number": 46,
+  "slug": "near-miss-lessons-learned",
+  "category": "Culture",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509"],
+  "review_notes": [],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Near-Miss Lessons Learned",
+    "script": "Today we're talking about near misses. A near miss is when something almost goes wrong, but nobody gets hurt. It's a free lesson. Let me tell you three short stories. They're the kind of thing that happens on drywall jobs all the time.\n\nStory one. A crew was hanging lid on a baker. One person stepped down to grab a screw gun, and the baker rolled. The wheels weren't locked. Nobody fell, but it was close. The foreman shared it at the next morning meeting. After that, the crew made a habit: lock all four wheels and shake the baker before you climb. Every time.\n\nStory two. A taper was mudding at the top of a stairwell. The open side had no rail yet. Their foot slid on a wet spot, and they caught the wall just in time. They reported it. That same day the GC put up a guardrail. Now the crew checks for open sides before they set up.\n\nStory three. A worker was carrying a sheet of board past the chop saw. The cord ran across the walkway. They tripped, and the sheet slammed down right where a coworker had been standing a second before. After that, the crew started running cords along the walls or up high, and they keep a clear path for carrying board.\n\nSee the pattern? Each time, someone spoke up, and something changed. That's how a near miss turns into a fix instead of an injury.\n\nSo here's what to do. When something almost happens, tell your foreman the same day. Say what happened and what might fix it. No one gets in trouble for reporting a near miss. The only mistake is staying quiet.\n\nYour story might stop the next injury.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "A near miss is when something almost goes wrong. It's a free lesson.",
+      "Report every near miss to your foreman the same day.",
+      "Say what happened and what might fix it.",
+      "Lock baker wheels, guard open sides, and keep walkways clear of cords.",
+      "No one gets in trouble for reporting. Staying quiet is the mistake."
+    ],
+    "quiz": [
+      { "question": "What is a near miss?", "options": ["An injury that needs a doctor", "Something that almost went wrong, with no one hurt", "A missed day of work"] },
+      { "question": "When should you report a near miss?", "options": ["The same day, to your foreman", "Only if someone saw it", "At the end of the job"] },
+      { "question": "What happened after each near miss in the stories?", "options": ["The worker got written up", "Nothing changed", "Someone spoke up and the crew made a fix"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Lecciones de los casi accidentes",
+    "script": "Hoy vamos a hablar de los casi accidentes. Un casi accidente es cuando algo casi sale mal, pero nadie se lastima. Es una lección gratis. Les voy a contar tres historias cortas. Son cosas que pasan en las obras de tablaroca todo el tiempo.\n\nHistoria uno. Una cuadrilla estaba colgando techo desde un andamio rodante. Uno se bajó para agarrar la pistola de tornillos, y el andamio se movió. Las ruedas no tenían el freno puesto. Nadie se cayó, pero estuvo cerca. El mayordomo lo platicó en la junta de la mañana siguiente. Desde entonces, la cuadrilla tiene una costumbre: frenar las cuatro ruedas y sacudir el andamio antes de subir. Siempre.\n\nHistoria dos. Un tapero estaba enmasillando arriba de una escalera de concreto. El lado abierto todavía no tenía barandal. Se le resbaló el pie en un charquito de agua y alcanzó a agarrarse de la pared. Lo reportó. Ese mismo día el contratista general puso un barandal. Ahora la cuadrilla revisa si hay lados abiertos antes de acomodarse.\n\nHistoria tres. Un trabajador iba cargando una hoja de tablaroca junto a la sierra de corte. La extensión cruzaba el pasillo. Se tropezó, y la hoja cayó justo donde un compañero había estado parado un segundo antes. Después de eso, la cuadrilla empezó a pasar las extensiones por las paredes o por arriba, y mantienen libre el paso para cargar tablaroca.\n\n¿Ven el patrón? Cada vez, alguien habló, y algo cambió. Así es como un casi accidente se vuelve un arreglo y no una lesión.\n\nEntonces, esto es lo que hay que hacer. Cuando algo casi pasa, avísale a tu mayordomo el mismo día. Di qué pasó y qué lo podría arreglar. Nadie se mete en problemas por reportar un casi accidente. El único error es quedarse callado.\n\nTu historia puede evitar la próxima lesión.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Un casi accidente es cuando algo casi sale mal. Es una lección gratis.",
+      "Reporta todo casi accidente a tu mayordomo el mismo día.",
+      "Di qué pasó y qué lo podría arreglar.",
+      "Frena las ruedas del andamio, cubre lados abiertos y despeja las extensiones.",
+      "Nadie se mete en problemas por reportar. Quedarse callado es el error."
+    ],
+    "quiz": [
+      { "question": "¿Qué es un casi accidente?", "options": ["Una lesión que necesita doctor", "Algo que casi sale mal, sin nadie lastimado", "Un día que faltaste al trabajo"] },
+      { "question": "¿Cuándo debes reportar un casi accidente?", "options": ["El mismo día, a tu mayordomo", "Solo si alguien lo vio", "Al terminar la obra"] },
+      { "question": "¿Qué pasó después de cada casi accidente en las historias?", "options": ["Al trabajador le levantaron un reporte", "No cambió nada", "Alguien habló y la cuadrilla hizo un arreglo"] }
+    ],
+    "video_url": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "number": 1,
+  "slug": "iipp-reporting-injuries",
+  "category": "Program",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "T8 CCR 342"],
+  "review_notes": [],
+  "quiz_key": [1, 0, 2],
+  "en": {
+    "title": "Our Safety Program (IIPP) & Reporting Injuries",
+    "script": "Good morning, everyone. Today we're talking about our safety program and what to do if you get hurt.\n\nEvery company in California must have a written safety plan. It's called the IIPP, the Injury and Illness Prevention Program. Ours says who is in charge of safety, how we find hazards, how we fix them, and how we train you. You can ask to see it any time. There's a copy at the job trailer and at the office.\n\nNow, the most important part for you: if you get hurt, tell your foreman right away. Same day. Same shift. Even if it's small.\n\nHere's why. Say you slice your hand with a utility knife while hanging board. It's a small cut, so you wrap tape on it and keep working. Three days later it's red, swollen, and hot. Now it's infected and you're at the clinic. If nobody knew it happened at work, it's harder to get you care and harder to get it covered.\n\nSame thing with your back. You lift a stack of 12-foot board wrong, you feel a pinch, and you say nothing. Next week you can't get out of bed.\n\nSo tell us. That's it. Your foreman will get you first aid or a doctor and handle the paperwork. You'll get a workers' comp claim form.\n\nAnd listen: nobody gets in trouble for reporting an injury. That's the law, and it's our rule. The person who hides an injury is the one we worry about.\n\nReport close calls too. A board that almost fell. A ladder that slid. Those are free lessons.\n\nSo remember: get hurt, tell your foreman, same shift. No exceptions.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Our IIPP is our written safety plan. Ask to see it any time.",
+      "Report every injury to your foreman the same shift, even small ones.",
+      "Small injuries can get serious, like infections or back pain, if ignored.",
+      "You will never be punished for reporting an injury.",
+      "Report close calls too. They are free lessons."
+    ],
+    "quiz": [
+      { "question": "When should you report an injury at work?", "options": ["Only if you need a doctor", "Right away, the same shift", "At the end of the week"] },
+      { "question": "What is the IIPP?", "options": ["Our written safety plan", "A type of hard hat", "A tool permit"] },
+      { "question": "What happens when you report an injury?", "options": ["You get written up", "You lose hours", "You get help, with no punishment"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Nuestro programa de seguridad (IIPP) y cómo reportar lesiones",
+    "script": "Buenos días a todos. Hoy vamos a hablar de nuestro programa de seguridad y de qué hacer si te lastimas.\n\nEn California, toda empresa tiene que tener un plan de seguridad por escrito. Se llama IIPP, el Programa de Prevención de Lesiones y Enfermedades. Ahí dice quién está a cargo de la seguridad, cómo encontramos los peligros, cómo los arreglamos y cómo los capacitamos. Lo puedes pedir cuando quieras. Hay una copia en la oficina de la obra y en la oficina principal.\n\nAhora, lo más importante para ti: si te lastimas, avísale a tu mayordomo luego luego. El mismo día. En el mismo turno. Aunque sea algo chiquito.\n\n¿Por qué? Imagínate que te cortas la mano con el cúter colgando tablaroca. Es una cortadita, le pones cinta y sigues trabajando. A los tres días está roja, hinchada y caliente. Ya se infectó y terminas en la clínica. Si nadie sabía que pasó en el trabajo, es más difícil que te atiendan y que te lo cubran.\n\nLo mismo con la espalda. Levantas mal unas hojas de 12 pies, sientes un jalón y no dices nada. A la semana ya ni te puedes levantar de la cama.\n\nAsí que avísanos. Así de fácil. Tu mayordomo te consigue primeros auxilios o un doctor y se encarga de los papeles. Te van a dar la forma para el seguro de compensación del trabajador.\n\nY óiganme bien: nadie se mete en problemas por reportar una lesión. Es la ley y es nuestra regla. El que esconde una lesión es el que nos preocupa.\n\nTambién reporten los casi accidentes. Una hoja que casi se cae. Una escalera que se resbaló. Esas son lecciones gratis.\n\nEntonces, acuérdense: te lastimas, le avisas a tu mayordomo, en el mismo turno. Sin excepciones.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "El IIPP es nuestro plan de seguridad por escrito. Pídelo cuando quieras.",
+      "Reporta toda lesión a tu mayordomo en el mismo turno, aunque sea chiquita.",
+      "Una lesión chica puede empeorar, como una infección o dolor de espalda.",
+      "Nunca te van a castigar por reportar una lesión.",
+      "Reporta también los casi accidentes. Son lecciones gratis."
+    ],
+    "quiz": [
+      { "question": "¿Cuándo debes reportar una lesión en el trabajo?", "options": ["Solo si necesitas doctor", "Luego luego, en el mismo turno", "Al final de la semana"] },
+      { "question": "¿Qué es el IIPP?", "options": ["Nuestro plan de seguridad por escrito", "Un tipo de casco", "Un permiso para herramientas"] },
+      { "question": "¿Qué pasa cuando reportas una lesión?", "options": ["Te levantan un reporte", "Te quitan horas", "Te ayudan, sin castigo"] }
+    ],
+    "video_url": null
+  }
+}

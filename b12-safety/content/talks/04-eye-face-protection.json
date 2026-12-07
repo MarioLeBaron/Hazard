@@ -1,0 +1,43 @@
+{
+  "number": 4,
+  "slug": "eye-face-protection",
+  "category": "PPE",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3382", "T8 CCR 1514"],
+  "review_notes": [],
+  "quiz_key": [0, 2, 1],
+  "en": {
+    "title": "Eye & Face Protection",
+    "script": "Today we're talking about protecting your eyes and face.\n\nYou only get two eyes. A cut on your hand heals. A metal chip in your eye can take your sight for good. And it happens fast, in less than a second.\n\nThink about what we do all day. We cut metal studs on a chop saw, and hot chips fly. We drill up into metal deck, and dust and bits fall right down at your face. We shoot pins with powder-actuated tools, and pieces can break off. We sand mud, and the dust gets everywhere.\n\nHere's a real kind of story. A worker is drilling overhead for hangers. They take their glasses off because they're fogging up. One small chip drops into their eye. They rub it, and now it's scratched. That's a trip to the doctor and days off work, all to save a few seconds.\n\nSo here's what to do.\n\nWear safety glasses with side protection all day on site. Look for the Z87 mark on the frame. Regular glasses and sunglasses are not safety glasses.\n\nIf you wear glasses to see, ask for prescription safety glasses, or goggles that fit over your glasses.\n\nUse goggles for overhead drilling and heavy dust, like sanding. They seal around your eyes.\n\nIf you're grinding or using a cutoff wheel, put a face shield on too. The shield goes over your safety glasses, not instead of them.\n\nIf your glasses fog, tell your foreman. We'll get you anti-fog lenses. Don't just take them off.\n\nIf something gets in your eye, don't rub it. Flush it with clean water or the eyewash, and tell your foreman right away.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Wear safety glasses with side protection all day on site.",
+      "Look for the Z87 mark. Regular glasses and sunglasses don't count.",
+      "Use goggles for overhead drilling and heavy dust like sanding.",
+      "Wear a face shield over your safety glasses for grinding or cutoff wheels.",
+      "Got something in your eye? Don't rub it. Flush it and report it."
+    ],
+    "quiz": [
+      { "question": "You're drilling overhead into metal deck. What eye protection is best?", "options": ["Goggles that seal around your eyes", "Your regular glasses", "Sunglasses"] },
+      { "question": "You're using a cutoff wheel. What do you wear?", "options": ["Just a face shield", "Nothing if it's quick", "A face shield over safety glasses"] },
+      { "question": "Something gets in your eye. What should you do first?", "options": ["Rub it out", "Flush it with clean water, then tell your foreman", "Keep working and check it at lunch"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Protección de ojos y cara",
+    "script": "Hoy vamos a hablar de cómo proteger los ojos y la cara.\n\nNada más tienes dos ojos. Una cortada en la mano se cura. Una rebaba de metal en el ojo te puede dejar sin vista para siempre. Y pasa rapidísimo, en menos de un segundo.\n\nPiensen en lo que hacemos todo el día. Cortamos postes de metal en la sierra de corte y salen rebabas calientes. Taladramos hacia arriba en la losa de lámina y el polvo y los pedacitos te caen directo en la cara. Tiramos clavos con la pistola de pólvora y pueden saltar pedazos. Lijamos el compuesto y el polvo se mete por todos lados.\n\nUn caso que pasa seguido. Un compañero está taladrando arriba para colgar soportes. Se quita los lentes porque se le empañan. Le cae una rebabita en el ojo. Se talla, y ahora tiene el ojo rayado. Eso es ir al doctor y perder días de trabajo, todo por ahorrarse unos segundos.\n\nEntonces, esto es lo que hay que hacer.\n\nUsa lentes de seguridad con protección a los lados todo el día en la obra. Busca la marca Z87 en el armazón. Los lentes normales y los lentes de sol no son lentes de seguridad.\n\nSi usas lentes para ver, pide lentes de seguridad graduados, o goggles que te queden encima de tus lentes.\n\nUsa goggles cuando taladres hacia arriba o cuando haya mucho polvo, como al lijar. Esos sellan alrededor de los ojos.\n\nSi vas a esmerilar o usar disco de corte, ponte también careta. La careta va encima de los lentes de seguridad, no en lugar de ellos.\n\nSi se te empañan los lentes, avísale a tu mayordomo. Te conseguimos unos antiempañantes. No nomás te los quites.\n\nSi te cae algo en el ojo, no te talles. Enjuágalo con agua limpia o en el lavaojos y avísale a tu mayordomo luego luego.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa lentes de seguridad con protección a los lados todo el día.",
+      "Busca la marca Z87. Lentes normales o de sol no cuentan.",
+      "Usa goggles al taladrar hacia arriba y con mucho polvo, como al lijar.",
+      "Ponte careta encima de los lentes al esmerilar o usar disco de corte.",
+      "¿Te cayó algo en el ojo? No te talles. Enjuágalo y repórtalo."
+    ],
+    "quiz": [
+      { "question": "Vas a taladrar hacia arriba en la losa de lámina. ¿Qué protección es mejor?", "options": ["Goggles que sellan alrededor de los ojos", "Tus lentes normales", "Lentes de sol"] },
+      { "question": "Vas a usar un disco de corte. ¿Qué te pones?", "options": ["Nomás la careta", "Nada si es rapidito", "Careta encima de los lentes de seguridad"] },
+      { "question": "Te cae algo en el ojo. ¿Qué haces primero?", "options": ["Tallarte para sacarlo", "Enjuagarlo con agua limpia y avisar al mayordomo", "Seguir trabajando y revisarlo en el lonche"] }
+    ],
+    "video_url": null
+  }
+}

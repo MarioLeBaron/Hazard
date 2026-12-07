@@ -1,0 +1,91 @@
+{
+  "number": 28,
+  "slug": "heat-water-rest-shade-acclimatization",
+  "category": "Heat",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3395"
+  ],
+  "review_notes": [],
+  "quiz_key": [
+    1,
+    2,
+    0
+  ],
+  "en": {
+    "title": "Heat Illness – Water, Rest, Shade, Acclimatization",
+    "script": "Today we're going deeper on four things that beat the heat: water, rest, shade, and getting used to the heat.\n\nWater first. Our job is to have enough fresh, cool water for everyone. That's at least one quart per person, every hour, for the whole shift. A quart is about four cups. Don't wait until you're thirsty. Take small drinks often, about a cup every 15 minutes when it's hot. If the cooler is low or warm, tell your foreman right away. Go easy on energy drinks and soda. They don't take the place of water.\n\nRest and shade. You can take a cool-down rest in the shade any time you need one. Just tell your foreman. Stay at least five minutes, and longer if you still feel bad. Someone will check on you. Nobody will rush you back to work.\n\nNow, getting used to the heat. Your body needs time. It can take up to two weeks. New workers are the most at risk. So are people coming back from time off, or coming from a cooler job.\n\nSay a new taper starts on Monday in a hot spell. They want to prove themselves, so they push hard on stilts all day. By noon they're sick. That happens a lot. So for the first 14 days, a new person gets watched closely. We start them easier if we can, and check on them often.\n\nSame when a heat wave hits. If it gets much hotter than last week, everyone gets watched closely, even the old hands. Framing a soffit outside in full sun hits anyone hard.\n\nSo: drink often, rest in the shade when you need it, and watch out for the new folks.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Drink small amounts often, about a cup every 15 minutes.",
+      "We provide at least one quart of water per person per hour.",
+      "Take a cool-down rest in the shade any time. Stay 5+ minutes.",
+      "New workers are watched closely for their first 14 days.",
+      "In a heat wave, everyone gets watched closely."
+    ],
+    "quiz": [
+      {
+        "question": "How much water must be there for each worker?",
+        "options": [
+          "One bottle per day",
+          "At least one quart per hour",
+          "Only what you bring"
+        ]
+      },
+      {
+        "question": "How long should a cool-down rest last?",
+        "options": [
+          "One minute, then back to work",
+          "Only during lunch",
+          "At least 5 minutes, and until you feel better"
+        ]
+      },
+      {
+        "question": "Who is most at risk in the heat?",
+        "options": [
+          "New workers not used to the heat",
+          "The foreman",
+          "People who drink lots of water"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Calor – Agua, descanso, sombra y aclimatación",
+    "script": "Hoy vamos a ver más a fondo cuatro cosas que te protegen del calor: agua, descanso, sombra y acostumbrarte al calor.\n\nPrimero, el agua. Nos toca tener suficiente agua fresca y limpia para todos. Es por lo menos un cuarto de galón por persona, cada hora, todo el turno. Un cuarto de galón son como cuatro vasos. No esperes a tener sed. Toma traguitos seguido, como un vaso cada 15 minutos cuando hace calor. Si la hielera está casi vacía o el agua está tibia, avísale al mayordomo luego luego. Cuidado con las bebidas energéticas y los refrescos. No reemplazan el agua.\n\nDescanso y sombra. Puedes tomar un descanso para refrescarte en la sombra cuando lo necesites. Nomás avísale al mayordomo. Quédate por lo menos cinco minutos, y más si todavía te sientes mal. Alguien te va a checar. Nadie te va a apurar para que regreses a trabajar.\n\nAhora, acostumbrarte al calor. El cuerpo necesita tiempo. Puede tardar hasta dos semanas. Los trabajadores nuevos corren más riesgo. También los que regresan de vacaciones o vienen de un trabajo más fresco.\n\nImagínate que un encintador nuevo empieza el lunes, en plena racha de calor. Quiere quedar bien y le echa ganas en los zancos todo el día. Para el mediodía ya está enfermo. Eso pasa mucho. Por eso, en los primeros 14 días, a la persona nueva la vigilamos de cerca. Si se puede, empieza más tranquilo, y lo checamos seguido.\n\nLo mismo cuando llega una ola de calor. Si de repente hace mucho más calor que la semana pasada, vigilamos de cerca a todos, hasta a los más veteranos. Armar un plafón afuera a pleno sol le pega a cualquiera.\n\nEntonces: toma agua seguido, descansa en la sombra cuando lo necesites y cuida a los nuevos.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Toma traguitos seguido, como un vaso cada 15 minutos.",
+      "Hay por lo menos un cuarto de galón de agua por persona por hora.",
+      "Descansa en la sombra cuando lo necesites. Mínimo 5 minutos.",
+      "A los nuevos los vigilamos de cerca sus primeros 14 días.",
+      "En una ola de calor, vigilamos de cerca a todos."
+    ],
+    "quiz": [
+      {
+        "question": "¿Cuánta agua tiene que haber para cada trabajador?",
+        "options": [
+          "Una botella al día",
+          "Por lo menos un cuarto de galón por hora",
+          "Solo la que tú traigas"
+        ]
+      },
+      {
+        "question": "¿Cuánto debe durar un descanso para refrescarte?",
+        "options": [
+          "Un minuto y a trabajar",
+          "Solo a la hora de comer",
+          "Por lo menos 5 minutos, y hasta que te sientas mejor"
+        ]
+      },
+      {
+        "question": "¿Quién corre más riesgo con el calor?",
+        "options": [
+          "Los nuevos que no están acostumbrados al calor",
+          "El mayordomo",
+          "Los que toman mucha agua"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

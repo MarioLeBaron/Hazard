@@ -1,0 +1,47 @@
+{
+  "number": 52,
+  "slug": "stop-work-authority-safety-culture",
+  "category": "Culture",
+  "version": 1,
+  "cal_osha_refs": ["Labor Code 6311", "Labor Code 6310", "REVIEW"],
+  "review_notes": [
+    "Stop-work authority is company policy, not a Cal/OSHA rule. Confirm the company has a written stop-work policy that matches the script ('anyone can stop work', 'no one gets in trouble for a good-faith stop').",
+    "Script paraphrases Labor Code 6311 (right to refuse work that would violate a safety law/order and create a real and apparent hazard). Bill AB 1371 (2025-26) proposed changes to 6311; confirm current enacted wording before rollout.",
+    "Script paraphrases Labor Code 6310 as 'you can't be punished for reporting a safety problem.' Confirm a qualified person is OK with this plain-language summary."
+  ],
+  "quiz_key": [0, 2, 1],
+  "en": {
+    "title": "Stop-Work Authority & Safety Culture",
+    "script": "Today we're talking about stop-work authority and our safety culture.\n\nHere's our company rule: if you see something that could get someone hurt, you can stop the work. Anyone. The newest helper. The apprentice. You don't need a title to keep people safe.\n\nCalifornia law backs you up too. You can't be fired for refusing work that would break a safety rule and put you or others in real danger. And you can't be punished for reporting a safety problem.\n\nHere's what it looks like. Say a crew is up on a baker scaffold with no guardrails. Then they start to roll it with someone still on top. You see it. Say, 'Hey, stop for a second.' Then talk about it. Get the rails on. Get them down before it moves.\n\nAnother one. You're cutting studs with a chop saw, and the guard is busted and taped back. Your foreman is in a rush and says just finish the cuts. You can say, 'I'm not OK with this. Can we get a different saw?' That's not being lazy. That's doing the job right.\n\nHere's how to stop work the right way. Stay calm. Say stop, loud and clear. Explain what you see. Get your foreman. Fix the hazard, then start back up. No yelling, no blame.\n\nAnd here's the other half. When someone stops you, say thank you. They may have just saved you from a fall, a cut, or worse. Nobody here gets in trouble for a good-faith stop.\n\nThat's what safety culture means. We look out for each other, every day, even when we're behind schedule. Even when the GC is pushing. Nobody's work is worth an injury.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Anyone can stop work when they see a hazard.",
+      "California law protects you for refusing truly unsafe work.",
+      "Stop calmly: say stop, explain, get your foreman, fix it.",
+      "When someone stops you, say thank you.",
+      "No one gets in trouble for a good-faith safety stop."
+    ],
+    "quiz": [
+      { "question": "Who can stop work if they see a hazard?", "options": ["Anyone on the crew", "Only the foreman", "Only the GC"] },
+      { "question": "Someone stops your work for a safety reason. What do you do?", "options": ["Ignore them and keep going", "Report them for slowing the job", "Thank them and fix the hazard"] },
+      { "question": "What is the right way to stop work?", "options": ["Yell and walk off the job", "Say stop calmly, explain, and get your foreman", "Wait until break to say something"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Autoridad para parar el trabajo y cultura de seguridad",
+    "script": "Hoy vamos a hablar de la autoridad para parar el trabajo y de nuestra cultura de seguridad.\n\nEsta es la regla de nuestra empresa: si ves algo que puede lastimar a alguien, puedes parar el trabajo. Cualquiera. El ayudante más nuevo. El aprendiz. No necesitas ser jefe para cuidar a la gente.\n\nY la ley de California te respalda. No te pueden correr por negarte a hacer un trabajo que viola una regla de seguridad y que pone en peligro real a ti o a tus compañeros. Y no te pueden castigar por reportar un problema de seguridad.\n\nAsí se ve en la obra. Imagínate que una cuadrilla está arriba de un andamio rodante sin barandales. Y luego lo empiezan a mover con alguien todavía arriba. Tú lo ves. Dile: “Oye, párense tantito”. Y platíquenlo. Que le pongan los barandales. Que se bajen antes de moverlo.\n\nOtro caso. Estás cortando postes con la sierra de corte, y la guarda está rota y amarrada con cinta. Tu mayordomo anda con prisa y te dice que nomás termines los cortes. Puedes decirle: “No me siento seguro así. ¿Podemos conseguir otra sierra?”. Eso no es flojera. Eso es hacer bien el trabajo.\n\nAsí se para el trabajo de la manera correcta. Con calma. Di “alto” fuerte y claro. Explica lo que ves. Llama a tu mayordomo. Arreglen el peligro y luego sigan. Sin gritos y sin echarle la culpa a nadie.\n\nY ahora la otra mitad. Cuando alguien te pare, dale las gracias. A lo mejor te acaba de salvar de una caída, una cortada o algo peor. Aquí nadie se mete en problemas por parar el trabajo de buena fe.\n\nEso es la cultura de seguridad. Nos cuidamos unos a otros, todos los días, aunque vayamos atrasados. Aunque el contratista general esté presionando. Ningún trabajo vale una lesión.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Cualquiera puede parar el trabajo si ve un peligro.",
+      "La ley de California te protege si te niegas a hacer trabajo peligroso.",
+      "Para con calma: di alto, explica, llama a tu mayordomo, arréglenlo.",
+      "Cuando alguien te pare, dale las gracias.",
+      "Nadie se mete en problemas por parar el trabajo de buena fe."
+    ],
+    "quiz": [
+      { "question": "¿Quién puede parar el trabajo si ve un peligro?", "options": ["Cualquiera de la cuadrilla", "Solo el mayordomo", "Solo el contratista general"] },
+      { "question": "Alguien para tu trabajo por seguridad. ¿Qué haces?", "options": ["Lo ignoras y sigues", "Lo reportas por atrasar el trabajo", "Le das las gracias y arreglan el peligro"] },
+      { "question": "¿Cuál es la manera correcta de parar el trabajo?", "options": ["Gritar y largarte de la obra", "Decir alto con calma, explicar y llamar a tu mayordomo", "Esperar al descanso para decir algo"] }
+    ],
+    "video_url": null
+  }
+}

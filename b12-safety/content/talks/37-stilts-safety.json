@@ -1,0 +1,47 @@
+{
+  "number": 37,
+  "slug": "stilts-safety",
+  "category": "Access",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "REVIEW"],
+  "review_notes": [
+    "No dedicated California section for drywall stilts was confirmed. T8 CCR 1637(j) lists 'stilts' among unstable objects that shall not be used as working platforms or to support platforms. A qualified person must confirm how Cal/OSHA applies this to drywall stilts (and any interpretation or company/GC policy) before rollout.",
+    "Script tells workers to ask the foreman whether stilts are allowed on the job. Confirm company policy on stilt use and required training.",
+    "No height limits or distances from openings/stairs are given; script says follow the manufacturer and stay away from stairs, openings, and edges. Confirm whether the company wants a set distance."
+  ],
+  "quiz_key": [2, 1, 0],
+  "en": {
+    "title": "Stilts Safety",
+    "script": "Today we're talking about drywall stilts. Stilts help tapers and finishers reach ceilings fast. But a fall from stilts can break a wrist, a hip, or worse.\n\nFirst rule: only use stilts if you're trained and your foreman says stilts are OK on this job. Some jobs don't allow them. Ask first.\n\nHere's how people get hurt. A finisher is taping a hallway ceiling on stilts. There's a scrap of board and a cord on the floor. One step lands on the scrap. The stilt rolls. Down they go, with no time to catch themselves.\n\nAnother one. Someone on stilts walks near an open stairwell to reach a corner. They lose their balance, and there's nothing to stop the fall.\n\nSo here's what we do.\n\nCheck your stilts every day before you put them on. Look at the straps, springs, bolts, and rubber feet. If anything is loose, worn, or cracked, don't use them. Tag them out and tell your foreman.\n\nSet the height by the maker's instructions. Don't go higher than they allow.\n\nClean the floor first. Sweep up scraps, screws, and mud. Move cords, buckets, and hoses out of the way. Keep it clean as you go.\n\nStay away from stairs, floor openings, and open edges. Stay off ramps and slopes.\n\nNever wear stilts on a ladder, scaffold, or lift.\n\nDon't carry heavy loads on stilts. No full sheets of board. Have a buddy hand you what you need.\n\nPut stilts on and take them off while sitting on something steady. Never jump down.\n\nAnd if your legs are tired, take a break. Tired legs make mistakes.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Use stilts only if trained and your foreman OKs them for this job.",
+      "Check straps, springs, bolts, and feet every day before use.",
+      "Clear the floor of scraps, cords, buckets, and mud first.",
+      "Stay away from stairs, floor openings, and open edges.",
+      "Never wear stilts on a ladder, scaffold, or lift."
+    ],
+    "quiz": [
+      { "question": "What should you do before walking on stilts in a room?", "options": ["Leave the cords so you know where they are", "Walk fast so you finish sooner", "Clear the floor of scraps, cords, and buckets"] },
+      { "question": "A strap on your stilts is torn. What do you do?", "options": ["Tie it with tape and keep going", "Don't use them, tag them out, and tell your foreman", "Use them only for short jobs"] },
+      { "question": "Where should you never wear stilts?", "options": ["On a scaffold or near an open stairwell", "In a clean hallway", "In a room with a swept floor"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Seguridad con zancos",
+    "script": "Hoy vamos a hablar de los zancos para tablaroca. Los zancos ayudan a los encintadores y acabadores a llegar rápido al techo. Pero una caída de zancos te puede quebrar la muñeca, la cadera o algo peor.\n\nPrimera regla: usa zancos solo si estás capacitado y tu mayordomo dice que se permiten en esta obra. En algunas obras no los dejan usar. Pregunta primero.\n\nAsí es como la gente se lastima. Un acabador está encintando el techo de un pasillo con zancos. En el piso hay un pedazo de tablaroca y una extensión. Pisa el pedazo. El zanco se resbala. Se va al suelo sin tiempo de meter las manos.\n\nOtro caso. Alguien en zancos se acerca a un cubo de escalera abierto para alcanzar una esquina. Pierde el equilibrio y no hay nada que lo detenga.\n\nEntonces, esto es lo que hacemos.\n\nRevisa tus zancos todos los días antes de ponértelos. Checa las correas, los resortes, los tornillos y las suelas de hule. Si algo está flojo, gastado o quebrado, no los uses. Ponles una etiqueta de fuera de servicio y avísale a tu mayordomo.\n\nAjusta la altura según las instrucciones del fabricante. No los subas más de lo que permiten.\n\nLimpia el piso primero. Barre los pedazos, los tornillos y la mezcla. Quita las extensiones, las cubetas y las mangueras del paso. Mantén limpio mientras trabajas.\n\nAléjate de escaleras, hoyos en el piso y orillas abiertas. No camines en rampas ni pendientes.\n\nNunca uses zancos arriba de una escalera, un andamio o una plataforma.\n\nNo cargues cosas pesadas en zancos. Nada de hojas completas. Que un compañero te pase lo que necesites.\n\nPóntelos y quítatelos sentado en algo firme. Nunca brinques para bajarte.\n\nY si ya tienes las piernas cansadas, descansa. Las piernas cansadas cometen errores.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa zancos solo si estás capacitado y tu mayordomo los permite en esta obra.",
+      "Revisa correas, resortes, tornillos y suelas todos los días antes de usarlos.",
+      "Primero limpia el piso de pedazos, extensiones, cubetas y mezcla.",
+      "Aléjate de escaleras, hoyos en el piso y orillas abiertas.",
+      "Nunca uses zancos en una escalera, andamio o plataforma."
+    ],
+    "quiz": [
+      { "question": "¿Qué debes hacer antes de caminar con zancos en un cuarto?", "options": ["Dejar las extensiones para saber dónde están", "Caminar rápido para terminar antes", "Limpiar el piso de pedazos, extensiones y cubetas"] },
+      { "question": "Una correa de tus zancos está rota. ¿Qué haces?", "options": ["La amarras con cinta y sigues", "No los usas, les pones etiqueta y le avisas a tu mayordomo", "Los usas solo para trabajos cortos"] },
+      { "question": "¿Dónde nunca debes usar zancos?", "options": ["En un andamio o cerca de un cubo de escalera abierto", "En un pasillo limpio", "En un cuarto con el piso barrido"] }
+    ],
+    "video_url": null
+  }
+}

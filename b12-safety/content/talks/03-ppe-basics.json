@@ -1,0 +1,47 @@
+{
+  "number": 3,
+  "slug": "ppe-basics",
+  "category": "PPE",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 1514", "REVIEW"],
+  "review_notes": [
+    "Confirm company minimum PPE for all workers on site matches script: hard hat, safety glasses, work boots, high-vis vest.",
+    "Confirm company policy that replacement PPE is supplied on request, as stated in script.",
+    "T8 CCR 3380 not cited on purpose: its hazard assessment rules (3380(f)) state they do not apply to operations under the Construction Safety Orders. Safety manager to decide if 3380(a)-(e) should be added."
+  ],
+  "quiz_key": [1, 2, 0],
+  "en": {
+    "title": "PPE Basics",
+    "script": "Today we're talking about PPE. That stands for personal protective equipment. It's the gear that sits between you and an injury.\n\nOn our jobs, everyone wears the basics. That's a hard hat, safety glasses, work boots, and a high-vis vest. Then we add more for the task. Gloves when you handle metal studs and track. Ear plugs when the chop saw or the powder-actuated tool is going. The right dust mask when the job calls for it.\n\nPPE is the last line of defense. First we try to get rid of the hazard. We clean up, we guard the edge, we use the right tool. PPE is there for what's left.\n\nHere's an example. You're cutting studs on a chop saw. A small chip of metal flies off the blade. With glasses on, it bounces off. With no glasses, you could lose an eye.\n\nHere's another. You're hanging board on a ceiling. A worker on a scissor lift nearby drops a piece of track. Your hard hat takes the hit, not your head.\n\nSo here's what to do.\n\nWear it the whole time. Not just when the foreman walks by.\n\nMake sure it fits. Glasses that slide down don't help. A hard hat that falls off doesn't help. Ask for a different size.\n\nCheck it before you use it. A cracked hard hat, scratched glasses, or torn gloves won't protect you. Swap them out.\n\nUse it the way the maker says to use it.\n\nAnd if you're not sure what a task needs, ask before you start. Don't guess.\n\nThe company gives you the PPE you need. If yours is worn out, just ask for new gear. Nobody should work without it because they didn't want to ask.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Wear the basics: hard hat, safety glasses, work boots, high-vis vest.",
+      "Add gloves, ear plugs, or a dust mask when the task needs it.",
+      "Make sure your PPE fits. Ask for a different size if needed.",
+      "Check your gear before use. Swap out anything cracked, scratched, or torn.",
+      "Not sure what PPE a task needs? Ask before you start."
+    ],
+    "quiz": [
+      { "question": "When should you wear your PPE?", "options": ["Only when the foreman is watching", "The whole time the task needs it", "Only on big jobs"] },
+      { "question": "Your hard hat has a crack in it. What do you do?", "options": ["Tape it and keep using it", "Wear it until the end of the job", "Swap it out for a new one"] },
+      { "question": "Why do we call PPE the last line of defense?", "options": ["We first try to get rid of the hazard", "It's the last thing you put on", "It's only for emergencies"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Lo básico del equipo de protección personal (EPP)",
+    "script": "Hoy vamos a hablar del EPP, el equipo de protección personal. En inglés le dicen PPE. Es el equipo que se pone entre tú y una lesión.\n\nEn nuestras obras, todos usan lo básico. Eso es casco, lentes de seguridad, botas de trabajo y chaleco reflejante. Luego le agregamos más según el trabajo. Guantes cuando manejas postes y canales de metal. Tapones para los oídos cuando está trabajando la sierra de corte o la pistola de pólvora. La mascarilla correcta para el polvo cuando el trabajo lo pide.\n\nEl EPP es la última línea de defensa. Primero tratamos de quitar el peligro. Limpiamos, ponemos barandal en las orillas, usamos la herramienta correcta. El EPP es para lo que queda.\n\nUn ejemplo. Estás cortando postes en la sierra de corte. Sale volando una rebaba de metal. Con lentes, rebota. Sin lentes, puedes perder un ojo.\n\nOtro ejemplo. Estás colgando tablaroca en el techo. A un compañero en una plataforma de tijera cerca de ti se le cae un pedazo de canal. El casco recibe el golpe, no tu cabeza.\n\nEntonces, esto es lo que hay que hacer.\n\nÚsalo todo el tiempo. No nomás cuando pasa el mayordomo.\n\nQue te quede bien. Unos lentes que se resbalan no sirven. Un casco que se cae no sirve. Pide otra talla.\n\nRevísalo antes de usarlo. Un casco rajado, unos lentes rayados o unos guantes rotos no te protegen. Cámbialos.\n\nÚsalo como dice el fabricante.\n\nY si no sabes qué necesita un trabajo, pregunta antes de empezar. No adivines.\n\nLa compañía te da el EPP que necesitas. Si el tuyo ya está gastado, nomás pide uno nuevo. Nadie debe trabajar sin su equipo por pena de pedirlo.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa lo básico: casco, lentes de seguridad, botas de trabajo y chaleco reflejante.",
+      "Agrega guantes, tapones o mascarilla cuando el trabajo lo pide.",
+      "Que tu EPP te quede bien. Pide otra talla si hace falta.",
+      "Revisa tu equipo antes de usarlo. Cambia lo rajado, rayado o roto.",
+      "¿No sabes qué EPP necesita un trabajo? Pregunta antes de empezar."
+    ],
+    "quiz": [
+      { "question": "¿Cuándo debes usar tu EPP?", "options": ["Solo cuando el mayordomo está viendo", "Todo el tiempo que el trabajo lo pide", "Solo en obras grandes"] },
+      { "question": "Tu casco tiene una rajadura. ¿Qué haces?", "options": ["Le pones cinta y lo sigues usando", "Lo usas hasta que se acabe la obra", "Lo cambias por uno nuevo"] },
+      { "question": "¿Por qué decimos que el EPP es la última línea de defensa?", "options": ["Porque primero tratamos de quitar el peligro", "Porque es lo último que te pones", "Porque es solo para emergencias"] }
+    ],
+    "video_url": null
+  }
+}

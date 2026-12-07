@@ -1,0 +1,96 @@
+{
+  "number": 17,
+  "slug": "back-injury-stretching",
+  "category": "Health",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3203",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "No Cal/OSHA section requires pre-shift stretching. The stretch-and-flex routine is company practice under the IIPP (3203). Confirm the company actually runs a stretching program and how it is done.",
+    "Research on stretching alone preventing back injuries is mixed. Script presents it as a warm-up, not a guarantee. Reviewer to confirm wording is acceptable.",
+    "Script tells workers with back problems to ask their doctor about stretches. Confirm this fits company and workers' comp policy (no medical advice from foremen)."
+  ],
+  "quiz_key": [
+    0,
+    1,
+    2
+  ],
+  "en": {
+    "title": "Back Injury Prevention & Stretching",
+    "script": "Today we're talking about how to protect your back, and about stretching before work.\n\nBack injuries are common in our trade, and they can last a long time. Once you hurt your back, it's easier to hurt it again.\n\nWhat causes it? Lifting board. Bending over to pick up screws all day. Reaching up to hang lid. Hours on stilts. Sanding mud over your head. Even sitting in a truck for a long drive and then jumping out to unload.\n\nHere's an example. A framer spends the morning bent over, cutting studs on the floor. By lunch, the low back is tight. After lunch, that person grabs a box of screws with a twist, and the back goes out.\n\nAnother one. A taper works overhead all day with no break. The neck and shoulders get sore and stiff. That pain builds day after day.\n\nSo here's what we do.\n\nWarm up before work. A few easy stretches loosen you up. Reach up high. Roll your shoulders. Bend side to side. Twist, nice and slow. Stretch your legs. No bouncing. A stretch should never hurt.\n\nSet your work at a good height. Put the chop saw on a stand, not on the floor. Use a bench to bring work up to your waist.\n\nChange positions. Take short breaks from overhead work. Stand up straight and stretch your back.\n\nLift right. Use your legs, keep loads close, don't twist, and get help with heavy stuff.\n\nOff the job, get good sleep and stay active.\n\nIf you have a back problem or an old injury, ask your doctor which stretches are right for you.\n\nAnd if your back starts to hurt at work, tell your foreman the same shift. Don't wait until you can't move.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Warm up with easy stretches before work. Stretching should never hurt.",
+      "Set work at waist height. Put the chop saw on a stand.",
+      "Take short breaks from overhead work and bending.",
+      "Lift with your legs, keep loads close, and don't twist.",
+      "Back pain at work? Tell your foreman the same shift."
+    ],
+    "quiz": [
+      {
+        "question": "How should a stretch feel?",
+        "options": [
+          "Easy, with no pain",
+          "Painful, so you know it works",
+          "Fast and bouncy"
+        ]
+      },
+      {
+        "question": "Where should the chop saw be when you cut studs?",
+        "options": [
+          "On the floor",
+          "On a stand at a good height",
+          "On your knee"
+        ]
+      },
+      {
+        "question": "Your back starts to hurt at work. What do you do?",
+        "options": [
+          "Wait and see if it gets worse",
+          "Take a pain pill and keep going",
+          "Tell your foreman the same shift"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Cómo cuidar tu espalda y estiramientos",
+    "script": "Hoy vamos a hablar de cómo cuidar tu espalda y de estirarse antes de trabajar.\n\nLas lesiones de espalda son comunes en nuestro oficio, y pueden durar mucho tiempo. Una vez que te lastimas la espalda, es más fácil volver a lastimarla.\n\n¿Qué las causa? Levantar tablaroca. Agacharse a recoger tornillos todo el día. Estirarse para colgar techo. Horas arriba de los zancos. Lijar mezcla por encima de la cabeza. Hasta manejar mucho rato en la troca y luego brincar a descargar.\n\nUn ejemplo. Un framero pasa toda la mañana agachado, cortando postes en el piso. Para la hora de la comida ya tiene la espalda baja tiesa. Después de comer, agarra una caja de tornillos con un mal giro y se le zafa la espalda.\n\nOtro caso. Un tapero trabaja todo el día con los brazos arriba, sin descanso. El cuello y los hombros se ponen adoloridos y tiesos. Ese dolor se va juntando día tras día.\n\nEntonces, esto es lo que hacemos.\n\nCalienta antes de empezar. Unos estiramientos suaves te aflojan. Estírate hacia arriba. Gira los hombros. Dóblate de lado a lado. Gira el cuerpo despacito. Estira las piernas. Sin rebotar. Un estiramiento nunca debe doler.\n\nPon tu trabajo a buena altura. La sierra de corte va en una base, no en el piso. Usa un banco para subir el trabajo a la altura de la cintura.\n\nCambia de posición. Toma descansos cortos del trabajo con los brazos arriba. Párate derecho y estira la espalda.\n\nLevanta bien. Usa las piernas, carga pegado al cuerpo, no te tuerzas y pide ayuda con lo pesado.\n\nFuera del trabajo, duerme bien y mantente activo.\n\nSi tienes un problema de espalda o una lesión vieja, pregúntale a tu doctor qué estiramientos te convienen.\n\nY si te empieza a doler la espalda en el trabajo, avísale a tu mayordomo en el mismo turno. No esperes a que ya no te puedas mover.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Calienta con estiramientos suaves antes de trabajar. Nunca debe doler.",
+      "Pon el trabajo a la altura de la cintura. La sierra va en una base.",
+      "Toma descansos cortos cuando trabajas agachado o con los brazos arriba.",
+      "Levanta con las piernas, carga pegado al cuerpo y no te tuerzas.",
+      "¿Te duele la espalda? Avísale a tu mayordomo en el mismo turno."
+    ],
+    "quiz": [
+      {
+        "question": "¿Cómo se debe sentir un estiramiento?",
+        "options": [
+          "Suave, sin dolor",
+          "Doloroso, para saber que sirve",
+          "Rápido y con rebotes"
+        ]
+      },
+      {
+        "question": "¿Dónde debe estar la sierra de corte para cortar postes?",
+        "options": [
+          "En el piso",
+          "En una base a buena altura",
+          "Sobre tu rodilla"
+        ]
+      },
+      {
+        "question": "Te empieza a doler la espalda en el trabajo. ¿Qué haces?",
+        "options": [
+          "Esperas a ver si empeora",
+          "Te tomas una pastilla y sigues",
+          "Le avisas a tu mayordomo en el mismo turno"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

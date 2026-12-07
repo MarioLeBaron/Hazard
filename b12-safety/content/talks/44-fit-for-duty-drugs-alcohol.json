@@ -1,0 +1,49 @@
+{
+  "number": 44,
+  "slug": "fit-for-duty-drugs-alcohol",
+  "category": "Wellness",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "REVIEW"],
+  "review_notes": [
+    "No single Cal/OSHA section on drug/alcohol impairment identified; refs are general IIPP (3203/1509). Safety person to confirm whether anything more specific should be cited.",
+    "Script states company policy: no alcohol or drugs on the job, no working impaired, cannabis included. Confirm this matches the written company drug and alcohol policy, including any testing program.",
+    "Cannabis: script deliberately avoids CA law specifics. HR/legal should confirm how Gov. Code 12954 (AB 2188, eff. 2024) and its building/construction trades exemption apply before any testing language is added.",
+    "Prescription meds: script says the worker should tell the foreman but does not have to say what the medicine is for. Confirm company procedure and privacy handling.",
+    "Script tells workers to ask the foreman or office for help with drinking or drugs. Confirm what support exists (EAP, health plan, union resources) and who the contact is."
+  ],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Fit for Duty – Drugs & Alcohol",
+    "script": "Today we're talking about being fit for duty. That means you show up clear-headed and ready to work safe.\n\nOur work doesn't forgive mistakes. You're on stilts, up a ladder, on a scissor lift, or running a chop saw. You need quick hands and good judgment all day. Alcohol and drugs take those away. So does a hangover.\n\nOur company rule is simple. No alcohol or drugs on the job, and no working impaired. That includes cannabis. Even if it's legal at home, you can't work high. This isn't about your private life. It's about the person on the lift next to you.\n\nThink about it. Say someone has a few beers at lunch, then shoots a powder-actuated tool into track. A little off, and that pin goes through the deck or into someone's hand. Or a framer who's still buzzed from last night climbs a baker and forgets to lock the wheels.\n\nPills count too. That means meds from your doctor and stuff you buy at the store. Some pain pills, muscle relaxers, sleep aids, and even cold medicine can make you drowsy. Read the label. Ask your doctor or the pharmacist if it's safe to drive or run tools. If a medicine affects you, tell your foreman. You don't have to say what it's for. We'll find you safe work for that day.\n\nHere's what to do. Come to work clear. If you don't feel right, say so before you start. If a coworker seems impaired, tell your foreman. You're not a snitch. You might be saving their life, or yours.\n\nAnd if you're struggling with drinking or drugs, ask for help. Talk to your foreman or the office. Asking for help is the strong move.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "No alcohol or drugs on the job. No working impaired, ever.",
+      "Cannabis counts. Legal at home does not mean safe at work.",
+      "Read medicine labels. Tell your foreman if a medicine makes you drowsy.",
+      "If a coworker seems impaired, tell your foreman right away.",
+      "Struggling with drinking or drugs? Ask your foreman or the office for help."
+    ],
+    "quiz": [
+      { "question": "Cannabis is legal at home in California. Can you work high?", "options": ["Yes, if it's legal", "Yes, if it was a small amount", "No, no one works impaired"] },
+      { "question": "Your new medicine makes you drowsy. What should you do?", "options": ["Tell your foreman so you get safe work", "Drink coffee and run the saw", "Say nothing and keep going"] },
+      { "question": "A coworker seems impaired on a lift. What do you do?", "options": ["Mind your own business", "Tell your foreman right away", "Wait until lunch"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Apto para trabajar – drogas y alcohol",
+    "script": "Hoy vamos a hablar de llegar en condiciones para trabajar. Eso quiere decir que llegas con la mente clara y listo para trabajar seguro.\n\nNuestro trabajo no perdona errores. Andas en zancos, arriba de una escalera, en una plataforma de tijera o con la sierra de corte. Necesitas manos rápidas y buen juicio todo el día. El alcohol y las drogas te quitan eso. La cruda también.\n\nLa regla de la compañía es sencilla. Nada de alcohol ni drogas en el trabajo, y nadie trabaja bajo la influencia. Eso incluye la marihuana. Aunque sea legal en tu casa, no puedes trabajar drogado. No se trata de tu vida privada. Se trata del compañero que está en la plataforma a tu lado.\n\nPiénsenlo. Imagínate que alguien se toma unas cervezas en el lonche y luego dispara la pistola de pólvora en la canal. Tantito chueco, y ese clavo atraviesa la losa o la mano de alguien. O un framero que todavía anda pasado de la noche anterior se sube al andamio rodante y se le olvida ponerle el freno a las ruedas.\n\nLas pastillas también cuentan. Las que te da el doctor y las que compras en la tienda. Algunas pastillas para el dolor, relajantes musculares, pastillas para dormir y hasta la medicina para la gripa te pueden dar sueño. Lee la etiqueta. Pregúntale al doctor o al farmacéutico si es seguro manejar o usar herramientas. Si una medicina te afecta, avísale a tu mayordomo. No tienes que decir para qué es. Te buscamos un trabajo seguro para ese día.\n\nEsto es lo que hay que hacer. Llega a trabajar limpio. Si no te sientes bien, dilo antes de empezar. Si ves a un compañero que parece bajo la influencia, avísale a tu mayordomo. No eres chismoso. A lo mejor le salvas la vida, o te la salvas tú.\n\nY si estás batallando con el alcohol o las drogas, pide ayuda. Habla con tu mayordomo o con la oficina. Pedir ayuda es de valientes.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Nada de alcohol ni drogas en el trabajo. Nunca trabajes bajo la influencia.",
+      "La marihuana cuenta. Legal en casa no quiere decir seguro en la obra.",
+      "Lee la etiqueta. Avísale a tu mayordomo si una medicina te da sueño.",
+      "Si un compañero parece bajo la influencia, avísale a tu mayordomo.",
+      "¿Batallas con el alcohol o las drogas? Pide ayuda al mayordomo o la oficina."
+    ],
+    "quiz": [
+      { "question": "La marihuana es legal en casa en California. ¿Puedes trabajar drogado?", "options": ["Sí, si es legal", "Sí, si fue poquita", "No, nadie trabaja bajo la influencia"] },
+      { "question": "Tu medicina nueva te da sueño. ¿Qué haces?", "options": ["Le avisas a tu mayordomo para que te dé trabajo seguro", "Te tomas un café y usas la sierra", "No dices nada y sigues"] },
+      { "question": "Un compañero en la plataforma parece bajo la influencia. ¿Qué haces?", "options": ["No te metes", "Le avisas a tu mayordomo luego luego", "Esperas hasta el lonche"] }
+    ],
+    "video_url": null
+  }
+}

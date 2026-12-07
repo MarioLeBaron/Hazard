@@ -1,0 +1,43 @@
+{
+  "number": 34,
+  "slug": "struck-by-hazards",
+  "category": "Environment",
+  "version": 1,
+  "cal_osha_refs": ["T8 CCR 3203", "T8 CCR 1509", "T8 CCR 1699", "T8 CCR 1549", "T8 CCR 1592", "T8 CCR 1514", "T8 CCR 3381", "T8 CCR 3382"],
+  "review_notes": [],
+  "quiz_key": [2, 0, 1],
+  "en": {
+    "title": "Struck-By Hazards",
+    "script": "Today we're talking about struck-by hazards. That means getting hit by something that falls, flies, or moves.\n\nOn our jobs, things fall all the time. A sheet of board slips off a cart. A screw gun drops off a baker scaffold. A piece of track slides off a lift. Even a small tool can hurt you badly when it falls from up high.\n\nHere's a real one. A crew is hanging board on a ceiling. Someone sets a box of screws on the edge of the scaffold. A hip bumps it. The box falls and hits a taper below, right in the face. That taper had no safety glasses on.\n\nThings also fly. A chop saw throws hot bits of metal stud. A powder tool can kick out chips of concrete. Cutting and grinding send pieces into the air. Your eyes are the target.\n\nAnd things move. Board trucks back into tight spots. Forklifts carry loads the driver can't see past. Drivers often can't see you behind them.\n\nSo here's what we do.\n\nWear your hard hat and safety glasses at all times on site.\n\nKeep tools and material back from the edge of scaffolds and lifts. Don't leave tools up high when you're done. Use a tool belt or a tool lanyard.\n\nNever walk under a load or under someone working overhead. Go around.\n\nStack board flat, or tie it off. Don't lean it where it can tip on someone.\n\nStay out of the path of trucks and forklifts. Make eye contact with the driver before you cross. If a truck is backing up, stay clear and let the spotter do the job.\n\nIf you see something that could fall, fix it or tell your foreman. Don't wait.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Wear your hard hat and safety glasses at all times on site.",
+      "Keep tools and material back from scaffold and lift edges.",
+      "Never walk under a load or under someone working overhead.",
+      "Make eye contact with drivers. Stay clear of backing trucks.",
+      "See something that could fall? Fix it or tell your foreman."
+    ],
+    "quiz": [
+      { "question": "Where should you keep tools when working on a baker scaffold?", "options": ["On the edge so they're easy to grab", "Hanging off the guardrail", "Back from the edge, or on a belt or lanyard"] },
+      { "question": "A board truck is backing up near you. What do you do?", "options": ["Stay clear and let the spotter guide it", "Walk behind it quickly", "Wave at the driver and keep working"] },
+      { "question": "Why wear safety glasses when cutting metal stud with a chop saw?", "options": ["It's only needed for sanding", "Hot metal bits can fly into your eyes", "To keep dust off your face"] }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Peligros de golpes por objetos",
+    "script": "Hoy vamos a hablar de los golpes por objetos. O sea, cuando algo te pega porque se cae, sale volando o se mueve.\n\nEn nuestras obras las cosas se caen todo el tiempo. Una hoja de tablaroca se resbala del carrito. Una pistola de tornillos se cae del andamio rodante. Un pedazo de canal se sale de la plataforma de tijera. Hasta una herramienta chiquita te puede lastimar feo si cae desde arriba.\n\nUn caso real: una cuadrilla está colgando tablaroca en el techo. Alguien deja una caja de tornillos en la orilla del andamio. Otro la golpea con la cadera. La caja se cae y le pega en la cara a un encintador que estaba abajo. Esa persona no traía lentes de seguridad.\n\nTambién hay cosas que salen volando. La sierra de corte avienta pedacitos calientes de poste metálico. La pistola de pólvora puede soltar astillas de concreto. Cortar y esmerilar avienta pedazos al aire. Tus ojos son el blanco.\n\nY hay cosas que se mueven. Los camiones de material se meten de reversa en lugares apretados. Los montacargas llevan cargas que no dejan ver al operador. Muchas veces el chofer no te ve si estás atrás.\n\nEsto es lo que hacemos.\n\nUsa tu casco y tus lentes de seguridad todo el tiempo en la obra.\n\nMantén las herramientas y el material lejos de la orilla del andamio y de la plataforma. No dejes herramientas arriba cuando termines. Usa tu cinturón o una correa para herramienta.\n\nNunca camines debajo de una carga ni debajo de alguien que está trabajando arriba. Rodéale.\n\nApila la tablaroca acostada o bien amarrada. No la recargues donde se pueda caer encima de alguien.\n\nNo te pongas en el camino de camiones ni montacargas. Mírale a los ojos al operador antes de cruzar. Si un camión va de reversa, hazte a un lado y deja que el señalero haga su trabajo.\n\nSi ves algo que se puede caer, arréglalo o avísale a tu mayordomo. No esperes.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Usa casco y lentes de seguridad todo el tiempo en la obra.",
+      "Mantén herramientas y material lejos de la orilla del andamio o plataforma.",
+      "Nunca camines debajo de una carga ni de alguien trabajando arriba.",
+      "Mírale a los ojos al operador. Aléjate de camiones en reversa.",
+      "¿Ves algo que se puede caer? Arréglalo o avísale a tu mayordomo."
+    ],
+    "quiz": [
+      { "question": "¿Dónde debes dejar las herramientas cuando trabajas en un andamio rodante?", "options": ["En la orilla para agarrarlas rápido", "Colgadas del barandal", "Lejos de la orilla, o en el cinturón o con correa"] },
+      { "question": "Un camión de material viene de reversa cerca de ti. ¿Qué haces?", "options": ["Te haces a un lado y dejas que el señalero lo guíe", "Pasas rápido por detrás", "Le haces señas al chofer y sigues trabajando"] },
+      { "question": "¿Por qué usar lentes al cortar poste metálico con la sierra de corte?", "options": ["Solo se necesitan para lijar", "Pedacitos calientes de metal te pueden saltar a los ojos", "Para que no te caiga polvo en la cara"] }
+    ],
+    "video_url": null
+  }
+}

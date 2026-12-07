@@ -1,0 +1,99 @@
+{
+  "number": 41,
+  "slug": "cold-wind-rain",
+  "category": "Environment",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3203",
+    "T8 CCR 1509",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "No specific California cold-stress standard identified; talk relies on general IIPP hazard control (T8 CCR 3203 / 1509). Safety person to confirm nothing more specific applies.",
+    "Aerial lift wind limits: script only says follow the manufacturer's wind rating. Verify the T8 Elevating Work Platform / Aerial Device section (around 3638-3648) before adding it to refs.",
+    "Slippery walking surfaces: consider adding a T8 housekeeping/working-area section (e.g., 3273) after confirming it applies to construction sites.",
+    "Wet gypsum board: confirm company and manufacturer policy on hanging board that got wet before stating anything stronger than 'tell your foreman'.",
+    "Temporary heat: script says use the right kind of heater with fresh air and never run a generator inside. Confirm company rules on indoor heaters and carbon monoxide."
+  ],
+  "quiz_key": [
+    1,
+    0,
+    2
+  ],
+  "en": {
+    "title": "Cold, Wind & Rain",
+    "script": "Today we're talking about cold, wind, and rain. Weather changes how we work.\n\nLet's start with rain. Wet floors and decks get slick. Mud on your boots makes ladder rungs and baker decks slick too. Plastic on a wet floor is like ice. Wipe your boots before you climb. Clean up water and mud in your work area.\n\nRain hurts the board too. Wet drywall gets soft and weak. It can sag and grow mold. Keep board off the floor, covered, and inside. If a load got soaked, tell your foreman before you hang it.\n\nNow wind. A sheet of board is big and flat. In a gust, it acts like a sail. Say you carry a sheet from the truck or across an open deck. A gust hits it. It can spin you around, pull you off your feet, or rip out of your hands and hit someone. On a windy day, carry board with two people. Keep it low. Let the wind hit the edge, not the flat side. Stay back from open edges. If it's too windy, stop and wait.\n\nLifts are the same. Scissor lifts and boom lifts have a wind limit from the maker. Check the label or the manual. If the wind is over the limit, come down.\n\nIf we use heaters inside, they must be the right kind, with fresh air. Never run a generator inside.\n\nCold mornings matter too. Cold hands are clumsy hands. That's when the knife slips or you drop the screw gun. Dress in layers you can take off as you warm up. Wear gloves that fit. Keep a dry shirt and socks in the truck.\n\nIf you're shaking hard or can't feel your fingers, tell your foreman and warm up.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Clean up water and mud. Wipe your boots before you climb.",
+      "Keep board covered and off the floor. Report soaked board.",
+      "In wind, carry board with two people. A sheet acts like a sail.",
+      "Follow the lift maker's wind limit. Come down when it's too windy.",
+      "Dress in layers, wear gloves that fit, and warm up if shaking."
+    ],
+    "quiz": [
+      {
+        "question": "Why is carrying board on a windy day dangerous?",
+        "options": [
+          "It gets heavier",
+          "It can act like a sail and pull you",
+          "It dries out too fast"
+        ]
+      },
+      {
+        "question": "What should you do if the wind is over the lift's limit?",
+        "options": [
+          "Come down and wait",
+          "Go up slowly",
+          "Tie the lift to a column"
+        ]
+      },
+      {
+        "question": "What is the best way to dress on a cold morning?",
+        "options": [
+          "One heavy coat all day",
+          "A T-shirt so you don't sweat",
+          "Layers you can take off as you warm up"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Frío, viento y lluvia",
+    "script": "Hoy vamos a hablar del frío, el viento y la lluvia. El clima cambia cómo trabajamos.\n\nEmpecemos con la lluvia. Los pisos y las losas mojadas se ponen resbalosas. El lodo en las botas hace que resbalen los peldaños de la escalera y la plataforma del andamio rodante. El plástico en un piso mojado es como hielo. Límpiate las botas antes de subir. Limpia el agua y el lodo en tu área.\n\nLa lluvia también daña la tablaroca. La hoja mojada se pone blanda y débil. Se puede pandear y salirle moho. Mantén las hojas levantadas del piso, tapadas y adentro. Si una carga se empapó, avísale a tu mayordomo antes de colgarla.\n\nAhora el viento. Una hoja de tablaroca es grande y plana. Con una ráfaga, funciona como una vela. Imagínate que llevas una hoja desde la troca o por una losa abierta. Llega una ráfaga. Te puede voltear, tumbarte o arrancártela de las manos y pegarle a alguien. En días de viento, carguen las hojas entre dos. Llévenlas bajitas. Que el viento le pegue a la orilla, no a la cara de la hoja. Aléjense de las orillas abiertas. Si hace demasiado viento, paren y esperen.\n\nCon las plataformas de tijera y las de brazo es igual. El fabricante pone un límite de viento. Revisa la etiqueta o el manual. Si el viento pasa el límite, bájate.\n\nSi usamos calentadores adentro, tienen que ser del tipo correcto y con aire fresco. Nunca prendas un generador adentro.\n\nLas mañanas frías también cuentan. Manos frías son manos torpes. Ahí es cuando se resbala el cúter o se te cae la pistola de tornillos. Vístete en capas que te puedas quitar cuando entres en calor. Usa guantes de tu medida. Ten una camisa y calcetines secos en la troca.\n\nSi estás temblando mucho o ya no sientes los dedos, avísale a tu mayordomo y caliéntate.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Limpia el agua y el lodo. Límpiate las botas antes de subir.",
+      "Mantén la tablaroca tapada y levantada del piso. Reporta hojas empapadas.",
+      "Con viento, carguen las hojas entre dos. Una hoja funciona como vela.",
+      "Respeta el límite de viento de la plataforma. Bájate si hace mucho viento.",
+      "Vístete en capas, usa guantes de tu medida y caliéntate si tiemblas."
+    ],
+    "quiz": [
+      {
+        "question": "¿Por qué es peligroso cargar tablaroca con viento?",
+        "options": [
+          "Se pone más pesada",
+          "Funciona como vela y te puede jalar",
+          "Se seca muy rápido"
+        ]
+      },
+      {
+        "question": "¿Qué haces si el viento pasa el límite de la plataforma?",
+        "options": [
+          "Te bajas y esperas",
+          "Subes despacito",
+          "Amarras la plataforma a una columna"
+        ]
+      },
+      {
+        "question": "¿Cuál es la mejor forma de vestirte en una mañana fría?",
+        "options": [
+          "Una chamarra gruesa todo el día",
+          "Una playera para no sudar",
+          "En capas que te puedas quitar cuando entres en calor"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}

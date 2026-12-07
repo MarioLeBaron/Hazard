@@ -1,0 +1,98 @@
+{
+  "number": 32,
+  "slug": "emergency-action-plan",
+  "category": "Emergency",
+  "version": 1,
+  "cal_osha_refs": [
+    "T8 CCR 3220",
+    "T8 CCR 1512",
+    "REVIEW"
+  ],
+  "review_notes": [
+    "T8 CCR 3220 is a General Industry Safety Order. Confirm how it applies to our construction crews and whether the GC's site emergency plan satisfies it on multi-employer sites (script says 'on most jobs the GC has a site plan, and we follow it').",
+    "3220(e)(3) lets employers with 10 or fewer employees communicate the plan orally instead of in writing. Confirm our headcount and whether we keep a written EAP.",
+    "Earthquake guidance (drop, cover, hold on; move away from board/stud stacks; get down from ladders or stilts only if safe) is general public-safety advice, not a Cal/OSHA text. Safety manager to confirm it fits company procedure.",
+    "Confirm site practice on elevators during evacuation (script says don't use the elevator) and who does the head count (script says the foreman)."
+  ],
+  "quiz_key": [
+    2,
+    0,
+    1
+  ],
+  "en": {
+    "title": "Emergency Action Plan",
+    "script": "Today we're talking about our emergency action plan. That's what we do when something big goes wrong. A fire. An earthquake. A gas leak. Someone badly hurt.\n\nEvery job has a plan. It says how you'll hear about an emergency, which way to go out, where to meet, and who to call. On most jobs the GC has a site plan, and we follow it. Your foreman will go over it on your first day at a new job. If you don't know it, ask.\n\nHere's what to do when the alarm goes off, or someone yells, \"Get out!\"\n\nStop work. Turn off your tools if it's safe. Then walk out the way you were shown. Don't use the elevator. Go to the meeting spot and stay there. Your foreman will do a head count. If someone is missing, tell your foreman or the fire crew. Don't go back in to look. Wait until you're told it's safe.\n\nThink about this. You're up in a scissor lift on the second floor of a tenant improvement. The fire alarm goes off. Lower the lift all the way. Get off. Walk out. Don't stop to grab your tools.\n\nCalifornia also has earthquakes. If the ground shakes, drop, cover, and hold on. Stay away from stacks of board and stud bundles that can tip. If you're on a ladder or stilts, get down if you can do it safely. When it stops, check for anyone hurt. Then head out to the meeting spot.\n\nIf you call 911, give the exact address, the floor, and the nearest cross street. Send someone to the gate to meet the fire truck.\n\nKnow your exits, know the meeting spot, and know who to call.\n\nWhat's one hazard on our site today related to this?",
+    "key_points": [
+      "Know your exit routes and meeting spot on every job.",
+      "Alarm sounds: stop work, shut off tools, walk out.",
+      "Go to the meeting spot so the foreman can count heads.",
+      "Never go back in until you're told it's safe.",
+      "When you call 911, give the exact address and floor."
+    ],
+    "quiz": [
+      {
+        "question": "The fire alarm goes off. What do you do first?",
+        "options": [
+          "Finish hanging your board",
+          "Go look for the fire",
+          "Stop work and walk out to the meeting spot"
+        ]
+      },
+      {
+        "question": "Why do we go to the meeting spot?",
+        "options": [
+          "So the foreman can count everyone",
+          "To take a break",
+          "To get our tools"
+        ]
+      },
+      {
+        "question": "A coworker is missing after you get out. What do you do?",
+        "options": [
+          "Go back in to look",
+          "Tell your foreman or the fire crew",
+          "Call their phone and wait"
+        ]
+      }
+    ],
+    "video_url": null
+  },
+  "es": {
+    "title": "Plan de acción para emergencias",
+    "script": "Hoy vamos a hablar de nuestro plan de acción para emergencias. Es lo que hacemos cuando pasa algo grave. Un incendio. Un temblor. Una fuga de gas. Alguien muy lastimado.\n\nCada obra tiene un plan. Ahí dice cómo te vas a enterar de una emergencia, por dónde salir, dónde reunirse y a quién llamar. En la mayoría de las obras el GC tiene un plan para toda la obra, y lo seguimos. Tu mayordomo te lo explica el primer día en una obra nueva. Si no lo conoces, pregunta.\n\nEsto es lo que haces cuando suena la alarma o alguien grita: \"¡Salgan!\"\n\nDeja de trabajar. Apaga tus herramientas si es seguro. Luego sal caminando por donde te enseñaron. No uses el elevador. Ve al punto de reunión y quédate ahí. Tu mayordomo va a contar a todos. Si falta alguien, avísale al mayordomo o a los bomberos. No regreses a buscarlo. Espera hasta que te digan que ya es seguro.\n\nImagínate esto. Estás arriba en una plataforma de tijera en el segundo piso de una remodelación de oficinas. Suena la alarma de incendio. Baja la plataforma hasta abajo. Bájate. Sal caminando. No te pares a recoger tu herramienta.\n\nEn California también hay temblores. Si empieza a temblar, agáchate, cúbrete y agárrate. Aléjate de los montones de tablaroca y de los atados de postes que se pueden caer. Si estás en una escalera o en zancos, bájate si lo puedes hacer sin peligro. Cuando pare, revisa si hay alguien lastimado. Luego vete al punto de reunión.\n\nSi llamas al 911, da la dirección exacta, el piso y la calle que cruza más cercana. Manda a alguien a la entrada a esperar a los bomberos.\n\nConoce tus salidas, conoce el punto de reunión y sabe a quién llamar.\n\n¿Qué peligro hay hoy en nuestra obra relacionado con esto?",
+    "key_points": [
+      "Conoce las salidas y el punto de reunión en cada obra.",
+      "Suena la alarma: deja de trabajar, apaga herramientas y sal caminando.",
+      "Ve al punto de reunión para que el mayordomo cuente a todos.",
+      "Nunca regreses hasta que te digan que es seguro.",
+      "Si llamas al 911, da la dirección exacta y el piso."
+    ],
+    "quiz": [
+      {
+        "question": "Suena la alarma de incendio. ¿Qué haces primero?",
+        "options": [
+          "Terminas de colgar tu hoja",
+          "Vas a buscar el fuego",
+          "Dejas de trabajar y sales al punto de reunión"
+        ]
+      },
+      {
+        "question": "¿Para qué vamos al punto de reunión?",
+        "options": [
+          "Para que el mayordomo cuente a todos",
+          "Para descansar",
+          "Para recoger la herramienta"
+        ]
+      },
+      {
+        "question": "Ya saliste y falta un compañero. ¿Qué haces?",
+        "options": [
+          "Regresas a buscarlo",
+          "Le avisas al mayordomo o a los bomberos",
+          "Le marcas y esperas"
+        ]
+      }
+    ],
+    "video_url": null
+  }
+}
